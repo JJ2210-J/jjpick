@@ -34,6 +34,10 @@
   .desc{font-size:12.5px;color:var(--text-sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .price{font-size:14px;font-weight:800;color:var(--brand);margin-top:4px;}
   .go{flex-shrink:0;color:#CDBBA3;font-size:22px;font-weight:700;}
+  .item.picked{border:2px solid var(--brand);background:#FFFDF9;box-shadow:0 8px 22px rgba(201,110,84,.18);position:relative;}
+  .pick-badge{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;margin-bottom:4px;}
+  .item.nolink{opacity:.68;cursor:default;}
+  .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
   .notice{margin:24px 18px 0;padding:14px 16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:12px;color:#8A5A3C;line-height:1.6;text-align:center;}
   .loaderr{margin:20px 18px;padding:16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:13px;color:#8A5A3C;line-height:1.7;text-align:center;}
   footer{text-align:center;font-size:12px;color:#B0A593;padding:22px 20px 8px;}
@@ -82,9 +86,11 @@ const GOATCOUNTER_CODE = "";
 /* 출처(유입 플랫폼) 판별 — 우리가 붙인 ?from= 을 가장 먼저 믿는다.
    인스타는 프로필 링크에 utm_source=ig 를 스스로 붙이므로 별칭으로 통일. 꼬리표가 없으면 들어온 사이트로 추정. */
 const _params = new URLSearchParams(location.search);
+const PICK_RAW = (_params.get("pick") || _params.get("item") || "").trim();
 const SOURCE_ALIAS = { ig:"instagram", insta:"instagram", instagram:"instagram",
                        yt:"youtube", youtube:"youtube", naver:"naver", blog:"naver", clip:"naver",
-                       kakao:"kakao", toss:"toss", etc:"etc" };
+                       kakao:"kakao", kt:"kakao", toss:"toss",
+                       th:"threads", threads:"threads", x:"x", twitter:"x", tw:"x", etc:"etc" };
 function detectSource(){
   const raw = (_params.get("from") || _params.get("ref") || _params.get("utm_source") || "").toLowerCase().trim();
   if (raw) return SOURCE_ALIAS[raw] || raw.replace(/[^a-z0-9_-]/g, "").slice(0, 20) || "etc";
@@ -95,6 +101,8 @@ function detectSource(){
   if (/youtube\.com$|youtu\.be$/.test(host)) return "youtube";
   if (/naver\.com$/.test(host)) return "naver";
   if (/kakao/.test(host)) return "kakao";
+  if (/threads\.net$/.test(host)) return "threads";
+  if (/twitter\.com$|x\.com$|t\.co$/.test(host)) return "x";
   return "etc";
 }
 const SOURCE = detectSource();
@@ -157,23 +165,36 @@ function renderChips(){
   });
 }
 
+function isPickedItem(p, origNo){
+  if (!PICK_RAW) return false;
+  if (/^\d+$/.test(PICK_RAW)) return Number(PICK_RAW) === origNo;
+  return (p.name || "").toLowerCase().indexOf(PICK_RAW.toLowerCase()) !== -1;
+}
+
 function renderList(){
-  const items = (DATA.products||[]).filter(p => active==="전체" || p.store===active);
+  const all = (DATA.products||[]).map((p, idx) => ({ p: p, no: idx + 1, picked: isPickedItem(p, idx + 1) }));
+  const filtered = all.filter(x => active==="전체" || x.p.store===active || x.picked);
+  filtered.sort((a, b) => (b.picked ? 1 : 0) - (a.picked ? 1 : 0));
   listEl.innerHTML = "";
-  items.forEach((p, i)=>{
+  filtered.forEach((entry)=>{
+    const p = entry.p, no = entry.no, picked = entry.picked;
     const s = STORES[p.store] || FALLBACK;
-    const a = document.createElement("a");
-    a.className = "item";
-    a.href = p.link || "#";
-    a.target = "_blank";
-    a.rel = "noopener nofollow sponsored";
+    const hasLink = Boolean(p.link && p.link.trim());
+    const a = document.createElement(hasLink ? "a" : "div");
+    a.className = "item" + (picked ? " picked" : "") + (hasLink ? "" : " nolink");
+    if (hasLink) {
+      a.href = p.link;
+      a.target = "_blank";
+      a.rel = "noopener nofollow sponsored";
+    }
     const thumb = p.img
       ? '<span class="thumb"><img src="'+E(p.img)+'" alt=""></span>'
       : '<span class="thumb">'+E(p.icon||"🛍️")+'</span>';
     a.innerHTML =
-      '<span class="num" style="background:'+s.color+'">'+(i+1)+'</span>'+
+      '<span class="num" style="background:'+s.color+'">'+no+'</span>'+
       thumb+
       '<span class="info">'+
+        (picked ? '<span class="pick-badge">👆 방금 보신 추천 상품</span>' : '')+
         '<span class="meta">'+
           '<span class="store" style="background:'+s.bg+';color:'+s.text+'">'+E(p.store)+'</span>'+
           '<span class="cat">'+E(p.cat)+'</span>'+
@@ -182,8 +203,8 @@ function renderList(){
         '<span class="desc">'+E(p.desc)+'</span>'+
         '<span class="price">'+E(p.price)+'</span>'+
       '</span>'+
-      '<span class="go">›</span>';
-    if (p.link) a.addEventListener("click", function(){ track("product_click", { store: p.store, name: p.name, cat: p.cat, position: i+1 }); });
+      (hasLink ? '<span class="go">›</span>' : '<span class="soon">준비 중</span>');
+    if (hasLink) a.addEventListener("click", function(){ track("product_click", { store: p.store, name: p.name, cat: p.cat, position: no, picked: picked }); });
     listEl.appendChild(a);
   });
 }
