@@ -38,7 +38,7 @@
   .pick-badge{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;margin-bottom:4px;}
   .item.nolink{opacity:.68;cursor:default;}
   .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
-  .notice{margin:24px 18px 0;padding:14px 16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:12px;color:#8A5A3C;line-height:1.6;text-align:center;}
+  .notice{margin:16px 18px 4px;padding:14px 16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:12px;color:#8A5A3C;line-height:1.6;text-align:center;}
   .loaderr{margin:20px 18px;padding:16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:13px;color:#8A5A3C;line-height:1.7;text-align:center;}
   footer{text-align:center;font-size:12px;color:#B0A593;padding:22px 20px 8px;}
   footer a{color:var(--brand);text-decoration:none;font-weight:700;}
@@ -53,9 +53,9 @@
     <div class="handle" id="hd"></div>
     <p id="bio"></p>
   </div>
+  <div class="notice" id="notice"></div>
   <div class="chips" id="chips"></div>
   <div class="list" id="list"></div>
-  <div class="notice" id="notice"></div>
   <footer id="ft"></footer>
 </div>
 
@@ -97,12 +97,12 @@ function detectSource(){
   let host = "";
   try { host = document.referrer ? new URL(document.referrer).hostname : ""; } catch(e){}
   if (!host || host === location.hostname) return "direct";   // 새로고침·사이트 안 이동은 외부 유입 아님
-  if (/instagram\.com$/.test(host)) return "instagram";
-  if (/youtube\.com$|youtu\.be$/.test(host)) return "youtube";
-  if (/naver\.com$/.test(host)) return "naver";
+  if (/(^|\.)instagram\.com$/.test(host)) return "instagram";
+  if (/(^|\.)(youtube\.com|youtu\.be)$/.test(host)) return "youtube";
+  if (/(^|\.)naver\.com$/.test(host)) return "naver";
   if (/kakao/.test(host)) return "kakao";
-  if (/threads\.net$/.test(host)) return "threads";
-  if (/twitter\.com$|x\.com$|t\.co$/.test(host)) return "x";
+  if (/(^|\.)threads\.net$/.test(host)) return "threads";
+  if (/(^|\.)(twitter\.com|x\.com|t\.co)$/.test(host)) return "x";
   return "etc";
 }
 const SOURCE = detectSource();
