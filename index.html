@@ -51,7 +51,7 @@
   .price{font-size:14.5px;font-weight:800;color:var(--brand);margin-top:5px;}
   .go{flex-shrink:0;color:#CDBBA3;font-size:22px;font-weight:700;}
   .item.picked{border:2px solid var(--brand);background:#FFFDF9;box-shadow:0 8px 22px rgba(201,110,84,.18);position:relative;}
-  .pick-badge{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;margin-bottom:4px;}
+  .pick-badge{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--brand);padding:2px 7px;border-radius:999px;margin-bottom:4px;white-space:nowrap;}
   .item.nolink{opacity:.68;cursor:default;}
   .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
   .notice{margin:10px 18px 8px;padding:10px 14px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:11.5px;color:#8A5A3C;line-height:1.5;text-align:center;}
@@ -154,20 +154,33 @@ function track(event, data){
   const payload = Object.assign({ source: SOURCE }, data || {});
   try { if (typeof gtag === "function") gtag("event", event, payload); } catch(e){}
   try { if (window.dataLayer) window.dataLayer.push(Object.assign({ event: event }, payload)); } catch(e){}
-  if (event === "product_click") {
-    try {
-      if (window.goatcounter && window.goatcounter.count)
+  try {
+    if (window.goatcounter && window.goatcounter.count) {
+      if (event === "product_click") {
         window.goatcounter.count({
           event: true,
           path:  "click/" + SOURCE + "/" + (payload.store || "") + "/" + (payload.name || ""),
           title: (payload.store || "") + " · " + (payload.name || "") + " (" + SOURCE + ")"
         });
-    } catch(e){}
-  }
+      } else if (event === "kakao_cta_click") {
+        window.goatcounter.count({
+          event: true,
+          path:  "click/" + SOURCE + "/kakao_cta",
+          title: "kakao_cta (" + SOURCE + ")"
+        });
+      } else if (event === "social_click") {
+        window.goatcounter.count({
+          event: true,
+          path:  "click/" + SOURCE + "/social/" + (payload.channel || "etc"),
+          title: "social:" + (payload.channel || "etc") + " (" + SOURCE + ")"
+        });
+      }
+    }
+  } catch(e){}
   console.log("[track]", event, payload);
 }
 
-function E(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function E(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
 
 const chipsEl = document.getElementById("chips");
 const listEl = document.getElementById("list");
@@ -208,17 +221,29 @@ function renderProfile(){
   bio.innerHTML = E(pf.bio).replace(/\n/g, "<br>");
   const socEl = document.getElementById("socials");
   const links = [];
-  if (safeUrl(pf.kakao))   links.push({ label:"💬 실시간 특가 카톡방", url:safeUrl(pf.kakao),   cls:"soc-btn kakao-cta" });
-  if (safeUrl(pf.insta))   links.push({ label:"📸 인스타그램",         url:safeUrl(pf.insta),   cls:"soc-btn" });
-  if (safeUrl(pf.youtube)) links.push({ label:"▶️ 유튜브",             url:safeUrl(pf.youtube), cls:"soc-btn" });
-  if (safeUrl(pf.threads)) links.push({ label:"🧵 쓰레드",             url:safeUrl(pf.threads), cls:"soc-btn" });
+  if (safeUrl(pf.kakao))   links.push({ key:"kakao",   label:"💬 실시간 특가 카톡방", url:safeUrl(pf.kakao),   cls:"soc-btn kakao-cta" });
+  if (safeUrl(pf.insta))   links.push({ key:"insta",   label:"📸 인스타그램",         url:safeUrl(pf.insta),   cls:"soc-btn" });
+  if (safeUrl(pf.youtube)) links.push({ key:"youtube", label:"▶️ 유튜브",             url:safeUrl(pf.youtube), cls:"soc-btn" });
+  if (safeUrl(pf.threads)) links.push({ key:"threads", label:"🧵 쓰레드",             url:safeUrl(pf.threads), cls:"soc-btn" });
+  function bindTrackLinks(container){
+    if (!container || container.dataset.trackBound) return;
+    container.dataset.trackBound = "1";
+    container.addEventListener("click", function(ev){
+      const a = ev.target && ev.target.closest ? ev.target.closest("a[data-ch]") : null;
+      if (!a) return;
+      const ch = a.getAttribute("data-ch") || "etc";
+      track(ch === "kakao" ? "kakao_cta_click" : "social_click", { from: SOURCE, channel: ch, label: a.textContent || "" });
+    });
+  }
   if (socEl) {
-    socEl.innerHTML = links.map(l => '<a class="'+l.cls+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join("");
+    socEl.innerHTML = links.map(l => '<a class="'+l.cls+'" data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join("");
     socEl.style.display = links.length ? "flex" : "none";
+    bindTrackLinks(socEl);
   }
   document.getElementById("notice").innerHTML = E(DATA.disclosure).replace(/\n/g, "<br>");
-  const ftLinks = links.map(l => '<a href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join(" · ");
+  const ftLinks = links.map(l => '<a data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join(" · ");
   ft.innerHTML = "© " + E(pf.name) + (ftLinks ? " · " + ftLinks : "");
+  bindTrackLinks(ft);
 }
 
 function renderChips(){
@@ -274,11 +299,12 @@ function renderList(){
   filtered.forEach((entry)=>{
     const p = entry.p, no = entry.no, picked = entry.picked;
     const s = STORES[p.store] || FALLBACK;
-    const hasLink = Boolean(p.link && p.link.trim());
+    const safeLink = safeUrl(p.link);
+    const hasLink = Boolean(safeLink);
     const a = document.createElement(hasLink ? "a" : "div");
     a.className = "item" + (picked ? " picked" : "") + (hasLink ? "" : " nolink");
     if (hasLink) {
-      a.href = p.link;
+      a.href = safeLink;
       a.target = "_blank";
       a.rel = "noopener nofollow sponsored";
     }
