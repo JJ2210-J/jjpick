@@ -234,8 +234,10 @@ function renderChips(){
 
 function isPickedItem(p, origNo){
   if (!PICK_RAW) return false;
+  const qLower = PICK_RAW.toLowerCase();
+  if (p.id && String(p.id).toLowerCase() === qLower) return true;
   if (/^\d+$/.test(PICK_RAW)) return Number(PICK_RAW) === origNo;
-  return (p.name || "").toLowerCase().indexOf(PICK_RAW.toLowerCase()) !== -1;
+  return (p.name || "").toLowerCase().indexOf(qLower) !== -1;
 }
 
 function matchesSearch(entry, rawQuery){
