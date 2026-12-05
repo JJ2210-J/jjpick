@@ -7,3 +7,6 @@ docs/
 *.bat
 *.bak
 kakao_auto/
+*.code-workspace
+ops.html
+ledger/

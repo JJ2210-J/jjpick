@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JJ픽 특가 카톡방 이동 중</title>
+<style>
+  :root{--brand:#C96E54;--bg:#FBF4EA;--card:#FFFCF7;--text:#3A322C;--sub:#8B8076;--line:#EFE6D8;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;}
+  .box{width:100%;max-width:400px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 22px;text-align:center;box-shadow:0 8px 24px rgba(58,50,44,.06);}
+  .ico{font-size:38px;margin-bottom:10px;}
+  h1{font-size:18px;font-weight:800;margin-bottom:8px;}
+  p{font-size:13.5px;color:var(--sub);line-height:1.55;margin-bottom:18px;word-break:keep-all;}
+  .btn{display:inline-block;width:100%;padding:13px 16px;border-radius:12px;background:#FEE500;color:#191919;font-size:14.5px;font-weight:800;text-decoration:none;border:1px solid #EBD100;}
+  .subbtn{display:inline-block;margin-top:12px;font-size:12.5px;color:var(--brand);font-weight:700;text-decoration:none;}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="ico" id="ico">💬</div>
+  <h1 id="title">실시간 특가 카톡방으로 이동 중...</h1>
+  <p id="desc">잠시만 기다리시면 JJ픽 오픈채팅방으로 바로 연결됩니다.</p>
+  <a class="btn" id="goBtn" href="./" style="display:none;">💬 지금 카톡방 바로 입장하기</a>
+  <a class="subbtn" id="hubBtn" href="./">🛒 JJ픽 특가 허브 먼저 둘러보기</a>
+</div>
+<script>
+const GOATCOUNTER_CODE = "";
+const _params = new URLSearchParams(location.search);
+const SOURCE_ALIAS = { ig:"instagram", insta:"instagram", instagram:"instagram",
+                       yt:"youtube", youtube:"youtube", naver:"naver", blog:"naver", clip:"naver",
+                       kakao:"kakao", kt:"kakao", toss:"toss",
+                       th:"threads", threads:"threads", x:"x", twitter:"x", tw:"x", etc:"etc" };
+function detectSource(){
+  const raw = (_params.get("from") || _params.get("ref") || _params.get("utm_source") || "").toLowerCase().trim();
+  if (raw) return SOURCE_ALIAS[raw] || raw.replace(/[^a-z0-9_-]/g, "").slice(0, 20) || "etc";
+  let host = "";
+  try { host = document.referrer ? new URL(document.referrer).hostname : ""; } catch(e){}
+  if (!host || host === location.hostname) return "direct";
+  if (/(^|\.)instagram\.com$/.test(host)) return "instagram";
+  if (/(^|\.)(youtube\.com|youtu\.be)$/.test(host)) return "youtube";
+  if (/(^|\.)naver\.com$/.test(host)) return "naver";
+  if (/kakao/.test(host)) return "kakao";
+  if (/(^|\.)threads\.net$/.test(host)) return "threads";
+  if (/(^|\.)(twitter\.com|x\.com|t\.co)$/.test(host)) return "x";
+  return "etc";
+}
+const SOURCE = detectSource();
+function E(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
+function safeUrl(u){ const s = String(u||"").trim(); return /^https?:\/\//i.test(s) ? s : ""; }
+function isValidOpenchat(u){
+  const s = safeUrl(u);
+  if (!s || !s.startsWith("https://open.kakao.com/o/")) return false;
+  const code = s.slice("https://open.kakao.com/o/".length).split("?")[0].replace(/\/+$/,"");
+  if (code.length < 4) return false;
+  return !/(여기에|입력|코드|placeholder|xxxx)/i.test(s);
+}
+
+const hubUrl = "./" + (SOURCE !== "direct" ? "?from=" + encodeURIComponent(SOURCE) : "");
+const hubBtnEl = document.getElementById("hubBtn");
+hubBtnEl.href = hubUrl;
+
+if (GOATCOUNTER_CODE) {
+  window.goatcounter = {
+    path: function(){ return location.pathname + "?from=" + SOURCE; },
+    referrer: function(r){ return SOURCE !== "direct" ? SOURCE : r; }
+  };
+  const gs = document.createElement("script");
+  gs.async = true;
+  gs.src = "https://gc.zgo.at/count.js";
+  gs.dataset.goatcounter = "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count";
+  document.head.appendChild(gs);
+}
+
+fetch("products.json", {cache:"no-store"})
+  .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
+  .then(d => {
+    const pf = (d && d.profile) || {};
+    const kakaoUrl = pf.kakao || "";
+    const goBtnEl = document.getElementById("goBtn");
+    if (isValidOpenchat(kakaoUrl)) {
+      goBtnEl.href = kakaoUrl;
+      goBtnEl.textContent = "💬 " + (pf.name || "JJ픽") + " 카톡방 바로 입장하기";
+      goBtnEl.style.display = "inline-block";
+      try {
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ event: true, path: "go/" + SOURCE, title: "go redirect (" + SOURCE + ")" });
+        }
+      } catch(e){}
+      setTimeout(function(){ location.replace(kakaoUrl); }, GOATCOUNTER_CODE ? 220 : 60);
+    } else {
+      document.getElementById("ico").textContent = "⏳";
+      document.getElementById("title").textContent = "실시간 특가 카톡방 준비 중";
+      document.getElementById("desc").textContent = "잠시 후 다시 확인하시거나, 먼저 JJ픽 특가 허브에서 추천 상품을 둘러보세요.";
+    }
+  })
+  .catch(() => {
+    document.getElementById("ico").textContent = "🛒";
+    document.getElementById("title").textContent = "JJ픽 허브로 이동합니다";
+    document.getElementById("desc").textContent = "아래 버튼을 눌러 추천 특가 모음을 확인해 보세요.";
+  });
+</script>
+</body>
+</html>

@@ -7,20 +7,41 @@
 <meta name="description" content="살림에 진짜 도움 되는 주방·가전·리빙 아이템을 쿠팡·네이버·오늘의집에서 골라 추천합니다.">
 <meta property="og:title" content="JJ픽 · 주방 · 가전 · 리빙 추천">
 <meta property="og:description" content="살림 고수가 직접 고른 가성비 아이템 모음">
+<link rel="icon" type="image/svg+xml" href="brand/jjpick_mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700;900&display=swap">
 <style>
-  :root{--brand:#C96E54;--bg:#FBF4EA;--card:#FFFCF7;--text:#3A322C;--text-sub:#8B8076;--line:#EFE6D8;--radius:18px;}
+  :root{--brand:#C96E54;--ink:#1F2B4D;--bg:#FBF4EA;--card:#FFFCF7;--text:#3A322C;--text-sub:#8B8076;--line:#EFE6D8;--radius:18px;}
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
   body{font-family:'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;display:flex;justify-content:center;padding:0 0 40px;}
   .wrap{width:100%;max-width:480px;min-height:100vh;}
-  .profile{text-align:center;padding:36px 24px 18px;}
-  .avatar{width:88px;height:88px;border-radius:50%;margin:0 auto 14px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;box-shadow:0 6px 18px rgba(201,110,84,.30);}
-  .profile h1{font-family:'Nanum Myeongjo',serif;font-size:23px;font-weight:800;}
+  .profile{text-align:center;padding:24px 20px 12px;}
+  .avatar{width:92px;height:92px;border-radius:50%;margin:0 auto 12px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;overflow:hidden;box-shadow:0 0 0 4px var(--card),0 8px 22px rgba(201,110,84,.28);}
+  .avatar svg{display:block}
+  .profile h1{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:26px;font-weight:900;color:var(--ink);letter-spacing:-.5px;}
+  .profile h1 .pk{color:var(--brand);}
   .profile .handle{font-size:14px;color:var(--brand);font-weight:700;margin-top:2px;}
   .profile p{font-size:14px;color:var(--text-sub);margin-top:8px;}
-  .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:6px 20px 20px;}
+  .socials{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px;}
+  .soc-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--text);background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;text-decoration:none;transition:.12s;}
+  .soc-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .soc-btn.kakao-cta{background:#FEE500;border-color:#EBD100;color:#191919;box-shadow:0 3px 10px rgba(235,209,0,.35);padding:7px 14px;}
+  .soc-btn.kakao-cta:hover{border-color:#C7A900;color:#191919;}
+  .toolbar{position:sticky;top:0;z-index:10;background:rgba(251,244,234,.95);backdrop-filter:blur(6px);padding:6px 0 2px;border-bottom:1px solid rgba(239,230,216,.7);}
+  .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:2px 18px 12px;}
   .chip{font-size:13px;font-weight:700;color:var(--text-sub);background:var(--card);border:1px solid var(--line);padding:7px 15px;border-radius:999px;cursor:pointer;}
   .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
-  .list{padding:0 18px;display:flex;flex-direction:column;gap:14px;}
+  .search-box{padding:4px 18px 8px;}
+  .search-inner{position:relative;display:flex;align-items:center;}
+  .search-input{width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:11px 38px 11px 38px;font-size:14px;color:var(--text);font-family:inherit;outline:none;transition:.15s;}
+  .search-input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(201,110,84,.12);}
+  .search-input::placeholder{color:#B0A593;}
+  .search-ico{position:absolute;left:13px;font-size:15px;pointer-events:none;opacity:.75;}
+  .search-clear{position:absolute;right:10px;border:none;background:#EFE6D8;color:var(--text-sub);width:22px;height:22px;border-radius:999px;font-size:12px;font-weight:700;cursor:pointer;display:none;align-items:center;justify-content:center;}
+  .search-clear.show{display:flex;}
+  .count-bar{padding:0 20px 8px;font-size:12px;font-weight:700;color:var(--text-sub);display:flex;justify-content:space-between;align-items:center;}
+  .empty{text-align:center;padding:28px 18px;color:var(--text-sub);font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);}
+  .list{padding:12px 18px 0;display:flex;flex-direction:column;gap:12px;}
   .item{display:flex;align-items:center;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;text-decoration:none;color:inherit;transition:.12s;}
   .item:active{transform:scale(.98);}
   .num{flex-shrink:0;width:30px;height:30px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;}
@@ -30,15 +51,15 @@
   .meta{display:flex;align-items:center;gap:6px;margin-bottom:2px;}
   .store{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:6px;flex-shrink:0;}
   .cat{font-size:11px;color:var(--text-sub);font-weight:700;}
-  .name{font-size:15px;font-weight:700;margin:1px 0 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .desc{font-size:12.5px;color:var(--text-sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .price{font-size:14px;font-weight:800;color:var(--brand);margin-top:4px;}
+  .name{font-size:15px;font-weight:700;margin:2px 0 3px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .desc{font-size:12.5px;color:var(--text-sub);line-height:1.4;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .price{font-size:14.5px;font-weight:800;color:var(--brand);margin-top:5px;}
   .go{flex-shrink:0;color:#CDBBA3;font-size:22px;font-weight:700;}
   .item.picked{border:2px solid var(--brand);background:#FFFDF9;box-shadow:0 8px 22px rgba(201,110,84,.18);position:relative;}
-  .pick-badge{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;margin-bottom:4px;}
+  .pick-badge{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--brand);padding:2px 7px;border-radius:999px;margin-bottom:4px;white-space:nowrap;}
   .item.nolink{opacity:.68;cursor:default;}
   .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
-  .notice{margin:16px 18px 4px;padding:14px 16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:12px;color:#8A5A3C;line-height:1.6;text-align:center;}
+  .notice{margin:10px 18px 8px;padding:10px 14px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:11.5px;color:#8A5A3C;line-height:1.5;text-align:center;}
   .loaderr{margin:20px 18px;padding:16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:13px;color:#8A5A3C;line-height:1.7;text-align:center;}
   footer{text-align:center;font-size:12px;color:#B0A593;padding:22px 20px 8px;}
   footer a{color:var(--brand);text-decoration:none;font-weight:700;}
@@ -48,13 +69,24 @@
 <body>
 <div class="wrap">
   <div class="profile">
-    <div class="avatar" id="av"></div>
+    <div class="avatar" id="av"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 240 240" role="img" aria-label="JJ픽 집사 고양이"> <defs><clipPath id="jjm-c"><circle cx="120" cy="120" r="120"/></clipPath></defs> <g clip-path="url(#jjm-c)"> <rect width="240" height="240" fill="#C96E54"/> <path d="M40 250 Q46 190 120 182 Q194 190 200 250 Z" fill="#1F2B4D"/> <path d="M102 184 L120 212 L138 184 Q120 180 102 184 Z" fill="#FFFFFF"/> <path d="M40 232 Q36 200 46 174 L70 178 Q64 204 72 232 Z" fill="#1F2B4D"/> <path d="M45 179 Q58 171 71 180 L69 188 Q58 181 44 187 Z" fill="#FFFFFF"/> <circle cx="58" cy="160" r="17" fill="#FFF3E2"/> <ellipse cx="58" cy="165" rx="6.5" ry="5" fill="#F6B3A3"/> <circle cx="49.5" cy="155" r="3" fill="#F6B3A3"/> <circle cx="58" cy="151.5" r="3" fill="#F6B3A3"/> <circle cx="66.5" cy="155" r="3" fill="#F6B3A3"/> <path d="M120 191 L101 182 Q96 180 96 185 L96 198 Q96 203 101 201 Z" fill="#FF8A6E"/> <path d="M120 191 L139 182 Q144 180 144 185 L144 198 Q144 203 139 201 Z" fill="#FF8A6E"/> <rect x="113.5" y="184.5" width="13" height="13" rx="4.5" fill="#E9684D"/> <path d="M56 108 Q50 58 66 40 Q74 32 84 40 L120 74 Z" fill="#FFF3E2"/> <path d="M184 108 Q190 58 174 40 Q166 32 156 40 L120 74 Z" fill="#FFF3E2"/> <path d="M70 90 Q68 62 76 52 Q80 48 86 53 L104 72 Z" fill="#F6B3A3"/> <path d="M170 90 Q172 62 164 52 Q160 48 154 53 L136 72 Z" fill="#F6B3A3"/> <path d="M120 66 C170 66 194 92 194 124 C194 158 162 178 120 178 C78 178 46 158 46 124 C46 92 70 66 120 66 Z" fill="#FFF3E2"/> <path d="M112 74 Q113 84 115 88 M120 72 L120 88 M128 74 Q127 84 125 88" fill="none" stroke="#F2C9A0" stroke-width="4" stroke-linecap="round"/> <path d="M58 132 L36 128 M58 140 L37 143 M182 132 L204 128 M182 140 L203 143" stroke="#E7CBB0" stroke-width="2.6" stroke-linecap="round"/> <ellipse cx="78" cy="144" rx="12.5" ry="7.5" fill="#F6A38F" opacity=".65"/> <ellipse cx="162" cy="144" rx="12.5" ry="7.5" fill="#F6A38F" opacity=".65"/> <ellipse cx="92" cy="126" rx="10.5" ry="11.5" fill="#1F2B4D"/> <ellipse cx="148" cy="126" rx="10.5" ry="11.5" fill="#1F2B4D"/> <circle cx="95.5" cy="121.5" r="3.8" fill="#FFFFFF"/> <circle cx="151.5" cy="121.5" r="3.8" fill="#FFFFFF"/> <circle cx="88.5" cy="130.5" r="1.7" fill="#FFFFFF"/> <circle cx="144.5" cy="130.5" r="1.7" fill="#FFFFFF"/> <path d="M115 137 Q120 134.5 125 137 Q121 142.5 120 142.5 Q119 142.5 115 137 Z" fill="#E07A62"/> <path d="M120 142.5 L120 145 M112 145.5 Q116 150.5 120 145 Q124 150.5 128 145.5" fill="none" stroke="#1F2B4D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/> </g> </svg></div>
     <h1 id="nm"></h1>
     <div class="handle" id="hd"></div>
     <p id="bio"></p>
+    <div class="socials" id="socials"></div>
   </div>
   <div class="notice" id="notice"></div>
-  <div class="chips" id="chips"></div>
+  <div class="toolbar">
+    <div class="search-box">
+      <div class="search-inner">
+        <span class="search-ico" aria-hidden="true">🔍</span>
+        <input id="searchInput" class="search-input" type="search" inputmode="search" placeholder="번호(예: 1, 12번) 또는 상품명·카테고리 검색" aria-label="상품 번호 또는 이름 검색" autocomplete="off">
+        <button id="searchClear" class="search-clear" type="button" aria-label="검색어 지우기">✕</button>
+      </div>
+    </div>
+    <div class="count-bar" id="countBar"></div>
+    <div class="chips" id="chips"></div>
+  </div>
   <div class="list" id="list"></div>
   <footer id="ft"></footer>
 </div>
@@ -73,6 +105,7 @@ const FALLBACK = { color:"#C96E54", bg:"#F6EBDC", text:"#8A5A3C" };
 /* 필터 칩은 실제 상품이 있는 스토어만 자동 표시 */
 let FILTERS = ["전체"];
 let active = "전체";
+let searchQuery = "";
 let DATA = null;
 
 /* ===== 유입경로(UTM) + 클릭 추적 골격 =====
@@ -126,32 +159,97 @@ function track(event, data){
   const payload = Object.assign({ source: SOURCE }, data || {});
   try { if (typeof gtag === "function") gtag("event", event, payload); } catch(e){}
   try { if (window.dataLayer) window.dataLayer.push(Object.assign({ event: event }, payload)); } catch(e){}
-  if (event === "product_click") {
-    try {
-      if (window.goatcounter && window.goatcounter.count)
+  try {
+    if (window.goatcounter && window.goatcounter.count) {
+      if (event === "product_click") {
         window.goatcounter.count({
           event: true,
           path:  "click/" + SOURCE + "/" + (payload.store || "") + "/" + (payload.name || ""),
           title: (payload.store || "") + " · " + (payload.name || "") + " (" + SOURCE + ")"
         });
-    } catch(e){}
-  }
+      } else if (event === "kakao_cta_click") {
+        window.goatcounter.count({
+          event: true,
+          path:  "click/" + SOURCE + "/kakao_cta",
+          title: "kakao_cta (" + SOURCE + ")"
+        });
+      } else if (event === "social_click") {
+        window.goatcounter.count({
+          event: true,
+          path:  "click/" + SOURCE + "/social/" + (payload.channel || "etc"),
+          title: "social:" + (payload.channel || "etc") + " (" + SOURCE + ")"
+        });
+      }
+    }
+  } catch(e){}
   console.log("[track]", event, payload);
 }
 
-function E(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function E(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
 
 const chipsEl = document.getElementById("chips");
 const listEl = document.getElementById("list");
+const countBarEl = document.getElementById("countBar");
+const searchInputEl = document.getElementById("searchInput");
+const searchClearEl = document.getElementById("searchClear");
+
+if (searchInputEl) {
+  const initQ = (_params.get("q") || "").trim();
+  if (initQ) {
+    searchQuery = initQ;
+    searchInputEl.value = initQ;
+    if (searchClearEl) searchClearEl.classList.add("show");
+  }
+  searchInputEl.addEventListener("input", function () {
+    searchQuery = searchInputEl.value || "";
+    if (searchClearEl) searchClearEl.classList.toggle("show", searchQuery.trim().length > 0);
+    if (DATA) renderList();
+  });
+}
+if (searchClearEl && searchInputEl) {
+  searchClearEl.addEventListener("click", function () {
+    searchQuery = "";
+    searchInputEl.value = "";
+    searchClearEl.classList.remove("show");
+    searchInputEl.focus();
+    if (DATA) renderList();
+  });
+}
+
+function safeUrl(u){ const s = String(u||"").trim(); return /^https?:\/\//i.test(s) ? s : ""; }
 
 function renderProfile(){
   const pf = DATA.profile || {};
-  av.textContent = pf.avatar || "";
+  if (!av.querySelector("svg")) av.textContent = pf.avatar || "";
   nm.textContent = pf.name || "";
+  if (pf.name === "JJ픽") nm.innerHTML = 'JJ<span class="pk">픽</span>';
   hd.textContent = pf.handle || "";
   bio.innerHTML = E(pf.bio).replace(/\n/g, "<br>");
+  const socEl = document.getElementById("socials");
+  const links = [];
+  if (safeUrl(pf.kakao))   links.push({ key:"kakao",   label:"💬 핫딜 줍줍 카톡방", url:safeUrl(pf.kakao),   cls:"soc-btn kakao-cta" });
+  if (safeUrl(pf.insta))   links.push({ key:"insta",   label:"📸 인스타그램",         url:safeUrl(pf.insta),   cls:"soc-btn" });
+  if (safeUrl(pf.youtube)) links.push({ key:"youtube", label:"▶️ 유튜브",             url:safeUrl(pf.youtube), cls:"soc-btn" });
+  if (safeUrl(pf.threads)) links.push({ key:"threads", label:"🧵 쓰레드",             url:safeUrl(pf.threads), cls:"soc-btn" });
+  function bindTrackLinks(container){
+    if (!container || container.dataset.trackBound) return;
+    container.dataset.trackBound = "1";
+    container.addEventListener("click", function(ev){
+      const a = ev.target && ev.target.closest ? ev.target.closest("a[data-ch]") : null;
+      if (!a) return;
+      const ch = a.getAttribute("data-ch") || "etc";
+      track(ch === "kakao" ? "kakao_cta_click" : "social_click", { from: SOURCE, channel: ch, label: a.textContent || "" });
+    });
+  }
+  if (socEl) {
+    socEl.innerHTML = links.map(l => '<a class="'+l.cls+'" data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join("");
+    socEl.style.display = links.length ? "flex" : "none";
+    bindTrackLinks(socEl);
+  }
   document.getElementById("notice").innerHTML = E(DATA.disclosure).replace(/\n/g, "<br>");
-  ft.innerHTML = "© " + E(pf.name) + (pf.insta ? ' · <a href="' + E(pf.insta) + '" target="_blank" rel="noopener">' + E(pf.handle) + '</a>' : "");
+  const ftLinks = links.map(l => '<a data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join(" · ");
+  ft.innerHTML = "© " + E(pf.name) + (ftLinks ? " · " + ftLinks : "");
+  bindTrackLinks(ft);
 }
 
 function renderChips(){
@@ -167,23 +265,52 @@ function renderChips(){
 
 function isPickedItem(p, origNo){
   if (!PICK_RAW) return false;
+  const qLower = PICK_RAW.toLowerCase();
+  if (p.id && String(p.id).toLowerCase() === qLower) return true;
   if (/^\d+$/.test(PICK_RAW)) return Number(PICK_RAW) === origNo;
-  return (p.name || "").toLowerCase().indexOf(PICK_RAW.toLowerCase()) !== -1;
+  return (p.name || "").toLowerCase().indexOf(qLower) !== -1;
+}
+
+function matchesSearch(entry, rawQuery){
+  const q = (rawQuery || "").trim().toLowerCase();
+  if (!q) return true;
+  const numMatch = q.match(/^#?0*(\d+)번?$/);
+  if (numMatch && entry.no === Number(numMatch[1])) return true;
+  const p = entry.p || {};
+  const haystack = [p.name, p.desc, p.cat, p.store].join(" ").toLowerCase();
+  return haystack.indexOf(q) !== -1;
 }
 
 function renderList(){
-  const all = (DATA.products||[]).map((p, idx) => ({ p: p, no: idx + 1, picked: isPickedItem(p, idx + 1) }));
-  const filtered = all.filter(x => active==="전체" || x.p.store===active || x.picked);
+  const all = (DATA.products||[]).map((p, idx) => {
+    const no = (typeof p.no === "number" && p.no > 0) ? p.no : (idx + 1);
+    return { p: p, no: no, picked: isPickedItem(p, no) };
+  });
+  const hasSearch = searchQuery.trim().length > 0;
+  const filtered = all.filter(x => {
+    const storeOk = active==="전체" || x.p.store===active || (!hasSearch && x.picked);
+    return storeOk && matchesSearch(x, searchQuery);
+  });
   filtered.sort((a, b) => (b.picked ? 1 : 0) - (a.picked ? 1 : 0));
+  if (countBarEl) {
+    countBarEl.textContent = (!hasSearch && active === "전체")
+      ? ("총 " + all.length + "개 상품")
+      : ("검색 결과 " + filtered.length + " / " + all.length + "개");
+  }
   listEl.innerHTML = "";
+  if (!filtered.length) {
+    listEl.innerHTML = '<div class="empty">검색 결과와 일치하는 상품이 없어요.<br>다른 번호(예: 1, 2)나 키워드로 검색해 보세요.</div>';
+    return;
+  }
   filtered.forEach((entry)=>{
     const p = entry.p, no = entry.no, picked = entry.picked;
     const s = STORES[p.store] || FALLBACK;
-    const hasLink = Boolean(p.link && p.link.trim());
+    const safeLink = safeUrl(p.link);
+    const hasLink = Boolean(safeLink);
     const a = document.createElement(hasLink ? "a" : "div");
     a.className = "item" + (picked ? " picked" : "") + (hasLink ? "" : " nolink");
     if (hasLink) {
-      a.href = p.link;
+      a.href = safeLink;
       a.target = "_blank";
       a.rel = "noopener nofollow sponsored";
     }
