@@ -80,7 +80,7 @@ fetch("products.json", {cache:"no-store"})
     const goBtnEl = document.getElementById("goBtn");
     if (isValidOpenchat(kakaoUrl)) {
       goBtnEl.href = kakaoUrl;
-      goBtnEl.textContent = "💬 " + E((pf.name || "JJ픽")) + " 카톡방 바로 입장하기";
+      goBtnEl.textContent = "💬 " + (pf.name || "JJ픽") + " 카톡방 바로 입장하기";
       goBtnEl.style.display = "inline-block";
       try {
         if (window.goatcounter && window.goatcounter.count) {

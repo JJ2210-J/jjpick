@@ -2,19 +2,92 @@
   "profile": {
     "avatar": "픽",
     "name": "JJ픽",
-    "handle": "@jj.pick",
+    "handle": "@jjpick.official",
     "bio": "자취·신혼 살림에 진짜 도움 되는\n주방·가전·리빙 아이템만 골라드려요 🛒",
-    "kakao": "",
-    "insta": "https://instagram.com/jj.pick",
+    "kakao": "https://open.kakao.com/o/gw4pG7Zi",
+    "insta": "https://www.instagram.com/jjpick.official/",
     "youtube": "",
     "threads": ""
   },
-  "disclosure": "본 페이지는 쿠팡 파트너스·오늘의집 큐레이터·토스쇼핑 쉐어링크 등 제휴 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+  "disclosure": "본 페이지는 쿠팡 파트너스·오늘의집 큐레이터·토스쇼핑 쉐어링크 등 제휴 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.\n표시 가격은 12월 5~6일 쿠팡 화면(와우 회원) 기준이며, 실시간으로 바뀔 수 있어요.",
   "products": [
-    { "id": "p001", "no": 1, "store": "쿠팡",     "cat": "주방", "name": "캡슐 커피머신",   "desc": "아침마다 카페 한 잔, 원터치 추출", "price": "89,000원", "icon": "☕", "img": "", "link": "" },
-    { "id": "p002", "no": 2, "store": "쿠팡",     "cat": "주방", "name": "에어프라이어 5L",  "desc": "기름 없이 바삭, 1~2인 가구 딱",   "price": "59,900원", "icon": "🍳", "img": "", "link": "" },
-    { "id": "p003", "no": 3, "store": "네이버",   "cat": "가전", "name": "무선 핸디 청소기", "desc": "가볍고 강력, 침대·차량용 인기",   "price": "67,000원", "icon": "🧹", "img": "", "link": "" },
-    { "id": "p004", "no": 4, "store": "오늘의집", "cat": "리빙", "name": "무드등 스탠드",     "desc": "방 분위기 살리는 감성 조명",     "price": "23,500원", "icon": "💡", "img": "", "link": "" },
-    { "id": "p005", "no": 5, "store": "오늘의집", "cat": "리빙", "name": "라탄 수납 바구니",  "desc": "널브러진 물건 깔끔 정리",        "price": "18,900원", "icon": "🧺", "img": "", "link": "" }
+    {
+      "id": "p006",
+      "no": 1,
+      "store": "쿠팡",
+      "cat": "주방",
+      "name": "코멧 리빙박스 팬트리 정리함 L 4개",
+      "desc": "연말 대청소, 팬트리·다용도실 한 번에 정리",
+      "price": "13,890원",
+      "icon": "📦",
+      "img": "",
+      "link": "https://link.coupang.com/a/jddmGNqQdU",
+      "coupang_id": "7252359878"
+    },
+    {
+      "id": "p008",
+      "no": 2,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "코멧 6단 접이식 바지걸이 2개",
+      "desc": "옷장 봉 한 칸에 바지 6벌, 겨울 옷장 정리",
+      "price": "10,410원",
+      "icon": "👖",
+      "img": "",
+      "link": "https://link.coupang.com/a/jddnMVKvKK",
+      "coupang_id": "7470783804"
+    },
+    {
+      "id": "p009",
+      "no": 3,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "코멧 투명창 펜트리 정리함 2개",
+      "desc": "안이 보이는 서랍형, 뭐가 있는지 한눈에",
+      "price": "17,990원",
+      "icon": "🧺",
+      "img": "",
+      "link": "https://link.coupang.com/a/jddsOz9GhM",
+      "coupang_id": "8476138463"
+    },
+    {
+      "id": "p010",
+      "no": 4,
+      "store": "쿠팡",
+      "cat": "주방",
+      "name": "실리쿡 냉장고 수납용기 사각1호 6개",
+      "desc": "반찬·소분 보관, 개당 1,717원",
+      "price": "10,300원",
+      "icon": "🧊",
+      "img": "",
+      "link": "https://link.coupang.com/a/jddoabi1fM",
+      "coupang_id": "473414"
+    },
+    {
+      "id": "p007",
+      "no": 5,
+      "store": "쿠팡",
+      "cat": "주방",
+      "name": "셀리빙 3중레일 슬라이딩 수납함",
+      "desc": "싱크대 아래 안쪽까지 쏙 빼서 쓰는 3중 레일 선반",
+      "price": "20,790원",
+      "icon": "🗄️",
+      "img": "",
+      "link": "https://link.coupang.com/a/jcVPtbZvKC",
+      "coupang_id": "8500656480"
+    },
+    {
+      "id": "p011",
+      "no": 6,
+      "store": "쿠팡",
+      "cat": "주방",
+      "name": "지라프 구이바다 가스 비비큐 L",
+      "desc": "조리대·환기 없는 집이면 밖에서 굽는 휴대용 부탄 그릴",
+      "price": "171,930원",
+      "icon": "🐟",
+      "img": "",
+      "link": "https://link.coupang.com/a/jeP5VpwPYG",
+      "coupang_id": "5008951517"
+    }
   ]
 }
