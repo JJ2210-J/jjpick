@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JJ픽 · 식비·살림 아끼는 노트</title>
+<title>JJ Pick · 식비·살림 아끼는 노트</title>
 <meta name="description" content="식비·생활비 줄여주는 장보기 메모장. 매일 쓰는 주방·가전·리빙 아이템을 쿠팡·네이버·토스·오늘의집에서 골라 모아둡니다.">
-<meta property="og:title" content="JJ픽 · 식비·살림 아끼는 노트">
+<meta property="og:title" content="JJ Pick · 식비·살림 아끼는 노트">
 <meta property="og:description" content="식비·살림 아끼는 노트 — 매일 쓰는 가성비 아이템 모음">
 <link rel="icon" type="image/png" href="img/jjpick_brand_a_64.png">
 <link rel="apple-touch-icon" href="img/jjpick_brand_a_180.png">
@@ -77,7 +77,7 @@
 <body>
 <div class="wrap">
   <div class="profile">
-    <div class="avatar" id="av"><img src="img/jjpick_brand_a_240.jpg" alt="JJ픽 브랜드 로고" width="76" height="76" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="avatar" id="av"><img src="img/jjpick_brand_a_240.jpg" alt="JJ Pick 로고" width="76" height="76" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <h1 id="nm"></h1>
     <div class="handle" id="hd"></div>
     <p id="bio"></p>
@@ -231,7 +231,7 @@ function renderProfile(){
   const pf = DATA.profile || {};
   if (!av.querySelector("svg,img")) av.textContent = pf.avatar || "";
   nm.textContent = pf.name || "";
-  if (pf.name === "JJ픽") nm.innerHTML = 'JJ<span class="pk">픽</span>';
+  if (pf.name === "JJ Pick") nm.innerHTML = 'JJ <span class="pk">Pick</span>';
   hd.textContent = pf.handle || "";
   bio.innerHTML = E(pf.bio).replace(/\n/g, "<br>");
   const kbEl = document.getElementById("kakaoBannerWrap");
