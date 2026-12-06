@@ -15,14 +15,21 @@
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
   body{font-family:'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;display:flex;justify-content:center;padding:0 0 40px;}
   .wrap{width:100%;max-width:480px;min-height:100vh;}
-  .profile{text-align:center;padding:24px 20px 12px;}
-  .avatar{width:92px;height:92px;border-radius:50%;margin:0 auto 12px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;overflow:hidden;box-shadow:0 0 0 4px var(--card),0 8px 22px rgba(201,110,84,.28);}
+  .profile{text-align:center;padding:18px 18px 10px;}
+  .avatar{width:76px;height:76px;border-radius:50%;margin:0 auto 10px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;overflow:hidden;box-shadow:0 0 0 4px var(--card),0 8px 22px rgba(201,110,84,.28);}
   .avatar svg{display:block}
-  .profile h1{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:26px;font-weight:900;color:var(--ink);letter-spacing:-.5px;}
+  .profile h1{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:25px;font-weight:900;color:var(--ink);letter-spacing:-.5px;}
   .profile h1 .pk{color:var(--brand);}
-  .profile .handle{font-size:14px;color:var(--brand);font-weight:700;margin-top:2px;}
-  .profile p{font-size:14px;color:var(--text-sub);margin-top:8px;}
-  .socials{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px;}
+  .profile .handle{font-size:13.5px;color:var(--brand);font-weight:700;margin-top:2px;}
+  .profile p{font-size:13.5px;color:var(--text-sub);margin-top:6px;}
+  .kakao-banner-wrap{margin-top:12px;display:none;}
+  .kakao-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;text-decoration:none;background:#FEE500;border:1.5px solid #EBD100;color:#191919;border-radius:16px;padding:11px 15px;box-shadow:0 4px 12px rgba(235,209,0,.32);transition:.12s;}
+  .kakao-banner:hover{border-color:#C7A900;}
+  .kakao-banner:active{transform:scale(.99);}
+  .kakao-banner-main{font-size:14px;font-weight:800;line-height:1.3;}
+  .kakao-banner-sub{font-size:11.5px;color:#5A4B00;font-weight:600;margin-top:2px;}
+  .kakao-banner-go{font-size:20px;font-weight:800;color:#5A4B00;flex-shrink:0;}
+  .socials{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px;}
   .soc-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--text);background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;text-decoration:none;transition:.12s;}
   .soc-btn:hover{border-color:var(--brand);color:var(--brand);}
   .soc-btn.kakao-cta{background:#FEE500;border-color:#EBD100;color:#191919;box-shadow:0 3px 10px rgba(235,209,0,.35);padding:7px 14px;}
@@ -73,6 +80,7 @@
     <h1 id="nm"></h1>
     <div class="handle" id="hd"></div>
     <p id="bio"></p>
+    <div class="kakao-banner-wrap" id="kakaoBannerWrap"></div>
     <div class="socials" id="socials"></div>
   </div>
   <div class="notice" id="notice"></div>
@@ -225,9 +233,10 @@ function renderProfile(){
   if (pf.name === "JJ픽") nm.innerHTML = 'JJ<span class="pk">픽</span>';
   hd.textContent = pf.handle || "";
   bio.innerHTML = E(pf.bio).replace(/\n/g, "<br>");
+  const kbEl = document.getElementById("kakaoBannerWrap");
   const socEl = document.getElementById("socials");
+  const kakaoUrl = safeUrl(pf.kakao);
   const links = [];
-  if (safeUrl(pf.kakao))   links.push({ key:"kakao",   label:"💬 핫딜 줍줍 카톡방", url:safeUrl(pf.kakao),   cls:"soc-btn kakao-cta" });
   if (safeUrl(pf.insta))   links.push({ key:"insta",   label:"📸 인스타그램",         url:safeUrl(pf.insta),   cls:"soc-btn" });
   if (safeUrl(pf.youtube)) links.push({ key:"youtube", label:"▶️ 유튜브",             url:safeUrl(pf.youtube), cls:"soc-btn" });
   if (safeUrl(pf.threads)) links.push({ key:"threads", label:"🧵 쓰레드",             url:safeUrl(pf.threads), cls:"soc-btn" });
@@ -241,13 +250,24 @@ function renderProfile(){
       track(ch === "kakao" ? "kakao_cta_click" : "social_click", { from: SOURCE, channel: ch, label: a.textContent || "" });
     });
   }
+  if (kbEl) {
+    if (kakaoUrl) {
+      kbEl.innerHTML = '<a class="kakao-banner" data-ch="kakao" href="'+E(kakaoUrl)+'" target="_blank" rel="noopener"><span><span class="kakao-banner-main">💬 핫딜 줍줍 카톡방 바로 들어가기</span><br><span class="kakao-banner-sub">밤 10시~아침 8시 무음 보장 · 쿠팡 특가 먼저 알림</span></span><span class="kakao-banner-go">›</span></a>';
+      kbEl.style.display = "block";
+      bindTrackLinks(kbEl);
+    } else {
+      kbEl.innerHTML = "";
+      kbEl.style.display = "none";
+    }
+  }
+  const allFooterLinks = (kakaoUrl ? [{ key:"kakao", label:"💬 핫딜 줍줍 카톡방", url:kakaoUrl }] : []).concat(links);
   if (socEl) {
     socEl.innerHTML = links.map(l => '<a class="'+l.cls+'" data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join("");
     socEl.style.display = links.length ? "flex" : "none";
     bindTrackLinks(socEl);
   }
   document.getElementById("notice").innerHTML = E(DATA.disclosure).replace(/\n/g, "<br>");
-  const ftLinks = links.map(l => '<a data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join(" · ");
+  const ftLinks = allFooterLinks.map(l => '<a data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join(" · ");
   ft.innerHTML = "© " + E(pf.name) + (ftLinks ? " · " + ftLinks : "");
   bindTrackLinks(ft);
 }
