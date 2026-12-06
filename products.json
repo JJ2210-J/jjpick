@@ -88,6 +88,45 @@
       "img": "",
       "link": "https://link.coupang.com/a/jeYitc24iG",
       "coupang_id": "5008951517"
+    },
+    {
+      "id": "p012",
+      "no": "7",
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "코멧 이동식 틈새 선반 화이트 1개",
+      "desc": "냉장고·세탁기 옆 좁은 틈에 바퀴로 쭉 꺼내 쓰는 선반",
+      "price": "12,990원",
+      "icon": "🧺",
+      "img": "",
+      "link": "https://link.coupang.com/a/jgzFVvVHz2",
+      "coupang_id": "335811322"
+    },
+    {
+      "id": "p013",
+      "no": "8",
+      "store": "쿠팡",
+      "cat": "주방",
+      "name": "코카콜라 제로 무라벨 370ml 18개",
+      "desc": "라벨 비닐 없는 무라벨 · 다 마시고 바로 분리배출",
+      "price": "14,380원",
+      "icon": "🥤",
+      "img": "",
+      "link": "https://link.coupang.com/a/jgzF4MRz7k",
+      "coupang_id": "9046858036"
+    },
+    {
+      "id": "p014",
+      "no": "9",
+      "store": "토스",
+      "cat": "주방",
+      "name": "서울우유 고칼슘 검은콩 블랙9곡 두유 190ml 32개",
+      "desc": "190ml 소용량 팩 · 아침 대용·간식으로 하나씩",
+      "price": "",
+      "icon": "🥛",
+      "img": "",
+      "link": "https://toss.shopping/_m/zxB6Vgz5",
+      "taca_id": "146298749"
     }
   ]
 }
