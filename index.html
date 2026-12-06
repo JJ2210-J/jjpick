@@ -134,7 +134,7 @@ function detectSource(){
   if (/(^|\.)(youtube\.com|youtu\.be)$/.test(host)) return "youtube";
   if (/(^|\.)naver\.com$/.test(host)) return "naver";
   if (/kakao/.test(host)) return "kakao";
-  if (/(^|\.)threads\.net$/.test(host)) return "threads";
+  if (/(^|\.)threads\.(net|com)$/.test(host)) return "threads";   // 12-06 쓰레드 주소가 threads.com 으로 바뀜
   if (/(^|\.)(twitter\.com|x\.com|t\.co)$/.test(host)) return "x";
   return "etc";
 }

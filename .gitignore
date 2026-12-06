@@ -10,3 +10,7 @@ kakao_auto/
 *.code-workspace
 ops.html
 ledger/
+# 12-06 브랜드 시안·생성 스크립트는 공개 리포에 안 올림(올릴 그림만 골라서 따로 추가)
+brand/_*
+brand/out/
+brand/*.py
