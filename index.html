@@ -7,7 +7,8 @@
 <meta name="description" content="살림에 진짜 도움 되는 주방·가전·리빙 아이템을 쿠팡·네이버·오늘의집에서 골라 추천합니다.">
 <meta property="og:title" content="JJ픽 · 주방 · 가전 · 리빙 추천">
 <meta property="og:description" content="살림 고수가 직접 고른 가성비 아이템 모음">
-<link rel="icon" type="image/svg+xml" href="brand/jjpick_mark.svg">
+<link rel="icon" type="image/png" href="img/jjpick_cat_64.png">
+<link rel="apple-touch-icon" href="img/jjpick_cat_180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700;900&display=swap">
 <style>
@@ -76,7 +77,7 @@
 <body>
 <div class="wrap">
   <div class="profile">
-    <div class="avatar" id="av"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 240 240" role="img" aria-label="JJ픽 집사 고양이"> <defs><clipPath id="jjm-c"><circle cx="120" cy="120" r="120"/></clipPath></defs> <g clip-path="url(#jjm-c)"> <rect width="240" height="240" fill="#C96E54"/> <path d="M40 250 Q46 190 120 182 Q194 190 200 250 Z" fill="#1F2B4D"/> <path d="M102 184 L120 212 L138 184 Q120 180 102 184 Z" fill="#FFFFFF"/> <path d="M40 232 Q36 200 46 174 L70 178 Q64 204 72 232 Z" fill="#1F2B4D"/> <path d="M45 179 Q58 171 71 180 L69 188 Q58 181 44 187 Z" fill="#FFFFFF"/> <circle cx="58" cy="160" r="17" fill="#FFF3E2"/> <ellipse cx="58" cy="165" rx="6.5" ry="5" fill="#F6B3A3"/> <circle cx="49.5" cy="155" r="3" fill="#F6B3A3"/> <circle cx="58" cy="151.5" r="3" fill="#F6B3A3"/> <circle cx="66.5" cy="155" r="3" fill="#F6B3A3"/> <path d="M120 191 L101 182 Q96 180 96 185 L96 198 Q96 203 101 201 Z" fill="#FF8A6E"/> <path d="M120 191 L139 182 Q144 180 144 185 L144 198 Q144 203 139 201 Z" fill="#FF8A6E"/> <rect x="113.5" y="184.5" width="13" height="13" rx="4.5" fill="#E9684D"/> <path d="M56 108 Q50 58 66 40 Q74 32 84 40 L120 74 Z" fill="#FFF3E2"/> <path d="M184 108 Q190 58 174 40 Q166 32 156 40 L120 74 Z" fill="#FFF3E2"/> <path d="M70 90 Q68 62 76 52 Q80 48 86 53 L104 72 Z" fill="#F6B3A3"/> <path d="M170 90 Q172 62 164 52 Q160 48 154 53 L136 72 Z" fill="#F6B3A3"/> <path d="M120 66 C170 66 194 92 194 124 C194 158 162 178 120 178 C78 178 46 158 46 124 C46 92 70 66 120 66 Z" fill="#FFF3E2"/> <path d="M112 74 Q113 84 115 88 M120 72 L120 88 M128 74 Q127 84 125 88" fill="none" stroke="#F2C9A0" stroke-width="4" stroke-linecap="round"/> <path d="M58 132 L36 128 M58 140 L37 143 M182 132 L204 128 M182 140 L203 143" stroke="#E7CBB0" stroke-width="2.6" stroke-linecap="round"/> <ellipse cx="78" cy="144" rx="12.5" ry="7.5" fill="#F6A38F" opacity=".65"/> <ellipse cx="162" cy="144" rx="12.5" ry="7.5" fill="#F6A38F" opacity=".65"/> <ellipse cx="92" cy="126" rx="10.5" ry="11.5" fill="#1F2B4D"/> <ellipse cx="148" cy="126" rx="10.5" ry="11.5" fill="#1F2B4D"/> <circle cx="95.5" cy="121.5" r="3.8" fill="#FFFFFF"/> <circle cx="151.5" cy="121.5" r="3.8" fill="#FFFFFF"/> <circle cx="88.5" cy="130.5" r="1.7" fill="#FFFFFF"/> <circle cx="144.5" cy="130.5" r="1.7" fill="#FFFFFF"/> <path d="M115 137 Q120 134.5 125 137 Q121 142.5 120 142.5 Q119 142.5 115 137 Z" fill="#E07A62"/> <path d="M120 142.5 L120 145 M112 145.5 Q116 150.5 120 145 Q124 150.5 128 145.5" fill="none" stroke="#1F2B4D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/> </g> </svg></div>
+    <div class="avatar" id="av"><img src="img/jjpick_cat_240.jpg" alt="JJ픽 양집사 고양이" width="76" height="76" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <h1 id="nm"></h1>
     <div class="handle" id="hd"></div>
     <p id="bio"></p>
@@ -228,7 +229,7 @@ function safeUrl(u){ const s = String(u||"").trim(); return /^https?:\/\//i.test
 
 function renderProfile(){
   const pf = DATA.profile || {};
-  if (!av.querySelector("svg")) av.textContent = pf.avatar || "";
+  if (!av.querySelector("svg,img")) av.textContent = pf.avatar || "";
   nm.textContent = pf.name || "";
   if (pf.name === "JJ픽") nm.innerHTML = 'JJ<span class="pk">픽</span>';
   hd.textContent = pf.handle || "";
