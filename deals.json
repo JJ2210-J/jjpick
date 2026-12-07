@@ -1,7 +1,88 @@
 {
- "updated_at": "2026-12-07T10:05+09:00",
+ "updated_at": "2026-12-07T12:00+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9046858036",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "코카콜라 제로 제로 무라벨, 370ml, 18개",
+   "icon": "🔥",
+   "price": "15,220원",
+   "orig_price": "20,900원",
+   "discount_pct": "27",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-07T09:11+09:00",
+   "price_until": "2026-12-07T21:11+09:00",
+   "expires_at": "2026-12-07T21:11+09:00",
+   "shared_at": "2026-12-07T12:00+09:00",
+   "link": "https://link.coupang.com/a/jeYgy69U16"
+  },
+  {
+   "id": "cpg_9629677895",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "자연별곡 칼칼한 김치어묵 우동전골 2인분 (냉동), 630g, 2개",
+   "icon": "🔥",
+   "price": "12,490원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-07T09:11+09:00",
+   "price_until": "2026-12-07T21:11+09:00",
+   "expires_at": "2026-12-07T21:11+09:00",
+   "shared_at": "2026-12-07T12:00+09:00",
+   "link": "https://link.coupang.com/a/jg6Q5y5nps"
+  },
+  {
+   "id": "cpg_7937483270",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "이지앤프리 블랙킵 에디션 냉장고 정리 용기 750ml, 10개입, 1세트",
+   "icon": "🔥",
+   "price": "10,480원",
+   "orig_price": "17,900원",
+   "discount_pct": "41",
+   "benefit": "",
+   "verified_at": "2026-12-07T09:11+09:00",
+   "price_until": "2026-12-07T21:11+09:00",
+   "expires_at": "2026-12-07T21:11+09:00",
+   "shared_at": "2026-12-07T12:00+09:00",
+   "link": "https://link.coupang.com/a/jg6Qny08US"
+  },
+  {
+   "id": "cpg_1919199052",
+   "kind": "deal",
+   "via": [
+    "카톡",
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 홈 2단 슬라이딩 메쉬 주방선반",
+   "icon": "🔥",
+   "price": "13,270원",
+   "orig_price": "16,900원",
+   "discount_pct": "21",
+   "benefit": "",
+   "verified_at": "2026-12-07T09:11+09:00",
+   "price_until": "2026-12-07T21:11+09:00",
+   "expires_at": "2026-12-07T21:11+09:00",
+   "shared_at": "2026-12-07T11:56+09:00",
+   "link": "https://link.coupang.com/a/jg6P4L8Pg4"
+  },
   {
    "id": "cpg_6550887748",
    "kind": "deal",
@@ -61,26 +142,6 @@
    "expires_at": "2026-12-07T21:11+09:00",
    "shared_at": "2026-12-07T10:04+09:00",
    "link": "https://link.coupang.com/a/jg6RyJgIBU"
-  },
-  {
-   "id": "cpg_1919199052",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 홈 2단 슬라이딩 메쉬 주방선반",
-   "icon": "🔥",
-   "price": "13,270원",
-   "orig_price": "16,900원",
-   "discount_pct": "21",
-   "benefit": "",
-   "verified_at": "2026-12-07T09:11+09:00",
-   "price_until": "2026-12-07T21:11+09:00",
-   "expires_at": "2026-12-07T21:11+09:00",
-   "shared_at": "2026-12-07T10:01+09:00",
-   "link": "https://link.coupang.com/a/jg6P4L8Pg4"
   },
   {
    "id": "cpg_7104715540",
