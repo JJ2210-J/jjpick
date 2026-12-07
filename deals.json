@@ -1,0 +1,47 @@
+{
+ "updated_at": "2026-12-07T09:12+09:00",
+ "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
+ "deals": [
+  {
+   "id": "cpg_1392584665",
+   "kind": "deal",
+   "via": [
+    "카톡",
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "풀무원 얄피꽉찬 쌀 물만두 (냉동), 1kg, 2개",
+   "icon": "🔥",
+   "price": "11,980원",
+   "orig_price": "23,960원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-07T09:11+09:00",
+   "price_until": "2026-12-07T21:11+09:00",
+   "expires_at": "2026-12-07T21:11+09:00",
+   "shared_at": "2026-12-07T09:12+09:00",
+   "link": "https://link.coupang.com/a/jeY2rvBW3w"
+  },
+  {
+   "id": "cpg_7470783804",
+   "kind": "pick",
+   "via": [
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 6단 접이식 바지걸이, 화이트, 2개",
+   "icon": "🔥",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-09T21:06+09:00",
+   "shared_at": "2026-12-06T21:06+09:00",
+   "link": "https://link.coupang.com/a/jeYfDcIV8m"
+  }
+ ]
+}

@@ -69,6 +69,26 @@
   .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
   .notice{margin:10px 18px 8px;padding:10px 14px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:11.5px;color:#8A5A3C;line-height:1.5;text-align:center;}
   .loaderr{margin:20px 18px;padding:16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:13px;color:#8A5A3C;line-height:1.7;text-align:center;}
+  /* 최근 특가(카톡·쓰레드에서 나눈 것) — deals.json · 지난 칸·가격은 브라우저에서도 숨김 */
+  .deals{margin:4px 18px 10px;padding:13px 14px 6px;background:#FFF6EC;border:1.5px solid #F1D3BF;border-radius:var(--radius);scroll-margin-top:12px;}
+  .deals[hidden]{display:none;}
+  .deals.below{margin-top:16px;}
+  .deals-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px;}
+  .deals-t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:16px;font-weight:900;color:var(--ink);letter-spacing:-.3px;}
+  .deals-s{font-size:11px;color:var(--text-sub);font-weight:700;}
+  .deal{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px dashed #EBD9C6;text-decoration:none;color:inherit;}
+  .deal:first-of-type{border-top:none;}
+  .deal[hidden]{display:none;}
+  .deal:active{transform:scale(.99);}
+  .deal .thumb{width:44px;height:44px;border-radius:12px;font-size:20px;}
+  .deal .name{font-size:14px;margin:1px 0 1px;}
+  .via{font-size:10px;font-weight:800;color:#8A5A3C;background:#F6E3D2;padding:1px 6px;border-radius:6px;flex-shrink:0;}
+  .deal .price{margin-top:2px;font-size:14px;}
+  .pct{color:#D9452B;margin-right:4px;}
+  .stamp{font-size:11px;color:var(--text-sub);font-weight:700;margin-left:6px;}
+  .benefit{display:block;font-size:11px;color:#8A5A3C;font-weight:700;margin-top:1px;}
+  .noprice{font-size:12px;color:var(--text-sub);font-weight:700;margin-top:2px;}
+  .deals-more{display:block;width:100%;margin:2px 0 6px;padding:8px;border:1px solid #EBD9C6;background:var(--card);border-radius:12px;font:inherit;font-size:12.5px;font-weight:700;color:var(--text-sub);cursor:pointer;}
   footer{text-align:center;font-size:12px;color:#B0A593;padding:22px 20px 8px;}
   footer a{color:var(--brand);text-decoration:none;font-weight:700;}
 </style>
@@ -85,6 +105,7 @@
     <div class="socials" id="socials"></div>
   </div>
   <div class="notice" id="notice"></div>
+  <section class="deals" id="deals" hidden aria-label="최근 카톡·쓰레드 특가"></section>
   <div class="toolbar">
     <div class="search-box">
       <div class="search-inner">
@@ -356,6 +377,60 @@ function renderList(){
     listEl.appendChild(a);
   });
 }
+
+/* 최근 특가 — kakao_auto/hub_deals.py 가 만드는 deals.json. 없거나 깨져도 상품 목록엔 영향 없음.
+   expires_at 지난 칸·price_until 지난 가격은 여기서도 숨김(PC 가 꺼져 파일이 안 바뀌어도 옛 가격이 안 남게). */
+function renderDeals(d){
+  const el = document.getElementById("deals");
+  if (!el) return;
+  const now = Date.now();
+  const items = ((d && d.deals) || []).filter(x => {
+    const e = Date.parse(x.expires_at || "");
+    return safeUrl(x.link) && !isNaN(e) && e > now;
+  });
+  if (!items.length) { el.hidden = true; el.innerHTML = ""; return; }
+  // 영상에서 특정 상품(?pick=)을 보러 온 사람은 그 상품이 먼저 → 특가 칸은 목록 아래로
+  if (PICK_RAW && location.hash !== "#deals") {
+    el.classList.add("below");
+    const ftEl = document.getElementById("ft");
+    if (ftEl && ftEl.parentNode) ftEl.parentNode.insertBefore(el, ftEl);
+  }
+  const SHOW = 4;
+  const row = (x, i) => {
+    const s = STORES[x.store] || FALLBACK;
+    const pu = Date.parse(x.price_until || "");
+    const showPrice = x.price && !isNaN(pu) && pu > now;
+    const v = String(x.verified_at || "");
+    const stamp = (showPrice && v.length >= 13) ? (v.slice(5,7) + "/" + v.slice(8,10) + " " + v.slice(11,13) + "시 확인") : "";
+    const via = (x.via || []).map(t => '<span class="via">' + E(t) + '</span>').join("");
+    const priceHtml = showPrice
+      ? '<span class="price">' + (x.discount_pct ? '<span class="pct">' + E(x.discount_pct) + '%</span>' : '') + E(x.price) +
+          (stamp ? '<span class="stamp">' + E(stamp) + '</span>' : '') + (x.benefit ? '<span class="benefit">' + E(x.benefit) + '</span>' : '') + '</span>'
+      : '<span class="noprice">가격은 ' + E(x.store || "쿠팡") + ' 화면에서 확인</span>';
+    return '<a class="deal" data-i="' + i + '"' + (i >= SHOW ? ' hidden' : '') + ' href="' + E(safeUrl(x.link)) + '" target="_blank" rel="noopener nofollow sponsored">' +
+      '<span class="thumb">' + E(x.icon || "🔥") + '</span>' +
+      '<span class="info"><span class="meta"><span class="store" style="background:' + s.bg + ';color:' + s.text + '">' + E(x.store) + '</span>' + via + '</span>' +
+      '<span class="name">' + E(x.name) + '</span>' + priceHtml + '</span><span class="go">›</span></a>';
+  };
+  el.innerHTML = '<div class="deals-h"><span class="deals-t">🔥 최근 카톡·쓰레드 특가</span><span class="deals-s">최근 3일 · 가격은 확인 시각 기준</span></div>' +
+    items.map(row).join("") +
+    (items.length > SHOW ? '<button class="deals-more" type="button">더 보기 (' + (items.length - SHOW) + ')</button>' : '');
+  el.hidden = false;
+  el.querySelectorAll("a.deal").forEach(a => a.addEventListener("click", function(){
+    const x = items[Number(a.getAttribute("data-i"))] || {};
+    track("product_click", { store: x.store, name: "deal:" + (x.name || ""), cat: x.cat, position: "deal" + (Number(a.getAttribute("data-i")) + 1) });
+  }));
+  const more = el.querySelector(".deals-more");
+  if (more) more.addEventListener("click", function(){ el.querySelectorAll("a.deal[hidden]").forEach(a => { a.hidden = false; }); more.remove(); });
+}
+fetch("deals.json", {cache:"no-store"})
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    renderDeals(d);
+    const el = document.getElementById("deals");
+    if (location.hash === "#deals" && el && !el.hidden) el.scrollIntoView({ block: "start" });
+  })
+  .catch(() => {});
 
 fetch("products.json", {cache:"no-store"})
   .then(r=>{ if(!r.ok) throw new Error("not found"); return r.json(); })
