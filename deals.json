@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-07T12:24+09:00",
+ "updated_at": "2026-12-07T12:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_8193331535",
+   "kind": "deal",
+   "via": [
+    "카톡",
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "엠비코 국내산 다용도 팬트리 리빙박스 L, 그레이, 4개",
+   "icon": "🔥",
+   "price": "13,900원",
+   "orig_price": "17,900원",
+   "discount_pct": "22",
+   "benefit": "",
+   "verified_at": "2026-12-07T09:11+09:00",
+   "price_until": "2026-12-07T21:11+09:00",
+   "expires_at": "2026-12-07T21:11+09:00",
+   "shared_at": "2026-12-07T12:26+09:00",
+   "link": "https://link.coupang.com/a/jg6Qd6xlx7"
+  },
   {
    "id": "cpg_6550887748",
    "kind": "deal",
@@ -103,26 +124,6 @@
    "expires_at": "2026-12-07T21:11+09:00",
    "shared_at": "2026-12-07T11:56+09:00",
    "link": "https://link.coupang.com/a/jg6P4L8Pg4"
-  },
-  {
-   "id": "cpg_8193331535",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "엠비코 국내산 다용도 팬트리 리빙박스 L, 그레이, 4개",
-   "icon": "🔥",
-   "price": "13,900원",
-   "orig_price": "17,900원",
-   "discount_pct": "22",
-   "benefit": "",
-   "verified_at": "2026-12-07T09:11+09:00",
-   "price_until": "2026-12-07T21:11+09:00",
-   "expires_at": "2026-12-07T21:11+09:00",
-   "shared_at": "2026-12-07T10:04+09:00",
-   "link": "https://link.coupang.com/a/jg6Qd6xlx7"
   },
   {
    "id": "cpg_24081123",
