@@ -1,11 +1,32 @@
 {
- "updated_at": "2026-12-08T10:24+09:00",
+ "updated_at": "2026-12-08T12:01+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
-   "id": "cpg_9472473568",
-   "kind": "pick",
+   "id": "cpg_7786466981",
+   "kind": "deal",
    "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "흡습면이 넓어 제습이 빠른 코멧 와이드 습기제거제, 250g, 24개",
+   "icon": "🔥",
+   "price": "18,490원",
+   "orig_price": "35,600원",
+   "discount_pct": "48",
+   "benefit": "",
+   "verified_at": "2026-12-08T09:13+09:00",
+   "price_until": "2026-12-08T21:13+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T12:01+09:00",
+   "link": "https://link.coupang.com/a/jiLPCL88se"
+  },
+  {
+   "id": "cpg_9472473568",
+   "kind": "deal",
+   "via": [
+    "카톡",
     "쓰레드"
    ],
    "store": "쿠팡",
@@ -18,9 +39,69 @@
    "benefit": "쿠폰 받으면 이 가격",
    "verified_at": "2026-12-08T09:13+09:00",
    "price_until": "2026-12-08T21:13+09:00",
-   "expires_at": "2026-12-11T10:06+09:00",
-   "shared_at": "2026-12-08T10:06+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T12:00+09:00",
    "link": "https://link.coupang.com/a/jeYf5yCKFU"
+  },
+  {
+   "id": "cpg_4852504331",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 이동접이식 빨래건조대 특대형",
+   "icon": "🔥",
+   "price": "24,890원",
+   "orig_price": "54,900원",
+   "discount_pct": "54",
+   "benefit": "",
+   "verified_at": "2026-12-08T09:13+09:00",
+   "price_until": "2026-12-08T21:13+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T12:00+09:00",
+   "link": "https://link.coupang.com/a/jiLO9cusY8"
+  },
+  {
+   "id": "cpg_7581825284",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 국내생산 홈 접이식 빨래건조대",
+   "icon": "🔥",
+   "price": "13,050원",
+   "orig_price": "24,000원",
+   "discount_pct": "45",
+   "benefit": "",
+   "verified_at": "2026-12-08T09:13+09:00",
+   "price_until": "2026-12-08T21:13+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T12:00+09:00",
+   "link": "https://link.coupang.com/a/jiLPjpai7g"
+  },
+  {
+   "id": "cpg_2788452",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "물먹는하마 습기제거제 옷장용, 300g, 16개",
+   "icon": "🔥",
+   "price": "18,150원",
+   "orig_price": "33,800원",
+   "discount_pct": "46",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-08T09:13+09:00",
+   "price_until": "2026-12-08T21:13+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T12:00+09:00",
+   "link": "https://link.coupang.com/a/jiLPthbwl2"
   },
   {
    "id": "cpg_9749293489",
@@ -161,46 +242,6 @@
    "expires_at": "2026-12-10T12:26+09:00",
    "shared_at": "2026-12-07T12:26+09:00",
    "link": "https://link.coupang.com/a/jg6Qd6xlx7"
-  },
-  {
-   "id": "cpg_6550887748",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "코멧 키친 심플 서랍형 에그트레이 32구",
-   "icon": "🔥",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-10T12:16+09:00",
-   "shared_at": "2026-12-07T12:16+09:00",
-   "link": "https://link.coupang.com/a/jg6QxgyBIy"
-  },
-  {
-   "id": "cpg_1392584665",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "풀무원 얄피꽉찬 쌀 물만두 (냉동), 1kg, 2개",
-   "icon": "🔥",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-09T18:36+09:00",
-   "shared_at": "2026-12-06T18:36+09:00",
-   "link": "https://link.coupang.com/a/jeY2rvBW3w"
   }
  ]
 }
