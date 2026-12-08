@@ -408,7 +408,9 @@ function renderDeals(d){
           (stamp ? '<span class="stamp">' + E(stamp) + '</span>' : '') + (x.benefit ? '<span class="benefit">' + E(x.benefit) + '</span>' : '') + '</span>'
       : '<span class="noprice">가격은 ' + E(x.store || "쿠팡") + ' 화면에서 확인</span>';
     return '<a class="deal" data-i="' + i + '"' + (i >= SHOW ? ' hidden' : '') + ' href="' + E(safeUrl(x.link)) + '" target="_blank" rel="noopener nofollow sponsored">' +
-      '<span class="thumb">' + E(x.icon || "🔥") + '</span>' +
+      ((x.img && /^img\/d\/[A-Za-z0-9_]+\.jpg$/.test(x.img))
+        ? '<span class="thumb"><img src="' + E(x.img) + '" alt="" loading="lazy"></span>'
+        : '<span class="thumb">' + E(x.icon || "🔥") + '</span>') +
       '<span class="info"><span class="meta"><span class="store" style="background:' + s.bg + ';color:' + s.text + '">' + E(x.store) + '</span>' + via + '</span>' +
       '<span class="name">' + E(x.name) + '</span>' + priceHtml + '</span><span class="go">›</span></a>';
   };
