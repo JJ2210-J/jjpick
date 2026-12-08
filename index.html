@@ -69,38 +69,32 @@
   .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
   .notice{margin:10px 18px 8px;padding:10px 14px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:11.5px;color:#8A5A3C;line-height:1.5;text-align:center;}
   .loaderr{margin:20px 18px;padding:16px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:13px;color:#8A5A3C;line-height:1.7;text-align:center;}
-  /* 최근 특가(카톡·쓰레드에서 나눈 것) — deals.json · 지난 칸·가격은 브라우저에서도 숨김 */
-  .deals{margin:4px 18px 10px;padding:13px 14px 6px;background:#FFF6EC;border:1.5px solid #F1D3BF;border-radius:var(--radius);scroll-margin-top:12px;}
+  /* 12-09 특가 한 칸(사용자 '허브에 뭐가 너무 많아지는 거 같기도 · UI 이런 거 때문에') — 카톡·쓰레드 특가(deals.json) + 토스 하루특가·베스트(toss_hub.json)를
+     탭 하나 + 옆으로 넘기는 카드 한 줄로 · 영상 보고 'N번' 찾으러 온 사람이 목록까지 덜 내려가게 · 지난 칸·가격은 브라우저에서도 숨김 */
+  .deals{margin:4px 18px 10px;padding:12px 0 8px;background:#FFF6EC;border:1.5px solid #F1D3BF;border-radius:var(--radius);scroll-margin-top:12px;}
   .deals[hidden]{display:none;}
   .deals.below{margin-top:16px;}
-  .deals-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px;}
+  .deals-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;padding:0 14px;}
   .deals-t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:16px;font-weight:900;color:var(--ink);letter-spacing:-.3px;}
   .deals-s{font-size:11px;color:var(--text-sub);font-weight:700;}
-  .deal{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px dashed #EBD9C6;text-decoration:none;color:inherit;}
-  .deal:first-of-type{border-top:none;}
-  .deal[hidden]{display:none;}
-  .deal:active{transform:scale(.99);}
-  .deal .thumb{width:44px;height:44px;border-radius:12px;font-size:20px;}
-  .deal .name{font-size:14px;margin:1px 0 1px;}
-  .via{font-size:10px;font-weight:800;color:#8A5A3C;background:#F6E3D2;padding:1px 6px;border-radius:6px;flex-shrink:0;}
-  .deal .price{margin-top:2px;font-size:14px;}
-  .pct{color:#D9452B;margin-right:4px;}
-  .stamp{font-size:11px;color:var(--text-sub);font-weight:700;margin-left:6px;}
-  .benefit{display:block;font-size:11px;color:#8A5A3C;font-weight:700;margin-top:1px;}
-  .noprice{font-size:12px;color:var(--text-sub);font-weight:700;margin-top:2px;}
-  .deals-more{display:block;width:100%;margin:2px 0 6px;padding:8px;border:1px solid #EBD9C6;background:var(--card);border-radius:12px;font:inherit;font-size:12.5px;font-weight:700;color:var(--text-sub);cursor:pointer;}
-  /* 12-09 오늘의 특가 · 많이 팔리는 베스트(토스 하루특가·베스트 · toss_hub.json · 걸러서 12개까지) */
-  .tdeals{margin:4px 18px 10px;padding:13px 14px 6px;background:#F4F8FF;border:1.5px solid #CFE0FB;border-radius:var(--radius);scroll-margin-top:12px;}
-  .tdeals[hidden]{display:none;}
-  .tdeals.below{margin-top:16px;}
-  .ttabs{display:flex;gap:6px;margin:6px 0 4px;}
-  .ttab{flex:1;padding:8px 6px;border:1px solid #CFE0FB;background:#fff;border-radius:12px;font:inherit;font-size:13px;font-weight:800;color:#5B6B82;cursor:pointer;}
-  .ttab[aria-selected="true"]{background:#3182F6;border-color:#3182F6;color:#fff;}
-  .tdeals .deal{border-top-color:#DCE7F8;}
-  .strike{font-size:11.5px;color:var(--text-sub);font-weight:600;text-decoration:line-through;margin-left:5px;}
-  .stars{display:block;font-size:11px;color:var(--text-sub);font-weight:700;margin-top:1px;}
+  .dtabs{display:flex;gap:6px;overflow-x:auto;padding:0 14px;margin:8px 0;scrollbar-width:none;}
+  .dtabs::-webkit-scrollbar{display:none;}
+  .dtab{flex:0 0 auto;padding:6px 11px;border:1px solid #EBD9C6;background:var(--card);border-radius:999px;font:inherit;font-size:12.5px;font-weight:800;color:var(--text-sub);cursor:pointer;}
+  .dtab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .drow{display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:14px;padding:0 14px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  .drow::-webkit-scrollbar{display:none;}
+  .dcard{flex:0 0 124px;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:3px;padding:7px;background:var(--card);border:1px solid #EBD9C6;border-radius:14px;text-decoration:none;color:inherit;}
+  .dcard:active{transform:scale(.98);}
+  .dimg{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#F6EBDC;font-size:28px;}
+  .dimg img{width:100%;height:100%;object-fit:cover;}
+  .dmeta{display:flex;gap:4px;flex-wrap:wrap;min-height:17px;}
+  .dmeta .store{font-size:10px;padding:1px 6px;}
+  .dprice{font-size:14px;font-weight:900;color:var(--text);}
+  .pct{color:#D9452B;margin-right:3px;}
+  .dname{font-size:12px;line-height:1.35;font-weight:600;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .dsub{font-size:10.5px;line-height:1.3;color:var(--text-sub);font-weight:700;}
+  .noprice{font-size:11.5px;color:var(--text-sub);font-weight:700;}
   .low30{font-size:10px;font-weight:800;color:#1B64DA;background:#E8F1FE;padding:1px 6px;border-radius:6px;flex-shrink:0;}
-  .tdeals .deals-more{border-color:#DCE7F8;}
   footer{text-align:center;font-size:12px;color:#B0A593;padding:22px 20px 8px;}
   footer a{color:var(--brand);text-decoration:none;font-weight:700;}
 </style>
@@ -117,8 +111,7 @@
     <div class="socials" id="socials"></div>
   </div>
   <div class="notice" id="notice"></div>
-  <section class="deals" id="deals" hidden aria-label="최근 카톡·쓰레드 특가"></section>
-  <section class="tdeals" id="today" hidden aria-label="오늘의 특가 · 많이 팔리는 베스트"></section>
+  <section class="deals" id="deals" hidden aria-label="오늘 특가"></section>
   <div class="toolbar">
     <div class="search-box">
       <div class="search-inner">
@@ -395,123 +388,73 @@ function renderList(){
   });
 }
 
-/* 최근 특가 — kakao_auto/hub_deals.py 가 만드는 deals.json. 없거나 깨져도 상품 목록엔 영향 없음.
-   expires_at 지난 칸·price_until 지난 가격은 여기서도 숨김(PC 가 꺼져 파일이 안 바뀌어도 옛 가격이 안 남게). */
-function renderDeals(d){
+/* 특가 한 칸 — deals.json(kakao_auto/hub_deals.py · 카톡·쓰레드에서 나눈 딜) + toss_hub.json(kakao_auto/toss_hub.py · 토스 하루특가·베스트).
+   탭 = 카톡·쓰레드 / 토스 하루특가 / 베스트(빈 탭은 안 보임) · 카드 = 옆으로 넘김.
+   expires_at 지난 칸·price_until 지난 가격은 여기서도 숨김(PC 가 꺼져 파일이 안 바뀌어도 옛 가격이 안 남게). 파일이 없거나 깨져도 상품 목록엔 영향 없음.
+   옛 주소 #deals(카톡 공지)·#today 는 이 칸으로 옴(#today = 토스 하루특가 탭). */
+function renderDealStrip(dk, dt){
   const el = document.getElementById("deals");
   if (!el) return;
   const now = Date.now();
-  const items = ((d && d.deals) || []).filter(x => {
-    const e = Date.parse(x.expires_at || "");
-    return safeUrl(x.link) && !isNaN(e) && e > now;
-  });
-  if (!items.length) { el.hidden = true; el.innerHTML = ""; return; }
+  const live = x => safeUrl(x.link) && Date.parse(x.expires_at || "") > now;
+  const tossOk = x => live(x) && /^https:\/\/toss\.shopping\//.test(safeUrl(x.link));
+  const TABS = [
+    { key: "deal", label: "카톡·쓰레드 특가", items: ((dk && dk.deals) || []).filter(live) },
+    { key: "today", label: "토스 하루특가", items: ((dt && dt.today) || []).filter(tossOk) },
+    { key: "best", label: "토스 베스트", items: ((dt && dt.best) || []).filter(tossOk) },
+  ].filter(t => t.items.length);
+  if (!TABS.length) { el.hidden = true; el.innerHTML = ""; return; }
+  // 사진 있는 카드 먼저(같은 줄 안 순서는 그대로) — 빈 🔥 칸이 앞에 몰려 보이지 않게
+  const hasImg = x => /^img\/[dt]\/[A-Za-z0-9_]+\.jpg$/.test(x.img || "");
+  TABS.forEach(t => { t.items = t.items.filter(hasImg).concat(t.items.filter(x => !hasImg(x))); });
   // 영상에서 특정 상품(?pick=)을 보러 온 사람은 그 상품이 먼저 → 특가 칸은 목록 아래로
-  if (PICK_RAW && location.hash !== "#deals") {
+  if (PICK_RAW && location.hash !== "#deals" && location.hash !== "#today") {
     el.classList.add("below");
     const ftEl = document.getElementById("ft");
     if (ftEl && ftEl.parentNode) ftEl.parentNode.insertBefore(el, ftEl);
   }
-  const SHOW = 4;
-  const row = (x, i) => {
-    const s = STORES[x.store] || FALLBACK;
+  const stampOf = v => { v = String(v || ""); return v.length >= 13 ? (v.slice(5,7) + "/" + v.slice(8,10) + " " + v.slice(11,13) + "시 확인") : ""; };
+  const card = (x, i, key) => {
+    const store = key === "deal" ? (x.store || "쿠팡") : "토스";
+    const s = STORES[store] || FALLBACK;
     const pu = Date.parse(x.price_until || "");
     const showPrice = x.price && !isNaN(pu) && pu > now;
-    const v = String(x.verified_at || "");
-    const stamp = (showPrice && v.length >= 13) ? (v.slice(5,7) + "/" + v.slice(8,10) + " " + v.slice(11,13) + "시 확인") : "";
-    const via = (x.via || []).map(t => '<span class="via">' + E(t) + '</span>').join("");
-    const priceHtml = showPrice
-      ? '<span class="price">' + (x.discount_pct ? '<span class="pct">' + E(x.discount_pct) + '%</span>' : '') + E(x.price) +
-          (stamp ? '<span class="stamp">' + E(stamp) + '</span>' : '') + (x.benefit ? '<span class="benefit">' + E(x.benefit) + '</span>' : '') + '</span>'
-      : '<span class="noprice">가격은 ' + E(x.store || "쿠팡") + ' 화면에서 확인</span>';
-    return '<a class="deal" data-i="' + i + '"' + (i >= SHOW ? ' hidden' : '') + ' href="' + E(safeUrl(x.link)) + '" target="_blank" rel="noopener nofollow sponsored">' +
-      ((x.img && /^img\/d\/[A-Za-z0-9_]+\.jpg$/.test(x.img))
-        ? '<span class="thumb"><img src="' + E(x.img) + '" alt="" loading="lazy"></span>'
-        : '<span class="thumb">' + E(x.icon || "🔥") + '</span>') +
-      '<span class="info"><span class="meta"><span class="store" style="background:' + s.bg + ';color:' + s.text + '">' + E(x.store) + '</span>' + via + '</span>' +
-      '<span class="name">' + E(x.name) + '</span>' + priceHtml + '</span><span class="go">›</span></a>';
+    const pct = key === "deal" ? x.discount_pct : x.pct;
+    const imgOk = x.img && (key === "deal" ? /^img\/d\/[A-Za-z0-9_]+\.jpg$/ : /^img\/t\/[0-9]+\.jpg$/).test(x.img);
+    const sub = showPrice
+      ? [x.rating ? "★" + x.rating : "", x.benefit || "", stampOf(x.verified_at)].filter(Boolean).map(E).join(" · ")
+      : "";
+    return '<a class="dcard" data-i="' + i + '" href="' + E(safeUrl(x.link)) + '" target="_blank" rel="noopener nofollow sponsored">' +
+      '<span class="dimg">' + (imgOk ? '<img src="' + E(x.img) + '" alt="" loading="lazy">' : E(x.icon || "🔥")) + '</span>' +
+      '<span class="dmeta"><span class="store" style="background:' + s.bg + ';color:' + s.text + '">' + E(store) + '</span>' +
+        (x.low30 ? '<span class="low30">30일 최저</span>' : '') + '</span>' +
+      (showPrice
+        ? '<span class="dprice">' + (pct ? '<span class="pct">' + E(pct) + '%</span>' : '') + E(x.price) + '</span>'
+        : '<span class="noprice">가격은 ' + E(store) + ' 화면에서</span>') +
+      '<span class="dname">' + E(x.name) + '</span>' +
+      (sub ? '<span class="dsub">' + sub + '</span>' : '') + '</a>';
   };
-  el.innerHTML = '<div class="deals-h"><span class="deals-t">🔥 최근 카톡·쓰레드 특가</span><span class="deals-s">최근 3일 · 가격은 확인 시각 기준</span></div>' +
-    items.map(row).join("") +
-    (items.length > SHOW ? '<button class="deals-more" type="button">더 보기 (' + (items.length - SHOW) + ')</button>' : '');
-  el.hidden = false;
-  el.querySelectorAll("a.deal").forEach(a => a.addEventListener("click", function(){
-    const x = items[Number(a.getAttribute("data-i"))] || {};
-    track("product_click", { store: x.store, name: "deal:" + (x.name || ""), cat: x.cat, position: "deal" + (Number(a.getAttribute("data-i")) + 1) });
-  }));
-  const more = el.querySelector(".deals-more");
-  if (more) more.addEventListener("click", function(){ el.querySelectorAll("a.deal[hidden]").forEach(a => { a.hidden = false; }); more.remove(); });
-}
-/* 오늘의 특가 · 많이 팔리는 베스트 — kakao_auto/toss_hub.py 가 만드는 toss_hub.json(토스 하루특가·베스트 · 우리 쉐어링크 · 걸러서).
-   expires_at 지난 칸·price_until 지난 가격은 여기서도 숨김. 없거나 깨져도 다른 칸엔 영향 없음. */
-function renderToss(d){
-  const el = document.getElementById("today");
-  if (!el) return;
-  const now = Date.now();
-  const ok = x => /^https:\/\/toss\.shopping\//.test(safeUrl(x.link)) && Date.parse(x.expires_at || "") > now;
-  const tabs = { today: ((d && d.today) || []).filter(ok), best: ((d && d.best) || []).filter(ok) };
-  if (!tabs.today.length && !tabs.best.length) { el.hidden = true; el.innerHTML = ""; return; }
-  if (PICK_RAW && location.hash !== "#today") {
-    el.classList.add("below");
-    const ftEl = document.getElementById("ft");
-    if (ftEl && ftEl.parentNode) ftEl.parentNode.insertBefore(el, ftEl);
-  }
-  const SHOW = 5;
-  const s = STORES["토스"] || FALLBACK;
-  const row = (x, i, tab) => {
-    const pu = Date.parse(x.price_until || "");
-    const showPrice = x.price && !isNaN(pu) && pu > now;
-    const v = String(x.verified_at || "");
-    const stamp = (showPrice && v.length >= 13) ? (v.slice(5,7) + "/" + v.slice(8,10) + " " + v.slice(11,13) + "시 확인") : "";
-    const priceHtml = showPrice
-      ? '<span class="price">' + (x.pct ? '<span class="pct">' + E(x.pct) + '%</span>' : '') + E(x.price) +
-          (x.orig ? '<span class="strike">' + E(x.orig) + '</span>' : '') + '</span>'
-      : '<span class="noprice">가격은 토스 화면에서 확인</span>';
-    const stars = (x.rating ? '★ ' + E(x.rating) : '') + (x.reviews ? ' (' + E(Number(x.reviews).toLocaleString("ko-KR")) + ')' : '') + (stamp ? ' · ' + E(stamp) : '');
-    return '<a class="deal" data-t="' + tab + '" data-i="' + i + '"' + (i >= SHOW ? ' hidden' : '') + ' href="' + E(safeUrl(x.link)) + '" target="_blank" rel="noopener nofollow sponsored">' +
-      ((x.img && /^img\/t\/[0-9]+\.jpg$/.test(x.img))
-        ? '<span class="thumb"><img src="' + E(x.img) + '" alt="" loading="lazy"></span>'
-        : '<span class="thumb">🔥</span>') +
-      '<span class="info"><span class="meta"><span class="store" style="background:' + s.bg + ';color:' + s.text + '">토스</span>' +
-      (x.low30 ? '<span class="low30">30일 최저가</span>' : '') + '</span>' +
-      '<span class="name">' + E(x.name) + '</span>' + priceHtml + (stars ? '<span class="stars">' + stars + '</span>' : '') + '</span><span class="go">›</span></a>';
-  };
-  let cur = tabs.today.length ? "today" : "best";
+  let cur = (location.hash === "#today" && TABS.some(t => t.key === "today")) ? "today" : TABS[0].key;
   const draw = () => {
-    const list = tabs[cur];
-    el.innerHTML = '<div class="deals-h"><span class="deals-t">⚡ 오늘의 특가 · 베스트</span><span class="deals-s">토스쇼핑 · 별점 4.5+ · 가격은 확인 시각 기준</span></div>' +
-      '<div class="ttabs" role="tablist">' +
-      (tabs.today.length ? '<button class="ttab" type="button" role="tab" data-tab="today" aria-selected="' + (cur === "today") + '">오늘의 특가 ' + tabs.today.length + '</button>' : '') +
-      (tabs.best.length ? '<button class="ttab" type="button" role="tab" data-tab="best" aria-selected="' + (cur === "best") + '">많이 팔리는 베스트 ' + tabs.best.length + '</button>' : '') +
-      '</div>' + list.map((x, i) => row(x, i, cur)).join("") +
-      (list.length > SHOW ? '<button class="deals-more" type="button">더 보기 (' + (list.length - SHOW) + ')</button>' : '');
-    el.querySelectorAll(".ttab").forEach(b => b.addEventListener("click", function(){ cur = b.getAttribute("data-tab"); draw(); }));
-    el.querySelectorAll("a.deal").forEach(a => a.addEventListener("click", function(){
-      const x = tabs[cur][Number(a.getAttribute("data-i"))] || {};
-      track("product_click", { store: "토스", name: "toss_" + cur + ":" + (x.name || ""), cat: cur, position: cur + (Number(a.getAttribute("data-i")) + 1) });
+    const tab = TABS.find(t => t.key === cur) || TABS[0];
+    el.innerHTML = '<span id="today"></span><div class="deals-h"><span class="deals-t">🔥 오늘 특가</span><span class="deals-s">옆으로 넘겨 보기 · 가격은 확인 시각 기준</span></div>' +
+      (TABS.length > 1 ? '<div class="dtabs" role="tablist">' + TABS.map(t =>
+        '<button class="dtab" type="button" role="tab" data-tab="' + t.key + '" aria-selected="' + (t.key === tab.key) + '">' + E(t.label) + ' ' + t.items.length + '</button>').join("") + '</div>' : '') +
+      '<div class="drow" role="list">' + tab.items.map((x, i) => card(x, i, tab.key)).join("") + '</div>';
+    el.querySelectorAll(".dtab").forEach(b => b.addEventListener("click", function(){ cur = b.getAttribute("data-tab"); draw(); }));
+    el.querySelectorAll("a.dcard").forEach(a => a.addEventListener("click", function(){
+      const x = tab.items[Number(a.getAttribute("data-i"))] || {};
+      const n = Number(a.getAttribute("data-i")) + 1;
+      if (tab.key === "deal") track("product_click", { store: x.store, name: "deal:" + (x.name || ""), cat: x.cat, position: "deal" + n });
+      else track("product_click", { store: "토스", name: "toss_" + tab.key + ":" + (x.name || ""), cat: tab.key, position: tab.key + n });
     }));
-    const more = el.querySelector(".deals-more");
-    if (more) more.addEventListener("click", function(){ el.querySelectorAll("a.deal[hidden]").forEach(a => { a.hidden = false; }); more.remove(); });
   };
   draw();
   el.hidden = false;
+  if (location.hash === "#deals" || location.hash === "#today") el.scrollIntoView({ block: "start" });
 }
-fetch("toss_hub.json", {cache:"no-store"})
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    renderToss(d);
-    const el = document.getElementById("today");
-    if (location.hash === "#today" && el && !el.hidden) el.scrollIntoView({ block: "start" });
-  })
-  .catch(() => {});
-fetch("deals.json", {cache:"no-store"})
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    renderDeals(d);
-    const el = document.getElementById("deals");
-    if (location.hash === "#deals" && el && !el.hidden) el.scrollIntoView({ block: "start" });
-  })
-  .catch(() => {});
+const _getJson = u => fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);
+Promise.all([_getJson("deals.json"), _getJson("toss_hub.json")]).then(([dk, dt]) => renderDealStrip(dk, dt)).catch(() => {});
 
 fetch("products.json", {cache:"no-store"})
   .then(r=>{ if(!r.ok) throw new Error("not found"); return r.json(); })
