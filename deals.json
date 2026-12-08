@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-08T18:24+09:00",
+ "updated_at": "2026-12-08T21:00+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_7411095382",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "더단백 드링크 초코, 250ml, 36개",
+   "icon": "🔥",
+   "img": "img/d/7411095382.jpg",
+   "price": "40,920원",
+   "orig_price": "69,600원",
+   "discount_pct": "41",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-08T13:12+09:00",
+   "price_until": "2026-12-09T01:12+09:00",
+   "expires_at": "2026-12-09T01:12+09:00",
+   "shared_at": "2026-12-08T21:00+09:00",
+   "link": "https://link.coupang.com/a/jeYgpDAfMy"
+  },
+  {
+   "id": "cpg_6671403125",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "닥터유 다이제 초코, 312g, 2개",
+   "icon": "🔥",
+   "img": "",
+   "price": "5,550원",
+   "orig_price": "9,000원",
+   "discount_pct": "38",
+   "benefit": "",
+   "verified_at": "2026-12-08T18:13+09:00",
+   "price_until": "2026-12-09T06:13+09:00",
+   "expires_at": "2026-12-09T06:13+09:00",
+   "shared_at": "2026-12-08T21:00+09:00",
+   "link": "https://link.coupang.com/a/jjoscvTVm0"
+  },
+  {
+   "id": "cpg_9571994120",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "세니엘 로봇청소기 세제 로보락 호환 클리너 세정제 세정액 1L, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "8,170원",
+   "orig_price": "10,900원",
+   "discount_pct": "25",
+   "benefit": "",
+   "verified_at": "2026-12-08T18:13+09:00",
+   "price_until": "2026-12-09T06:13+09:00",
+   "expires_at": "2026-12-09T06:13+09:00",
+   "shared_at": "2026-12-08T21:00+09:00",
+   "link": "https://link.coupang.com/a/jjoslN5ACi"
+  },
   {
    "id": "cpg_9749293489",
    "kind": "deal",
@@ -192,69 +255,6 @@
    "expires_at": "2026-12-08T21:13+09:00",
    "shared_at": "2026-12-08T12:00+09:00",
    "link": "https://link.coupang.com/a/jiLPjpai7g"
-  },
-  {
-   "id": "cpg_2788452",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "물먹는하마 습기제거제 옷장용, 300g, 16개",
-   "icon": "🔥",
-   "img": "img/d/2788452.jpg",
-   "price": "18,150원",
-   "orig_price": "33,800원",
-   "discount_pct": "46",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-08T09:13+09:00",
-   "price_until": "2026-12-08T21:13+09:00",
-   "expires_at": "2026-12-08T21:13+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPthbwl2"
-  },
-  {
-   "id": "cpg_7136860724",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "달팽이리빙 퀴진드마망 자동 오픈 계란 한판 보관함 3단 30구",
-   "icon": "🔥",
-   "img": "img/d/7136860724.jpg",
-   "price": "7,120원",
-   "orig_price": "18,000원",
-   "discount_pct": "60",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-08T09:13+09:00",
-   "price_until": "2026-12-08T21:13+09:00",
-   "expires_at": "2026-12-08T21:13+09:00",
-   "shared_at": "2026-12-08T10:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPMus5bU"
-  },
-  {
-   "id": "cpg_6714273287",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개",
-   "icon": "🔥",
-   "img": "img/d/6714273287.jpg",
-   "price": "8,580원",
-   "orig_price": "14,680원",
-   "discount_pct": "41",
-   "benefit": "",
-   "verified_at": "2026-12-08T09:13+09:00",
-   "price_until": "2026-12-08T21:13+09:00",
-   "expires_at": "2026-12-08T21:13+09:00",
-   "shared_at": "2026-12-08T10:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPVLPZQG"
   }
  ]
 }
