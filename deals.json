@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T08:14+09:00",
+ "updated_at": "2026-12-09T08:34+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -24,9 +24,52 @@
    "link": "https://link.coupang.com/a/jeYgpDAfMy"
   },
   {
-   "id": "cpg_9749293489",
-   "kind": "pick",
+   "id": "cpg_6671403125",
+   "kind": "deal",
    "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "닥터유 다이제 초코, 312g, 2개",
+   "icon": "🔥",
+   "img": "img/d/6671403125.jpg",
+   "price": "5,550원",
+   "orig_price": "9,000원",
+   "discount_pct": "38",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
+   "shared_at": "2026-12-08T21:00+09:00",
+   "link": "https://link.coupang.com/a/jjoscvTVm0"
+  },
+  {
+   "id": "cpg_9571994120",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "세니엘 로봇청소기 세제 로보락 호환 클리너 세정제 세정액 1L, 1개",
+   "icon": "🔥",
+   "img": "img/d/9571994120.jpg",
+   "price": "8,170원",
+   "orig_price": "10,900원",
+   "discount_pct": "25",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
+   "shared_at": "2026-12-08T21:00+09:00",
+   "link": "https://link.coupang.com/a/jjoslN5ACi"
+  },
+  {
+   "id": "cpg_9749293489",
+   "kind": "deal",
+   "via": [
+    "카톡",
     "쓰레드"
    ],
    "store": "쿠팡",
@@ -34,13 +77,13 @@
    "name": "아크룬 쿠션 남성 스포츠 발가락양말 중목 5켤레",
    "icon": "🔥",
    "img": "img/d/9749293489.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
+   "price": "14,900원",
+   "orig_price": "48,900원",
+   "discount_pct": "69",
    "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T18:16+09:00",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
    "shared_at": "2026-12-08T18:16+09:00",
    "link": "https://link.coupang.com/a/jiLQeMOpHM"
   },
@@ -59,11 +102,53 @@
    "orig_price": "5,280원",
    "discount_pct": "17",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
    "shared_at": "2026-12-08T17:00+09:00",
    "link": "https://link.coupang.com/a/jiLN0ZQsmW"
+  },
+  {
+   "id": "cpg_9016490184",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "기꼬만 진한 다시 혼쯔유, 3개, 500ml",
+   "icon": "🔥",
+   "img": "img/d/9016490184.jpg",
+   "price": "7,400원",
+   "orig_price": "7,710원",
+   "discount_pct": "4",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
+   "shared_at": "2026-12-08T17:00+09:00",
+   "link": "https://link.coupang.com/a/ji2VIIBMJM"
+  },
+  {
+   "id": "cpg_7821543966",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "클룹 제로소다 포도, 250ml, 48개",
+   "icon": "🔥",
+   "img": "img/d/7821543966.jpg",
+   "price": "37,310원",
+   "orig_price": "90,000원",
+   "discount_pct": "58",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
+   "shared_at": "2026-12-08T17:00+09:00",
+   "link": "https://link.coupang.com/a/ji2VSnxpbU"
   },
   {
    "id": "cpg_9778472837",
@@ -123,9 +208,9 @@
    "orig_price": "33,800원",
    "discount_pct": "49",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
    "shared_at": "2026-12-08T12:00+09:00",
    "link": "https://link.coupang.com/a/jiLPthbwl2"
   },
@@ -144,118 +229,32 @@
    "orig_price": "18,000원",
    "discount_pct": "60",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
    "shared_at": "2026-12-08T10:00+09:00",
    "link": "https://link.coupang.com/a/jiLPMus5bU"
   },
   {
-   "id": "cpg_9498961911",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "롯데웰푸드 칙촉, 168g, 2개",
-   "icon": "🔥",
-   "img": "img/d/9498961911.jpg",
-   "price": "66,130원",
-   "orig_price": "144,000원",
-   "discount_pct": "54",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-07T17:00+09:00",
-   "link": "https://link.coupang.com/a/jhnUEjvc04"
-  },
-  {
-   "id": "cpg_7104715540",
-   "kind": "deal",
-   "via": [
-    "카톡",
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "락앤락 비스프리 모듈러 정사각 밀폐용기, 1개입, 8개",
-   "icon": "🔥",
-   "img": "img/d/7104715540.jpg",
-   "price": "31,780원",
-   "orig_price": "82,000원",
-   "discount_pct": "61",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-07T14:56+09:00",
-   "link": "https://link.coupang.com/a/jg6PU77sn6"
-  },
-  {
-   "id": "cpg_8193331535",
-   "kind": "deal",
-   "via": [
-    "카톡",
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "엠비코 국내산 다용도 팬트리 리빙박스 L, 그레이, 4개",
-   "icon": "🔥",
-   "img": "img/d/8193331535.jpg",
-   "price": "13,900원",
-   "orig_price": "17,900원",
-   "discount_pct": "22",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-07T12:26+09:00",
-   "link": "https://link.coupang.com/a/jg6Qd6xlx7"
-  },
-  {
-   "id": "cpg_9046858036",
+   "id": "cpg_6714273287",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "코카콜라 제로 제로 무라벨, 370ml, 18개",
+   "name": "첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개",
    "icon": "🔥",
-   "img": "img/d/9046858036.jpg",
-   "price": "16,550원",
-   "orig_price": "20,900원",
-   "discount_pct": "20",
+   "img": "img/d/6714273287.jpg",
+   "price": "9,340원",
+   "orig_price": "14,680원",
+   "discount_pct": "36",
    "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-07T12:00+09:00",
-   "link": "https://link.coupang.com/a/jeYgy69U16"
-  },
-  {
-   "id": "cpg_9629677895",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "자연별곡 칼칼한 김치어묵 우동전골 2인분 (냉동), 630g, 2개",
-   "icon": "🔥",
-   "img": "img/d/9629677895.jpg",
-   "price": "12,490원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-07T12:00+09:00",
-   "link": "https://link.coupang.com/a/jg6Q5y5nps"
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
+   "shared_at": "2026-12-08T10:00+09:00",
+   "link": "https://link.coupang.com/a/jiLPVLPZQG"
   }
  ]
 }
