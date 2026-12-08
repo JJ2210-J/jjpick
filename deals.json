@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-08T17:00+09:00",
+ "updated_at": "2026-12-08T18:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9749293489",
+   "kind": "deal",
+   "via": [
+    "카톡",
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "아크룬 쿠션 남성 스포츠 발가락양말 중목 5켤레",
+   "icon": "🔥",
+   "img": "img/d/9749293489.jpg",
+   "price": "14,900원",
+   "orig_price": "48,900원",
+   "discount_pct": "69",
+   "benefit": "",
+   "verified_at": "2026-12-08T09:13+09:00",
+   "price_until": "2026-12-08T21:13+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T18:16+09:00",
+   "link": "https://link.coupang.com/a/jiLQeMOpHM"
+  },
   {
    "id": "cpg_7649884594",
    "kind": "deal",
@@ -191,27 +213,6 @@
    "expires_at": "2026-12-08T21:13+09:00",
    "shared_at": "2026-12-08T12:00+09:00",
    "link": "https://link.coupang.com/a/jiLPthbwl2"
-  },
-  {
-   "id": "cpg_9749293489",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "아크룬 쿠션 남성 스포츠 발가락양말 중목 5켤레",
-   "icon": "🔥",
-   "img": "img/d/9749293489.jpg",
-   "price": "14,900원",
-   "orig_price": "48,900원",
-   "discount_pct": "69",
-   "benefit": "",
-   "verified_at": "2026-12-08T09:13+09:00",
-   "price_until": "2026-12-08T21:13+09:00",
-   "expires_at": "2026-12-08T21:13+09:00",
-   "shared_at": "2026-12-08T10:01+09:00",
-   "link": "https://link.coupang.com/a/jiLQeMOpHM"
   },
   {
    "id": "cpg_7136860724",
