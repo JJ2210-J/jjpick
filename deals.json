@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T01:22+09:00",
+ "updated_at": "2026-12-09T02:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -151,28 +151,6 @@
    "link": "https://link.coupang.com/a/jiLPCL88se"
   },
   {
-   "id": "cpg_9472473568",
-   "kind": "deal",
-   "via": [
-    "카톡",
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "한누네 국내생산 다용도 냉장고 정리함, 4개",
-   "icon": "🔥",
-   "img": "img/d/9472473568.jpg",
-   "price": "15,900원",
-   "orig_price": "47,000원",
-   "discount_pct": "66",
-   "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jeYf5yCKFU"
-  },
-  {
    "id": "cpg_4852504331",
    "kind": "deal",
    "via": [
@@ -255,6 +233,27 @@
    "expires_at": "2026-12-09T12:01+09:00",
    "shared_at": "2026-12-08T10:00+09:00",
    "link": "https://link.coupang.com/a/jiLPMus5bU"
+  },
+  {
+   "id": "cpg_7429410266",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "위칙 소독 섬유유연제 본품, 2L, 2개",
+   "icon": "🔥",
+   "img": "img/d/7429410266.jpg",
+   "price": "23,070원",
+   "orig_price": "39,800원",
+   "discount_pct": "42",
+   "benefit": "",
+   "verified_at": "2026-12-08T18:13+09:00",
+   "price_until": "2026-12-09T06:13+09:00",
+   "expires_at": "2026-12-09T06:13+09:00",
+   "shared_at": "2026-12-08T10:00+09:00",
+   "link": "https://link.coupang.com/a/jiLP494bHU"
   }
  ]
 }
