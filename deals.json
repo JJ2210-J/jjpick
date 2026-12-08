@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-09T08:34+09:00",
+ "updated_at": "2026-12-09T08:41+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_6927343547",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "흥화신바람 국내생산 빨래건조대",
+   "icon": "🔥",
+   "img": "img/d/6927343547.jpg",
+   "price": "18,500원",
+   "orig_price": "24,500원",
+   "discount_pct": "24",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:32+09:00",
+   "price_until": "2026-12-09T20:32+09:00",
+   "expires_at": "2026-12-09T20:32+09:00",
+   "shared_at": "2026-12-09T08:41+09:00",
+   "link": "https://link.coupang.com/a/jkmjJ7kyjY"
+  },
+  {
+   "id": "tsc_480585869",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "3대째 달인 광천김, 4g, 40봉",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,900원",
+   "orig_price": "23,900원",
+   "discount_pct": "58",
+   "benefit": "",
+   "verified_at": "2026-12-09T07:10+09:00",
+   "price_until": "2026-12-09T19:10+09:00",
+   "expires_at": "2026-12-09T19:10+09:00",
+   "shared_at": "2026-12-09T08:40+09:00",
+   "link": "https://toss.shopping/_m/Fo5NLgev"
+  },
+  {
+   "id": "tsc_1776195759",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "베네틴 플랜트 프로틴 쉐이크 아이솔레이트 곡물맛, 2kg, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "22,410원",
+   "orig_price": "53,000원",
+   "discount_pct": "57",
+   "benefit": "",
+   "verified_at": "2026-12-09T07:10+09:00",
+   "price_until": "2026-12-09T19:10+09:00",
+   "expires_at": "2026-12-09T19:10+09:00",
+   "shared_at": "2026-12-09T08:40+09:00",
+   "link": "https://toss.shopping/_m/VDhkDkfA"
+  },
+  {
+   "id": "tsc_146053115",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "로마나 황금 고구마칩, 320g, 4개",
+   "icon": "🔥",
+   "img": "",
+   "price": "11,900원",
+   "orig_price": "39,600원",
+   "discount_pct": "69",
+   "benefit": "",
+   "verified_at": "2026-12-09T07:10+09:00",
+   "price_until": "2026-12-09T19:10+09:00",
+   "expires_at": "2026-12-09T19:10+09:00",
+   "shared_at": "2026-12-09T08:40+09:00",
+   "link": "https://toss.shopping/_m/dXVc54vB"
+  },
   {
    "id": "cpg_7411095382",
    "kind": "deal",
@@ -171,90 +255,6 @@
    "expires_at": "2026-12-09T20:10+09:00",
    "shared_at": "2026-12-08T13:16+09:00",
    "link": "https://link.coupang.com/a/jhnUunJkgS"
-  },
-  {
-   "id": "cpg_4852504331",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 이동접이식 빨래건조대 특대형",
-   "icon": "🔥",
-   "img": "img/d/4852504331.jpg",
-   "price": "24,890원",
-   "orig_price": "54,900원",
-   "discount_pct": "54",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jiLO9cusY8"
-  },
-  {
-   "id": "cpg_2788452",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "물먹는하마 습기제거제 옷장용, 300g, 16개",
-   "icon": "🔥",
-   "img": "img/d/2788452.jpg",
-   "price": "17,200원",
-   "orig_price": "33,800원",
-   "discount_pct": "49",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:32+09:00",
-   "price_until": "2026-12-09T20:32+09:00",
-   "expires_at": "2026-12-09T20:32+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPthbwl2"
-  },
-  {
-   "id": "cpg_7136860724",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "달팽이리빙 퀴진드마망 자동 오픈 계란 한판 보관함 3단 30구",
-   "icon": "🔥",
-   "img": "img/d/7136860724.jpg",
-   "price": "7,120원",
-   "orig_price": "18,000원",
-   "discount_pct": "60",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:32+09:00",
-   "price_until": "2026-12-09T20:32+09:00",
-   "expires_at": "2026-12-09T20:32+09:00",
-   "shared_at": "2026-12-08T10:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPMus5bU"
-  },
-  {
-   "id": "cpg_6714273287",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개",
-   "icon": "🔥",
-   "img": "img/d/6714273287.jpg",
-   "price": "9,340원",
-   "orig_price": "14,680원",
-   "discount_pct": "36",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:32+09:00",
-   "price_until": "2026-12-09T20:32+09:00",
-   "expires_at": "2026-12-09T20:32+09:00",
-   "shared_at": "2026-12-08T10:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPVLPZQG"
   }
  ]
 }
