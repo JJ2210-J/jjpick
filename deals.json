@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T06:24+09:00",
+ "updated_at": "2026-12-09T08:14+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -17,9 +17,9 @@
    "orig_price": "69,600원",
    "discount_pct": "41",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
    "shared_at": "2026-12-08T21:00+09:00",
    "link": "https://link.coupang.com/a/jeYgpDAfMy"
   },
@@ -81,32 +81,11 @@
    "orig_price": "6,200원",
    "discount_pct": "29",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
    "shared_at": "2026-12-08T13:16+09:00",
    "link": "https://link.coupang.com/a/jhnUunJkgS"
-  },
-  {
-   "id": "cpg_7786466981",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "흡습면이 넓어 제습이 빠른 코멧 와이드 습기제거제, 250g, 24개",
-   "icon": "🔥",
-   "img": "img/d/7786466981.jpg",
-   "price": "18,490원",
-   "orig_price": "35,600원",
-   "discount_pct": "48",
-   "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
-   "shared_at": "2026-12-08T12:01+09:00",
-   "link": "https://link.coupang.com/a/jiLPCL88se"
   },
   {
    "id": "cpg_4852504331",
@@ -123,32 +102,11 @@
    "orig_price": "54,900원",
    "discount_pct": "54",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
    "shared_at": "2026-12-08T12:00+09:00",
    "link": "https://link.coupang.com/a/jiLO9cusY8"
-  },
-  {
-   "id": "cpg_7581825284",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 국내생산 홈 접이식 빨래건조대",
-   "icon": "🔥",
-   "img": "img/d/7581825284.jpg",
-   "price": "13,050원",
-   "orig_price": "24,000원",
-   "discount_pct": "45",
-   "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jiLPjpai7g"
   },
   {
    "id": "cpg_2788452",
@@ -207,9 +165,9 @@
    "orig_price": "144,000원",
    "discount_pct": "54",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
    "shared_at": "2026-12-07T17:00+09:00",
    "link": "https://link.coupang.com/a/jhnUEjvc04"
   },
@@ -229,16 +187,17 @@
    "orig_price": "82,000원",
    "discount_pct": "61",
    "benefit": "",
-   "verified_at": "2026-12-09T00:01+09:00",
-   "price_until": "2026-12-09T12:01+09:00",
-   "expires_at": "2026-12-09T12:01+09:00",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
    "shared_at": "2026-12-07T14:56+09:00",
    "link": "https://link.coupang.com/a/jg6PU77sn6"
   },
   {
    "id": "cpg_8193331535",
-   "kind": "pick",
+   "kind": "deal",
    "via": [
+    "카톡",
     "쓰레드"
    ],
    "store": "쿠팡",
@@ -246,15 +205,57 @@
    "name": "엠비코 국내산 다용도 팬트리 리빙박스 L, 그레이, 4개",
    "icon": "🔥",
    "img": "img/d/8193331535.jpg",
-   "price": "",
+   "price": "13,900원",
+   "orig_price": "17,900원",
+   "discount_pct": "22",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
+   "shared_at": "2026-12-07T12:26+09:00",
+   "link": "https://link.coupang.com/a/jg6Qd6xlx7"
+  },
+  {
+   "id": "cpg_9046858036",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "코카콜라 제로 제로 무라벨, 370ml, 18개",
+   "icon": "🔥",
+   "img": "img/d/9046858036.jpg",
+   "price": "16,550원",
+   "orig_price": "20,900원",
+   "discount_pct": "20",
+   "benefit": "",
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
+   "shared_at": "2026-12-07T12:00+09:00",
+   "link": "https://link.coupang.com/a/jeYgy69U16"
+  },
+  {
+   "id": "cpg_9629677895",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "자연별곡 칼칼한 김치어묵 우동전골 2인분 (냉동), 630g, 2개",
+   "icon": "🔥",
+   "img": "img/d/9629677895.jpg",
+   "price": "12,490원",
    "orig_price": "",
    "discount_pct": "",
    "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-10T12:26+09:00",
-   "shared_at": "2026-12-07T12:26+09:00",
-   "link": "https://link.coupang.com/a/jg6Qd6xlx7"
+   "verified_at": "2026-12-09T08:10+09:00",
+   "price_until": "2026-12-09T20:10+09:00",
+   "expires_at": "2026-12-09T20:10+09:00",
+   "shared_at": "2026-12-07T12:00+09:00",
+   "link": "https://link.coupang.com/a/jg6Q5y5nps"
   }
  ]
 }
