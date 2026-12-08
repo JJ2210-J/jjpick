@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-08T13:02+09:00",
+ "updated_at": "2026-12-08T13:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9778472837",
+   "kind": "pick",
+   "via": [
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "팔도 바지락 짬뽕 120g, 4개",
+   "icon": "🔥",
+   "img": "img/d/9778472837.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-11T13:16+09:00",
+   "shared_at": "2026-12-08T13:16+09:00",
+   "link": "https://link.coupang.com/a/jhnUunJkgS"
+  },
   {
    "id": "cpg_7786466981",
    "kind": "deal",
@@ -233,27 +254,6 @@
    "expires_at": "2026-12-10T14:56+09:00",
    "shared_at": "2026-12-07T14:56+09:00",
    "link": "https://link.coupang.com/a/jg6PU77sn6"
-  },
-  {
-   "id": "cpg_8193331535",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "엠비코 국내산 다용도 팬트리 리빙박스 L, 그레이, 4개",
-   "icon": "🔥",
-   "img": "img/d/8193331535.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-10T12:26+09:00",
-   "shared_at": "2026-12-07T12:26+09:00",
-   "link": "https://link.coupang.com/a/jg6Qd6xlx7"
   }
  ]
 }
