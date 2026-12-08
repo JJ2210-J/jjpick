@@ -305,8 +305,11 @@ function renderChips(){
   });
 }
 
+/* 12-08 모음 영상(정리템 6가지 등): ?pick=7,11,5 처럼 번호 여러 개면 그 상품 전부 강조 · 영상 순서대로 위에 */
+const PICK_LIST = /^\d+(?:[,·.\s]+\d+)+$/.test(PICK_RAW) ? PICK_RAW.split(/[,·.\s]+/).map(Number) : [];
 function isPickedItem(p, origNo){
   if (!PICK_RAW) return false;
+  if (PICK_LIST.length) return PICK_LIST.indexOf(origNo) !== -1;
   const qLower = PICK_RAW.toLowerCase();
   if (p.id && String(p.id).toLowerCase() === qLower) return true;
   if (/^\d+$/.test(PICK_RAW)) return Number(PICK_RAW) === origNo;
@@ -333,7 +336,8 @@ function renderList(){
     const storeOk = active==="전체" || x.p.store===active || (!hasSearch && x.picked);
     return storeOk && matchesSearch(x, searchQuery);
   });
-  filtered.sort((a, b) => (b.picked ? 1 : 0) - (a.picked ? 1 : 0));
+  filtered.sort((a, b) => (b.picked ? 1 : 0) - (a.picked ? 1 : 0)
+    || (PICK_LIST.length && a.picked && b.picked ? PICK_LIST.indexOf(a.no) - PICK_LIST.indexOf(b.no) : 0));
   if (countBarEl) {
     countBarEl.textContent = (!hasSearch && active === "전체")
       ? ("총 " + all.length + "개 상품")
@@ -363,7 +367,7 @@ function renderList(){
       '<span class="num" style="background:'+s.color+'">'+no+'</span>'+
       thumb+
       '<span class="info">'+
-        (picked ? '<span class="pick-badge">👆 방금 보신 추천 상품</span>' : '')+
+        (picked ? '<span class="pick-badge">' + (PICK_LIST.length ? '👆 영상 속 상품' : '👆 방금 보신 추천 상품') + '</span>' : '')+
         '<span class="meta">'+
           '<span class="store" style="background:'+s.bg+';color:'+s.text+'">'+E(p.store)+'</span>'+
           '<span class="cat">'+E(p.cat)+'</span>'+
