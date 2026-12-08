@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-08T13:24+09:00",
+ "updated_at": "2026-12-08T17:00+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_7649884594",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "마가렛트 오리지널 8봉입, 176g, 5개",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,580원",
+   "orig_price": "13,200원",
+   "discount_pct": "27",
+   "benefit": "",
+   "verified_at": "2026-12-08T09:13+09:00",
+   "price_until": "2026-12-08T21:13+09:00",
+   "expires_at": "2026-12-08T21:13+09:00",
+   "shared_at": "2026-12-08T17:00+09:00",
+   "link": "https://link.coupang.com/a/jiLN0ZQsmW"
+  },
+  {
+   "id": "cpg_9016490184",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "기꼬만 진한 다시 혼쯔유, 3개, 500ml",
+   "icon": "🔥",
+   "img": "",
+   "price": "8,910원",
+   "orig_price": "14,790원",
+   "discount_pct": "39",
+   "benefit": "",
+   "verified_at": "2026-12-08T13:12+09:00",
+   "price_until": "2026-12-09T01:12+09:00",
+   "expires_at": "2026-12-09T01:12+09:00",
+   "shared_at": "2026-12-08T17:00+09:00",
+   "link": "https://link.coupang.com/a/ji2VIIBMJM"
+  },
+  {
+   "id": "cpg_7821543966",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "클룹 제로소다 포도, 250ml, 48개",
+   "icon": "🔥",
+   "img": "",
+   "price": "14,410원",
+   "orig_price": "36,000원",
+   "discount_pct": "59",
+   "benefit": "",
+   "verified_at": "2026-12-08T13:12+09:00",
+   "price_until": "2026-12-09T01:12+09:00",
+   "expires_at": "2026-12-09T01:12+09:00",
+   "shared_at": "2026-12-08T17:00+09:00",
+   "link": "https://link.coupang.com/a/ji2VSnxpbU"
+  },
   {
    "id": "cpg_9778472837",
    "kind": "pick",
@@ -191,69 +254,6 @@
    "expires_at": "2026-12-08T21:13+09:00",
    "shared_at": "2026-12-08T10:00+09:00",
    "link": "https://link.coupang.com/a/jiLPVLPZQG"
-  },
-  {
-   "id": "cpg_7429410266",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "위칙 소독 섬유유연제 본품, 2L, 2개",
-   "icon": "🔥",
-   "img": "img/d/7429410266.jpg",
-   "price": "12,950원",
-   "orig_price": "39,800원",
-   "discount_pct": "67",
-   "benefit": "",
-   "verified_at": "2026-12-08T09:13+09:00",
-   "price_until": "2026-12-08T21:13+09:00",
-   "expires_at": "2026-12-08T21:13+09:00",
-   "shared_at": "2026-12-08T10:00+09:00",
-   "link": "https://link.coupang.com/a/jiLP494bHU"
-  },
-  {
-   "id": "cpg_7937483270",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "이지앤프리 블랙킵 에디션 냉장고 정리 용기 750ml, 10개입, 1세트",
-   "icon": "🔥",
-   "img": "img/d/7937483270.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-10T21:06+09:00",
-   "shared_at": "2026-12-07T21:06+09:00",
-   "link": "https://link.coupang.com/a/jg6Qny08US"
-  },
-  {
-   "id": "cpg_7104715540",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "락앤락 비스프리 모듈러 정사각 밀폐용기, 1개입, 8개",
-   "icon": "🔥",
-   "img": "img/d/7104715540.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-10T14:56+09:00",
-   "shared_at": "2026-12-07T14:56+09:00",
-   "link": "https://link.coupang.com/a/jg6PU77sn6"
   }
  ]
 }
