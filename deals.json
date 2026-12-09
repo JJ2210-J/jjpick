@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-09T08:41+09:00",
+ "updated_at": "2026-12-09T12:16+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_7431770639",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "코멧 홈 이동식 트롤리 멀티 빨래바구니 3단",
+   "icon": "🔥",
+   "img": "img/d/7431770639.jpg",
+   "price": "15,990원",
+   "orig_price": "25,600원",
+   "discount_pct": "37",
+   "benefit": "",
+   "verified_at": "2026-12-09T11:48+09:00",
+   "price_until": "2026-12-09T23:48+09:00",
+   "expires_at": "2026-12-09T23:48+09:00",
+   "shared_at": "2026-12-09T12:16+09:00",
+   "link": "https://link.coupang.com/a/jkmlnnTVKe"
+  },
+  {
+   "id": "cpg_5655445610",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "코멧 트임형 빨래바구니 2개입",
+   "icon": "🔥",
+   "img": "img/d/5655445610.jpg",
+   "price": "8,990원",
+   "orig_price": "12,890원",
+   "discount_pct": "30",
+   "benefit": "",
+   "verified_at": "2026-12-09T11:48+09:00",
+   "price_until": "2026-12-09T23:48+09:00",
+   "expires_at": "2026-12-09T23:48+09:00",
+   "shared_at": "2026-12-09T12:16+09:00",
+   "link": "https://link.coupang.com/a/jkmjTAcMUu"
+  },
+  {
+   "id": "rss_9b4e2375dd",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "먹거리·생필품",
+   "name": "1+등급 한우 등심 200g+200g 소고기",
+   "icon": "🔥",
+   "img": "",
+   "price": "35,900원",
+   "orig_price": "60,000원",
+   "discount_pct": "40",
+   "benefit": "스토어 알림받기 한 회원 전용가",
+   "verified_at": "2026-12-09T11:52+09:00",
+   "price_until": "2026-12-09T23:52+09:00",
+   "expires_at": "2026-12-09T23:52+09:00",
+   "shared_at": "2026-12-09T12:15+09:00",
+   "link": "https://naver.me/FmG7YkyS"
+  },
+  {
+   "id": "rss_fb1e727286",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,900원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-09T11:20+09:00",
+   "price_until": "2026-12-09T23:20+09:00",
+   "expires_at": "2026-12-09T23:20+09:00",
+   "shared_at": "2026-12-09T12:15+09:00",
+   "link": "https://toss.shopping/_m/BWrX3ynf"
+  },
   {
    "id": "cpg_6927343547",
    "kind": "deal",
@@ -170,91 +254,6 @@
    "expires_at": "2026-12-09T20:32+09:00",
    "shared_at": "2026-12-08T18:16+09:00",
    "link": "https://link.coupang.com/a/jiLQeMOpHM"
-  },
-  {
-   "id": "cpg_7649884594",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "마가렛트 오리지널 8봉입, 176g, 5개",
-   "icon": "🔥",
-   "img": "img/d/7649884594.jpg",
-   "price": "4,330원",
-   "orig_price": "5,280원",
-   "discount_pct": "17",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:32+09:00",
-   "price_until": "2026-12-09T20:32+09:00",
-   "expires_at": "2026-12-09T20:32+09:00",
-   "shared_at": "2026-12-08T17:00+09:00",
-   "link": "https://link.coupang.com/a/jiLN0ZQsmW"
-  },
-  {
-   "id": "cpg_9016490184",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "기꼬만 진한 다시 혼쯔유, 3개, 500ml",
-   "icon": "🔥",
-   "img": "img/d/9016490184.jpg",
-   "price": "7,400원",
-   "orig_price": "7,710원",
-   "discount_pct": "4",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:32+09:00",
-   "price_until": "2026-12-09T20:32+09:00",
-   "expires_at": "2026-12-09T20:32+09:00",
-   "shared_at": "2026-12-08T17:00+09:00",
-   "link": "https://link.coupang.com/a/ji2VIIBMJM"
-  },
-  {
-   "id": "cpg_7821543966",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "클룹 제로소다 포도, 250ml, 48개",
-   "icon": "🔥",
-   "img": "img/d/7821543966.jpg",
-   "price": "37,310원",
-   "orig_price": "90,000원",
-   "discount_pct": "58",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:32+09:00",
-   "price_until": "2026-12-09T20:32+09:00",
-   "expires_at": "2026-12-09T20:32+09:00",
-   "shared_at": "2026-12-08T17:00+09:00",
-   "link": "https://link.coupang.com/a/ji2VSnxpbU"
-  },
-  {
-   "id": "cpg_9778472837",
-   "kind": "deal",
-   "via": [
-    "카톡",
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "팔도 바지락 짬뽕 120g, 4개",
-   "icon": "🔥",
-   "img": "img/d/9778472837.jpg",
-   "price": "4,400원",
-   "orig_price": "6,200원",
-   "discount_pct": "29",
-   "benefit": "",
-   "verified_at": "2026-12-09T08:10+09:00",
-   "price_until": "2026-12-09T20:10+09:00",
-   "expires_at": "2026-12-09T20:10+09:00",
-   "shared_at": "2026-12-08T13:16+09:00",
-   "link": "https://link.coupang.com/a/jhnUunJkgS"
   }
  ]
 }
