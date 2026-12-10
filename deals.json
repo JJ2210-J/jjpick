@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T12:54+09:00",
+ "updated_at": "2026-12-10T17:33+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -12,7 +12,7 @@
    "cat": "생활특가",
    "name": "삼립호빵 4종세트, 단팥 + 고구마 + 야채 + 피자, 1.52kg, 4봉, 1개",
    "icon": "🔥",
-   "img": "",
+   "img": "img/d/t2744895869.jpg",
    "price": "15,800원",
    "orig_price": "",
    "discount_pct": "",
@@ -54,7 +54,7 @@
    "cat": "생활특가",
    "name": "뉴트리오 티덴브러쉬 플라그오프 50p 강아지 덴탈껌 가수분해 간식 츄 양치껌",
    "icon": "🔥",
-   "img": "",
+   "img": "img/d/n13170750051.jpg",
    "price": "17,000원",
    "orig_price": "27,500원",
    "discount_pct": "38",
@@ -159,16 +159,37 @@
    "cat": "먹거리·생필품",
    "name": "스파클 생수, 무라벨, 2L, 18개",
    "icon": "🔥",
-   "img": "",
-   "price": "",
+   "img": "img/d/t56238831.jpg",
+   "price": "6,900원",
    "orig_price": "",
-   "discount_pct": "",
+   "discount_pct": "54",
    "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-10T20:13+09:00",
+   "verified_at": "2026-12-10T10:52+09:00",
+   "price_until": "2026-12-10T22:52+09:00",
+   "expires_at": "2026-12-10T22:52+09:00",
    "shared_at": "2026-12-10T08:40+09:00",
    "link": "https://toss.shopping/_m/d4uOsZMd"
+  },
+  {
+   "id": "rss_fb1e727286",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+   "icon": "🔥",
+   "img": "img/d/t187174093.jpg",
+   "price": "8,340원",
+   "orig_price": "",
+   "discount_pct": "66",
+   "benefit": "",
+   "verified_at": "2026-12-10T10:52+09:00",
+   "price_until": "2026-12-10T22:52+09:00",
+   "expires_at": "2026-12-10T22:52+09:00",
+   "shared_at": "2026-12-09T12:15+09:00",
+   "link": "https://toss.shopping/_m/BWrX3ynf"
   },
   {
    "id": "cpg_4852504331",
