@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:44+09:00",
+ "updated_at": "2026-12-10T22:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,27 +108,6 @@
    "link": "https://naver.me/FJOS5elw"
   },
   {
-   "id": "rss_15479b4468",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "삼립호빵 4종세트, 단팥 + 고구마 + 야채 + 피자, 1.52kg, 4봉, 1개",
-   "icon": "🔥",
-   "img": "img/d/t2744895869.jpg",
-   "price": "15,800원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-10T10:52+09:00",
-   "price_until": "2026-12-10T22:52+09:00",
-   "expires_at": "2026-12-10T22:52+09:00",
-   "shared_at": "2026-12-10T12:17+09:00",
-   "link": "https://toss.shopping/_m/hVUwuA4a"
-  },
-  {
    "id": "rss_5f686016b0",
    "kind": "deal",
    "via": [
@@ -234,25 +213,46 @@
    "link": "https://link.coupang.com/a/jlc2ipHNC0"
   },
   {
-   "id": "rss_f89cf76028",
+   "id": "cpg_9846532208",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
+   "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "스파클 생수, 무라벨, 2L, 18개",
+   "name": "[오픈특가] 파손보상 쫄깃탱탱 맥반석 구운계란 대란 48시간 저온 구운란, 1개, 30구",
    "icon": "🔥",
-   "img": "img/d/t56238831.jpg",
-   "price": "6,900원",
-   "orig_price": "",
-   "discount_pct": "54",
+   "img": "img/d/9846532208.jpg",
+   "price": "9,500원",
+   "orig_price": "18,900원",
+   "discount_pct": "49",
    "benefit": "",
-   "verified_at": "2026-12-10T10:52+09:00",
-   "price_until": "2026-12-10T22:52+09:00",
-   "expires_at": "2026-12-10T22:52+09:00",
-   "shared_at": "2026-12-10T08:40+09:00",
-   "link": "https://toss.shopping/_m/d4uOsZMd"
+   "verified_at": "2026-12-10T17:52+09:00",
+   "price_until": "2026-12-11T05:52+09:00",
+   "expires_at": "2026-12-11T05:52+09:00",
+   "shared_at": "2026-12-09T21:25+09:00",
+   "link": "https://link.coupang.com/a/jkKTscQNkO"
+  },
+  {
+   "id": "cpg_9062524961",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "참그린 트루워시 식기세척기 액체세제, 920ml, 1개",
+   "icon": "🔥",
+   "img": "img/d/9062524961.jpg",
+   "price": "3,450원",
+   "orig_price": "13,540원",
+   "discount_pct": "74",
+   "benefit": "",
+   "verified_at": "2026-12-10T17:52+09:00",
+   "price_until": "2026-12-11T05:52+09:00",
+   "expires_at": "2026-12-11T05:52+09:00",
+   "shared_at": "2026-12-09T18:41+09:00",
+   "link": "https://link.coupang.com/a/jkWBNZoI9s"
   }
  ]
 }
