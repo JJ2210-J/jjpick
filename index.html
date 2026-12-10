@@ -30,6 +30,10 @@
   .kakao-banner-main{font-size:14px;font-weight:800;line-height:1.3;}
   .kakao-banner-sub{font-size:11.5px;color:#5A4B00;font-weight:600;margin-top:2px;}
   .kakao-banner-go{font-size:20px;font-weight:800;color:#5A4B00;flex-shrink:0;}
+  .kakao-prev{display:block;margin-top:7px;padding-top:7px;border-top:1px dashed rgba(90,75,0,.35);font-size:12px;color:#3A3000;font-weight:600;line-height:1.55;}
+  .kakao-prev[hidden]{display:none;}
+  .kakao-prev b{font-weight:800;color:#191919;}
+  .kakao-prev .kp-h{font-size:11px;color:#5A4B00;font-weight:700;}
   .socials{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px;}
   .soc-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--text);background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;text-decoration:none;transition:.12s;}
   .soc-btn:hover{border-color:var(--brand);color:var(--brand);}
@@ -280,9 +284,10 @@ function renderProfile(){
   }
   if (kbEl) {
     if (kakaoUrl) {
-      kbEl.innerHTML = '<a class="kakao-banner" data-ch="kakao" href="'+E(kakaoUrl)+'" target="_blank" rel="noopener"><span><span class="kakao-banner-main">🛒 생활비 아끼는 핫딜 줍줍방 들어가기</span><br><span class="kakao-banner-sub">쿠팡·생필품 할인 · 출근길·점심·퇴근길·밤 + 진짜 핫딜은 바로</span></span><span class="kakao-banner-go">›</span></a>';
+      kbEl.innerHTML = '<a class="kakao-banner" data-ch="kakao" href="'+E(kakaoUrl)+'" target="_blank" rel="noopener"><span><span class="kakao-banner-main">🛒 생활비 아끼는 핫딜 줍줍방 들어가기</span><br><span class="kakao-banner-sub">쿠팡·생필품 할인 · 출근길·점심·퇴근길·밤 + 진짜 핫딜은 바로</span><span class="kakao-prev" id="kakaoPrev" hidden></span></span><span class="kakao-banner-go">›</span></a>';
       kbEl.style.display = "block";
       bindTrackLinks(kbEl);
+      fillKakaoPrev();
     } else {
       kbEl.innerHTML = "";
       kbEl.style.display = "none";
@@ -388,6 +393,22 @@ function renderList(){
   });
 }
 
+/* 카톡방 칸 미리보기 — renderDealStrip(딜 파일)·renderProfile(배너) 둘 중 늦게 끝나는 쪽이 채움 · 글자는 textContent 꼴(E) · 가격은 price_until 안일 때만 */
+let KAKAO_PREV = [];
+function fillKakaoPrev(){
+  const el = document.getElementById("kakaoPrev");
+  if (!el) return;
+  if (!KAKAO_PREV.length) { el.hidden = true; el.innerHTML = ""; return; }
+  const now = Date.now();
+  const short = n => { n = String(n || "").replace(/\s+/g, " ").trim(); return n.length > 18 ? n.slice(0, 17) + "…" : n; };
+  el.innerHTML = '<span class="kp-h">오늘 방에 보낸 특가</span><br>' + KAKAO_PREV.map(x => {
+    const pu = Date.parse(x.price_until || "");
+    const pr = x.price && !isNaN(pu) && pu > now ? ' <b>' + E(x.price) + '</b>' : '';
+    return '· ' + E(short(x.name)) + pr;
+  }).join("<br>");
+  el.hidden = false;
+}
+
 /* 특가 한 칸 — deals.json(kakao_auto/hub_deals.py · 카톡·쓰레드에서 나눈 딜) + toss_hub.json(kakao_auto/toss_hub.py · 토스 하루특가·베스트).
    탭 = 카톡·쓰레드 / 토스 하루특가 / 베스트(빈 탭은 안 보임) · 카드 = 옆으로 넘김.
    expires_at 지난 칸·price_until 지난 가격은 여기서도 숨김(PC 가 꺼져 파일이 안 바뀌어도 옛 가격이 안 남게). 파일이 없거나 깨져도 상품 목록엔 영향 없음.
@@ -397,6 +418,10 @@ function renderDealStrip(dk, dt){
   if (!el) return;
   const now = Date.now();
   const live = x => safeUrl(x.link) && Date.parse(x.expires_at || "") > now;
+  // 12-11 사용자 '허브는 바꾸고' — 카톡방 칸에 '오늘 방에 보낸 특가' 미리보기(카톡으로 나간 딜 · 최근 3개)
+  KAKAO_PREV = ((dk && dk.deals) || []).filter(x => live(x) && (x.via || []).indexOf("카톡") > -1)
+    .sort((a, b) => String(b.shared_at || "").localeCompare(String(a.shared_at || ""))).slice(0, 3);
+  fillKakaoPrev();
   const tossOk = x => live(x) && /^https:\/\/toss\.shopping\//.test(safeUrl(x.link));
   const TABS = [
     { key: "deal", label: "카톡·쓰레드 특가", items: ((dk && dk.deals) || []).filter(live) },
