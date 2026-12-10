@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:07+09:00",
+ "updated_at": "2026-12-10T20:44+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -96,7 +96,7 @@
    "cat": "먹거리·생필품",
    "name": "No9 No8 투뿔 한우 등심 250g 꽃등심 갈비살 살치살 채끝 마장동 추석 집들이선물",
    "icon": "🔥",
-   "img": "",
+   "img": "img/d/n13205156348.jpg",
    "price": "24,900원",
    "orig_price": "130,000원",
    "discount_pct": "80",
@@ -234,25 +234,25 @@
    "link": "https://link.coupang.com/a/jlc2ipHNC0"
   },
   {
-   "id": "cpg_9782368317",
+   "id": "rss_f89cf76028",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "고당도 해남 호박고구마 국내산 고구마, 1개, 2kg (한입)",
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "스파클 생수, 무라벨, 2L, 18개",
    "icon": "🔥",
-   "img": "img/d/9782368317.jpg",
-   "price": "6,400원",
-   "orig_price": "9,900원",
-   "discount_pct": "35",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-10T08:40+09:00",
-   "price_until": "2026-12-10T20:40+09:00",
-   "expires_at": "2026-12-10T20:40+09:00",
+   "img": "img/d/t56238831.jpg",
+   "price": "6,900원",
+   "orig_price": "",
+   "discount_pct": "54",
+   "benefit": "",
+   "verified_at": "2026-12-10T10:52+09:00",
+   "price_until": "2026-12-10T22:52+09:00",
+   "expires_at": "2026-12-10T22:52+09:00",
    "shared_at": "2026-12-10T08:40+09:00",
-   "link": "https://link.coupang.com/a/jlbzE0h1LU"
+   "link": "https://toss.shopping/_m/d4uOsZMd"
   }
  ]
 }
