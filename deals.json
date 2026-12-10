@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T06:54+09:00",
+ "updated_at": "2026-12-11T07:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -22,6 +22,27 @@
    "expires_at": "2026-12-11T18:16+09:00",
    "shared_at": "2026-12-08T18:16+09:00",
    "link": "https://link.coupang.com/a/jiLQeMOpHM"
+  },
+  {
+   "id": "cpg_4852504331",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 이동접이식 빨래건조대 특대형",
+   "icon": "🔥",
+   "img": "img/d/4852504331.jpg",
+   "price": "24,890원",
+   "orig_price": "54,900원",
+   "discount_pct": "54",
+   "benefit": "",
+   "verified_at": "2026-12-11T07:52+09:00",
+   "price_until": "2026-12-11T12:00+09:00",
+   "expires_at": "2026-12-11T12:00+09:00",
+   "shared_at": "2026-12-08T12:00+09:00",
+   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
