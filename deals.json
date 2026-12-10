@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-10T10:45+09:00",
+ "updated_at": "2026-12-10T12:17+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_15479b4468",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "삼립호빵 4종세트, 단팥 + 고구마 + 야채 + 피자, 1.52kg, 4봉, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "15,800원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-10T10:52+09:00",
+   "price_until": "2026-12-10T22:52+09:00",
+   "expires_at": "2026-12-10T22:52+09:00",
+   "shared_at": "2026-12-10T12:17+09:00",
+   "link": "https://toss.shopping/_m/hVUwuA4a"
+  },
+  {
+   "id": "rss_5f686016b0",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "제주 노지 조생귤 가정용 소과 로얄과 대과 3kg 5kg 10kg",
+   "icon": "🔥",
+   "img": "",
+   "price": "8,200원",
+   "orig_price": "53,000원",
+   "discount_pct": "84",
+   "benefit": "",
+   "verified_at": "2026-12-10T12:15+09:00",
+   "price_until": "2026-12-11T00:15+09:00",
+   "expires_at": "2026-12-11T00:15+09:00",
+   "shared_at": "2026-12-10T12:16+09:00",
+   "link": "https://naver.me/x9VP7tJO"
+  },
+  {
+   "id": "rss_03b7f9a044",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "뉴트리오 티덴브러쉬 플라그오프 50p 강아지 덴탈껌 가수분해 간식 츄 양치껌",
+   "icon": "🔥",
+   "img": "",
+   "price": "17,000원",
+   "orig_price": "27,500원",
+   "discount_pct": "38",
+   "benefit": "",
+   "verified_at": "2026-12-10T12:15+09:00",
+   "price_until": "2026-12-11T00:15+09:00",
+   "expires_at": "2026-12-11T00:15+09:00",
+   "shared_at": "2026-12-10T12:16+09:00",
+   "link": "https://naver.me/GQGb7toW"
+  },
+  {
+   "id": "cpg_9279002308",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "유동 번데기 통조림, 130g, 6개",
+   "icon": "🔥",
+   "img": "img/d/9279002308.jpg",
+   "price": "5,930원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-10T12:15+09:00",
+   "price_until": "2026-12-11T00:15+09:00",
+   "expires_at": "2026-12-11T00:15+09:00",
+   "shared_at": "2026-12-10T12:15+09:00",
+   "link": "https://link.coupang.com/a/jeY2A6Buto"
+  },
   {
    "id": "cpg_9858997799",
    "kind": "deal",
