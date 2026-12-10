@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-10T18:24+09:00",
+ "updated_at": "2026-12-10T18:40+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_a4f85da4a7",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "삼양 까르보 불닭 볶음면 큰컵 16개 박스 대용량 도매 큰사발 탕비실 사무실 16컵 16입",
+   "icon": "🔥",
+   "img": "img/d/n13684267573.jpg",
+   "price": "17,880원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-10T18:40+09:00",
+   "price_until": "2026-12-11T06:40+09:00",
+   "expires_at": "2026-12-11T06:40+09:00",
+   "shared_at": "2026-12-10T18:40+09:00",
+   "link": "https://naver.me/G5k40VD2"
+  },
+  {
+   "id": "rss_31e8069a21",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-11T06:13+09:00",
+   "shared_at": "2026-12-10T18:40+09:00",
+   "link": "https://toss.shopping/_m/7WHi2Hej"
+  },
+  {
+   "id": "rss_7536801b52",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩",
+   "icon": "🔥",
+   "img": "img/d/t133973389.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-11T06:13+09:00",
+   "shared_at": "2026-12-10T18:40+09:00",
+   "link": "https://toss.shopping/_m/3oSxABdu"
+  },
   {
    "id": "rss_8ff7238404",
    "kind": "deal",
@@ -190,69 +253,6 @@
    "expires_at": "2026-12-10T22:52+09:00",
    "shared_at": "2026-12-10T08:40+09:00",
    "link": "https://toss.shopping/_m/d4uOsZMd"
-  },
-  {
-   "id": "cpg_9846532208",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "[오픈특가] 파손보상 쫄깃탱탱 맥반석 구운계란 대란 48시간 저온 구운란, 1개, 30구",
-   "icon": "🔥",
-   "img": "img/d/9846532208.jpg",
-   "price": "9,500원",
-   "orig_price": "18,900원",
-   "discount_pct": "49",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T21:25+09:00",
-   "link": "https://link.coupang.com/a/jkKTscQNkO"
-  },
-  {
-   "id": "cpg_9062524961",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "참그린 트루워시 식기세척기 액체세제, 920ml, 1개",
-   "icon": "🔥",
-   "img": "img/d/9062524961.jpg",
-   "price": "3,450원",
-   "orig_price": "13,540원",
-   "discount_pct": "74",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T18:41+09:00",
-   "link": "https://link.coupang.com/a/jkWBNZoI9s"
-  },
-  {
-   "id": "cpg_309382251",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "불닭 소스 오리지널, 200g, 1개",
-   "icon": "🔥",
-   "img": "img/d/309382251.jpg",
-   "price": "2,930원",
-   "orig_price": "4,200원",
-   "discount_pct": "30",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T18:41+09:00",
-   "link": "https://link.coupang.com/a/jkWDYFc9ng"
   }
  ]
 }
