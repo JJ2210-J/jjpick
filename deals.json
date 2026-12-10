@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T00:20+09:00",
+ "updated_at": "2026-12-11T05:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -87,27 +87,6 @@
    "link": "https://toss.shopping/_m/3oSxABdu"
   },
   {
-   "id": "rss_8ff7238404",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "먹거리·생필품",
-   "name": "No9 No8 투뿔 한우 등심 250g 꽃등심 갈비살 살치살 채끝 마장동 추석 집들이선물",
-   "icon": "🔥",
-   "img": "img/d/n13205156348.jpg",
-   "price": "24,900원",
-   "orig_price": "130,000원",
-   "discount_pct": "80",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:37+09:00",
-   "price_until": "2026-12-11T05:37+09:00",
-   "expires_at": "2026-12-11T05:37+09:00",
-   "shared_at": "2026-12-10T17:38+09:00",
-   "link": "https://naver.me/FJOS5elw"
-  },
-  {
    "id": "cpg_9279002308",
    "kind": "deal",
    "via": [
@@ -127,27 +106,6 @@
    "expires_at": "2026-12-11T06:17+09:00",
    "shared_at": "2026-12-10T12:15+09:00",
    "link": "https://link.coupang.com/a/jeY2A6Buto"
-  },
-  {
-   "id": "cpg_9858997799",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "오뚜기 스낵면 누룽지 125g",
-   "icon": "🔥",
-   "img": "img/d/9858997799.jpg",
-   "price": "4,980원",
-   "orig_price": "5,480원",
-   "discount_pct": "9",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-10T08:41+09:00",
-   "link": "https://link.coupang.com/a/jkEvqJMUy4"
   },
   {
    "id": "cpg_9491755451",
@@ -171,88 +129,46 @@
    "link": "https://link.coupang.com/a/jlc2ipHNC0"
   },
   {
-   "id": "cpg_9846532208",
-   "kind": "deal",
+   "id": "cpg_9749293489",
+   "kind": "pick",
    "via": [
-    "카톡"
+    "쓰레드"
    ],
    "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "[오픈특가] 파손보상 쫄깃탱탱 맥반석 구운계란 대란 48시간 저온 구운란, 1개, 30구",
+   "cat": "리빙·가전·의류",
+   "name": "아크룬 쿠션 남성 스포츠 발가락양말 중목 5켤레",
    "icon": "🔥",
-   "img": "img/d/9846532208.jpg",
-   "price": "9,500원",
-   "orig_price": "18,900원",
-   "discount_pct": "49",
+   "img": "img/d/9749293489.jpg",
+   "price": "14,900원",
+   "orig_price": "48,900원",
+   "discount_pct": "69",
    "benefit": "",
    "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T21:25+09:00",
-   "link": "https://link.coupang.com/a/jkKTscQNkO"
+   "price_until": "2026-12-11T18:16+09:00",
+   "expires_at": "2026-12-11T18:16+09:00",
+   "shared_at": "2026-12-08T18:16+09:00",
+   "link": "https://link.coupang.com/a/jiLQeMOpHM"
   },
   {
-   "id": "cpg_9062524961",
+   "id": "cpg_4852504331",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "참그린 트루워시 식기세척기 액체세제, 920ml, 1개",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 이동접이식 빨래건조대 특대형",
    "icon": "🔥",
-   "img": "img/d/9062524961.jpg",
-   "price": "3,450원",
-   "orig_price": "13,540원",
-   "discount_pct": "74",
+   "img": "img/d/4852504331.jpg",
+   "price": "24,890원",
+   "orig_price": "54,900원",
+   "discount_pct": "54",
    "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T18:41+09:00",
-   "link": "https://link.coupang.com/a/jkWBNZoI9s"
-  },
-  {
-   "id": "cpg_309382251",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "불닭 소스 오리지널, 200g, 1개",
-   "icon": "🔥",
-   "img": "img/d/309382251.jpg",
-   "price": "2,930원",
-   "orig_price": "4,200원",
-   "discount_pct": "30",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T18:41+09:00",
-   "link": "https://link.coupang.com/a/jkWDYFc9ng"
-  },
-  {
-   "id": "cpg_9840237131",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "[오늘만초특가] 고당도 노지 제주감귤 산지직송, 1박스, 5kg 로얄과",
-   "icon": "🔥",
-   "img": "img/d/9840237131.jpg",
-   "price": "8,900원",
-   "orig_price": "18,000원",
-   "discount_pct": "50",
-   "benefit": "",
-   "verified_at": "2026-12-10T17:52+09:00",
-   "price_until": "2026-12-11T05:52+09:00",
-   "expires_at": "2026-12-11T05:52+09:00",
-   "shared_at": "2026-12-09T18:41+09:00",
-   "link": "https://link.coupang.com/a/jkWGaIUACG"
+   "verified_at": "2026-12-10T18:07+09:00",
+   "price_until": "2026-12-11T06:07+09:00",
+   "expires_at": "2026-12-11T06:07+09:00",
+   "shared_at": "2026-12-08T12:00+09:00",
+   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
