@@ -1,28 +1,7 @@
 {
- "updated_at": "2026-12-11T05:54+09:00",
+ "updated_at": "2026-12-11T06:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
-  {
-   "id": "rss_076662a2f5",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "제주 타이벡 감귤, 중대과, 10kg, 1박스",
-   "icon": "🔥",
-   "img": "img/d/t2744551015.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T06:13+09:00",
-   "shared_at": "2026-12-10T20:07+09:00",
-   "link": "https://toss.shopping/_m/9HGCebOv"
-  },
   {
    "id": "rss_a4f85da4a7",
    "kind": "deal",
@@ -45,90 +24,6 @@
    "link": "https://naver.me/G5k40VD2"
   },
   {
-   "id": "rss_31e8069a21",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T06:13+09:00",
-   "shared_at": "2026-12-10T18:40+09:00",
-   "link": "https://toss.shopping/_m/7WHi2Hej"
-  },
-  {
-   "id": "rss_7536801b52",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩",
-   "icon": "🔥",
-   "img": "img/d/t133973389.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T06:13+09:00",
-   "shared_at": "2026-12-10T18:40+09:00",
-   "link": "https://toss.shopping/_m/3oSxABdu"
-  },
-  {
-   "id": "cpg_9279002308",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "유동 번데기 통조림, 130g, 6개",
-   "icon": "🔥",
-   "img": "img/d/9279002308.jpg",
-   "price": "5,930원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-10T18:17+09:00",
-   "price_until": "2026-12-11T06:17+09:00",
-   "expires_at": "2026-12-11T06:17+09:00",
-   "shared_at": "2026-12-10T12:15+09:00",
-   "link": "https://link.coupang.com/a/jeY2A6Buto"
-  },
-  {
-   "id": "cpg_9491755451",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필, 2L, 6개",
-   "icon": "🔥",
-   "img": "img/d/9491755451.jpg",
-   "price": "44,340원",
-   "orig_price": "137,400원",
-   "discount_pct": "67",
-   "benefit": "",
-   "verified_at": "2026-12-10T18:17+09:00",
-   "price_until": "2026-12-11T06:17+09:00",
-   "expires_at": "2026-12-11T06:17+09:00",
-   "shared_at": "2026-12-10T08:41+09:00",
-   "link": "https://link.coupang.com/a/jlc2ipHNC0"
-  },
-  {
    "id": "cpg_9749293489",
    "kind": "pick",
    "via": [
@@ -148,27 +43,6 @@
    "expires_at": "2026-12-11T18:16+09:00",
    "shared_at": "2026-12-08T18:16+09:00",
    "link": "https://link.coupang.com/a/jiLQeMOpHM"
-  },
-  {
-   "id": "cpg_4852504331",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 이동접이식 빨래건조대 특대형",
-   "icon": "🔥",
-   "img": "img/d/4852504331.jpg",
-   "price": "24,890원",
-   "orig_price": "54,900원",
-   "discount_pct": "54",
-   "benefit": "",
-   "verified_at": "2026-12-10T18:07+09:00",
-   "price_until": "2026-12-11T06:07+09:00",
-   "expires_at": "2026-12-11T06:07+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
