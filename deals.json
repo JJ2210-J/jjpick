@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:54+09:00",
+ "updated_at": "2026-12-11T00:20+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,48 +108,6 @@
    "link": "https://naver.me/FJOS5elw"
   },
   {
-   "id": "rss_5f686016b0",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "제주 노지 조생귤 가정용 소과 로얄과 대과 3kg 5kg 10kg",
-   "icon": "🔥",
-   "img": "",
-   "price": "8,200원",
-   "orig_price": "53,000원",
-   "discount_pct": "84",
-   "benefit": "",
-   "verified_at": "2026-12-10T12:15+09:00",
-   "price_until": "2026-12-11T00:15+09:00",
-   "expires_at": "2026-12-11T00:15+09:00",
-   "shared_at": "2026-12-10T12:16+09:00",
-   "link": "https://naver.me/x9VP7tJO"
-  },
-  {
-   "id": "rss_03b7f9a044",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "뉴트리오 티덴브러쉬 플라그오프 50p 강아지 덴탈껌 가수분해 간식 츄 양치껌",
-   "icon": "🔥",
-   "img": "img/d/n13170750051.jpg",
-   "price": "17,000원",
-   "orig_price": "27,500원",
-   "discount_pct": "38",
-   "benefit": "",
-   "verified_at": "2026-12-10T12:15+09:00",
-   "price_until": "2026-12-11T00:15+09:00",
-   "expires_at": "2026-12-11T00:15+09:00",
-   "shared_at": "2026-12-10T12:16+09:00",
-   "link": "https://naver.me/GQGb7toW"
-  },
-  {
    "id": "cpg_9279002308",
    "kind": "deal",
    "via": [
@@ -253,6 +211,48 @@
    "expires_at": "2026-12-11T05:52+09:00",
    "shared_at": "2026-12-09T18:41+09:00",
    "link": "https://link.coupang.com/a/jkWBNZoI9s"
+  },
+  {
+   "id": "cpg_309382251",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "불닭 소스 오리지널, 200g, 1개",
+   "icon": "🔥",
+   "img": "img/d/309382251.jpg",
+   "price": "2,930원",
+   "orig_price": "4,200원",
+   "discount_pct": "30",
+   "benefit": "",
+   "verified_at": "2026-12-10T17:52+09:00",
+   "price_until": "2026-12-11T05:52+09:00",
+   "expires_at": "2026-12-11T05:52+09:00",
+   "shared_at": "2026-12-09T18:41+09:00",
+   "link": "https://link.coupang.com/a/jkWDYFc9ng"
+  },
+  {
+   "id": "cpg_9840237131",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "[오늘만초특가] 고당도 노지 제주감귤 산지직송, 1박스, 5kg 로얄과",
+   "icon": "🔥",
+   "img": "img/d/9840237131.jpg",
+   "price": "8,900원",
+   "orig_price": "18,000원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-10T17:52+09:00",
+   "price_until": "2026-12-11T05:52+09:00",
+   "expires_at": "2026-12-11T05:52+09:00",
+   "shared_at": "2026-12-09T18:41+09:00",
+   "link": "https://link.coupang.com/a/jkWGaIUACG"
   }
  ]
 }
