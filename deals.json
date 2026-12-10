@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-11T08:24+09:00",
+ "updated_at": "2026-12-11T08:41+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_dced292b05",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "꿀고구마 베니하루카 호박고구마 비세척 한입 햇고구마 국내산 5kg 10kg",
+   "icon": "🔥",
+   "img": "img/d/n13800562031.jpg",
+   "price": "12,250원",
+   "orig_price": "12,900원",
+   "discount_pct": "5",
+   "benefit": "",
+   "verified_at": "2026-12-11T08:40+09:00",
+   "price_until": "2026-12-11T20:40+09:00",
+   "expires_at": "2026-12-11T20:40+09:00",
+   "shared_at": "2026-12-11T08:41+09:00",
+   "link": "https://naver.me/Fc6deoqS"
+  },
+  {
+   "id": "rss_8a57fd8607",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "통영 비단 홍가리비 제철 산지직송 2kg 3kg 4kg",
+   "icon": "🔥",
+   "img": "img/d/n7066709745.jpg",
+   "price": "9,100원",
+   "orig_price": "25,000원",
+   "discount_pct": "63",
+   "benefit": "",
+   "verified_at": "2026-12-11T08:40+09:00",
+   "price_until": "2026-12-11T20:40+09:00",
+   "expires_at": "2026-12-11T20:40+09:00",
+   "shared_at": "2026-12-11T08:41+09:00",
+   "link": "https://naver.me/5Yo77rk1"
+  },
+  {
+   "id": "cpg_9786223392",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "에코문 마카다미아 오일 500ml 베이스오일",
+   "icon": "🔥",
+   "img": "img/d/9786223392.jpg",
+   "price": "3,000원",
+   "orig_price": "10,000원",
+   "discount_pct": "18",
+   "benefit": "",
+   "verified_at": "2026-12-11T08:40+09:00",
+   "price_until": "2026-12-11T20:40+09:00",
+   "expires_at": "2026-12-11T20:40+09:00",
+   "shared_at": "2026-12-11T08:40+09:00",
+   "link": "https://link.coupang.com/a/jmSaq2jhCe"
+  },
+  {
+   "id": "rss_75b7cf7a0f",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "리벤스 시그니처 블랙라벨 물티슈, 캡형, 70매, 10개",
+   "icon": "🔥",
+   "img": "img/d/t755610503.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-11T20:13+09:00",
+   "shared_at": "2026-12-11T08:40+09:00",
+   "link": "https://toss.shopping/_m/NH8zyAt6"
+  },
   {
    "id": "cpg_4852504331",
    "kind": "deal",
