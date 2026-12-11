@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-11T12:16+09:00",
+ "updated_at": "2026-12-11T13:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_b15f05533b",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "스카이 핏 에센스, IM-H25, 어반 블랙, 1개",
+   "icon": "🔥",
+   "img": "img/d/t82515109.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-11T23:20+09:00",
+   "shared_at": "2026-12-11T13:37+09:00",
+   "link": "https://toss.shopping/_m/DlWBic3e"
+  },
   {
    "id": "rss_34bdd1ce39",
    "kind": "deal",
