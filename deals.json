@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:24+09:00",
+ "updated_at": "2026-12-11T18:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -101,32 +101,11 @@
    "orig_price": "9,780원",
    "discount_pct": "10",
    "benefit": "",
-   "verified_at": "2026-12-11T12:15+09:00",
-   "price_until": "2026-12-12T00:15+09:00",
-   "expires_at": "2026-12-12T00:15+09:00",
+   "verified_at": "2026-12-11T18:16+09:00",
+   "price_until": "2026-12-12T06:16+09:00",
+   "expires_at": "2026-12-12T06:16+09:00",
    "shared_at": "2026-12-11T12:15+09:00",
    "link": "https://link.coupang.com/a/jnU9d92wSa"
-  },
-  {
-   "id": "cpg_7022727598",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "풀무원 제대로 채운 김치왕만두 (냉동), 2개, 1.4kg",
-   "icon": "🔥",
-   "img": "img/d/7022727598.jpg",
-   "price": "15,070원",
-   "orig_price": "28,960원",
-   "discount_pct": "47",
-   "benefit": "",
-   "verified_at": "2026-12-11T12:15+09:00",
-   "price_until": "2026-12-12T00:15+09:00",
-   "expires_at": "2026-12-12T00:15+09:00",
-   "shared_at": "2026-12-11T12:15+09:00",
-   "link": "https://link.coupang.com/a/jnVVQYlBtY"
   },
   {
    "id": "rss_0ccb4ffb0b",
