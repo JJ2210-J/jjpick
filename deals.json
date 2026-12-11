@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:40+09:00",
+ "updated_at": "2026-12-11T20:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -150,27 +150,6 @@
    "link": "https://link.coupang.com/a/jnU9d92wSa"
   },
   {
-   "id": "rss_0ccb4ffb0b",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "깨끗한나라 순수 프리미엄 명가, 3겹, 30m, 30롤, 1개",
-   "icon": "🔥",
-   "img": "img/d/t1040081287.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T20:13+09:00",
-   "shared_at": "2026-12-11T10:07+09:00",
-   "link": "https://toss.shopping/_m/x5v7D9e5"
-  },
-  {
    "id": "rss_dced292b05",
    "kind": "deal",
    "via": [
@@ -211,27 +190,6 @@
    "expires_at": "2026-12-11T20:40+09:00",
    "shared_at": "2026-12-11T08:41+09:00",
    "link": "https://naver.me/5Yo77rk1"
-  },
-  {
-   "id": "rss_75b7cf7a0f",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "리벤스 시그니처 블랙라벨 물티슈, 캡형, 70매, 10개",
-   "icon": "🔥",
-   "img": "img/d/t755610503.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T20:13+09:00",
-   "shared_at": "2026-12-11T08:40+09:00",
-   "link": "https://toss.shopping/_m/NH8zyAt6"
   }
  ]
 }
