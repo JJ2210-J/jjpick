@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:54+09:00",
+ "updated_at": "2026-12-11T23:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -106,27 +106,6 @@
    "expires_at": "2026-12-12T00:15+09:00",
    "shared_at": "2026-12-11T12:16+09:00",
    "link": "https://naver.me/FiPw0wD4"
-  },
-  {
-   "id": "rss_f4075b75e8",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "오리온 오징어땅콩, 98g, 16개",
-   "icon": "🔥",
-   "img": "img/d/t2639509879.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-11T23:47+09:00",
-   "shared_at": "2026-12-11T12:16+09:00",
-   "link": "https://toss.shopping/_m/thCxlqj4"
   },
   {
    "id": "cpg_8730212699",
