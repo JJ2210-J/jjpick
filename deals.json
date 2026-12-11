@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-11T11:54+09:00",
+ "updated_at": "2026-12-11T12:16+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_34bdd1ce39",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "여수 새조개 회 샤브샤브 손질 냉동새조개살 200g",
+   "icon": "🔥",
+   "img": "img/d/n13290883830.jpg",
+   "price": "12,900원",
+   "orig_price": "13,900원",
+   "discount_pct": "48",
+   "benefit": "",
+   "verified_at": "2026-12-11T12:15+09:00",
+   "price_until": "2026-12-12T00:15+09:00",
+   "expires_at": "2026-12-12T00:15+09:00",
+   "shared_at": "2026-12-11T12:16+09:00",
+   "link": "https://naver.me/FiPw0wD4"
+  },
+  {
+   "id": "rss_f4075b75e8",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "오리온 오징어땅콩, 98g, 16개",
+   "icon": "🔥",
+   "img": "img/d/t2639509879.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-11T23:47+09:00",
+   "shared_at": "2026-12-11T12:16+09:00",
+   "link": "https://toss.shopping/_m/thCxlqj4"
+  },
+  {
+   "id": "cpg_8730212699",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "농심 누룽지팝, 142g, 4개",
+   "icon": "🔥",
+   "img": "img/d/8730212699.jpg",
+   "price": "8,760원",
+   "orig_price": "9,780원",
+   "discount_pct": "10",
+   "benefit": "",
+   "verified_at": "2026-12-11T12:15+09:00",
+   "price_until": "2026-12-12T00:15+09:00",
+   "expires_at": "2026-12-12T00:15+09:00",
+   "shared_at": "2026-12-11T12:15+09:00",
+   "link": "https://link.coupang.com/a/jnU9d92wSa"
+  },
+  {
+   "id": "cpg_7022727598",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "풀무원 제대로 채운 김치왕만두 (냉동), 2개, 1.4kg",
+   "icon": "🔥",
+   "img": "img/d/7022727598.jpg",
+   "price": "15,070원",
+   "orig_price": "28,960원",
+   "discount_pct": "47",
+   "benefit": "",
+   "verified_at": "2026-12-11T12:15+09:00",
+   "price_until": "2026-12-12T00:15+09:00",
+   "expires_at": "2026-12-12T00:15+09:00",
+   "shared_at": "2026-12-11T12:15+09:00",
+   "link": "https://link.coupang.com/a/jnVVQYlBtY"
+  },
   {
    "id": "rss_0ccb4ffb0b",
    "kind": "deal",
@@ -85,27 +169,6 @@
    "expires_at": "2026-12-11T20:13+09:00",
    "shared_at": "2026-12-11T08:40+09:00",
    "link": "https://toss.shopping/_m/NH8zyAt6"
-  },
-  {
-   "id": "cpg_4852504331",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 이동접이식 빨래건조대 특대형",
-   "icon": "🔥",
-   "img": "img/d/4852504331.jpg",
-   "price": "24,890원",
-   "orig_price": "54,900원",
-   "discount_pct": "54",
-   "benefit": "",
-   "verified_at": "2026-12-11T11:53+09:00",
-   "price_until": "2026-12-11T12:00+09:00",
-   "expires_at": "2026-12-11T12:00+09:00",
-   "shared_at": "2026-12-08T12:00+09:00",
-   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
