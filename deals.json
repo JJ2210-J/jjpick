@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-11T18:24+09:00",
+ "updated_at": "2026-12-11T18:40+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_6e222bcc67",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "농심 신신안너짜, 신라면, 120g, 10입 + 안성탕면, 125g, 5입 + 너구리, 120g, 5입 + 짜파게티, 140g, 5입, 1박스",
+   "icon": "🔥",
+   "img": "img/d/t1388903147.jpg",
+   "price": "15,273원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-11T17:11+09:00",
+   "price_until": "2026-12-12T05:11+09:00",
+   "expires_at": "2026-12-12T05:11+09:00",
+   "shared_at": "2026-12-11T18:40+09:00",
+   "link": "https://toss.shopping/_m/v5cmE7xc"
+  },
+  {
+   "id": "rss_2ac3fc4641",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "던킨 대파크림치즈팝콘, 80g, 20개",
+   "icon": "🔥",
+   "img": "img/d/t2693956295.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-12T05:11+09:00",
+   "shared_at": "2026-12-11T18:40+09:00",
+   "link": "https://toss.shopping/_m/NfeRGxTc"
+  },
   {
    "id": "rss_fc8758a930",
    "kind": "deal",
