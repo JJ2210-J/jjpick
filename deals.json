@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-12T18:24+09:00",
+ "updated_at": "2026-12-12T18:40+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9278318026",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "에브리봇 쓰리스핀 슬림 물걸레 로봇청소기",
+   "icon": "🔥",
+   "img": "img/d/9278318026.jpg",
+   "price": "361,760원",
+   "orig_price": "448,000원",
+   "discount_pct": "19",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-12T18:40+09:00",
+   "price_until": "2026-12-13T06:40+09:00",
+   "expires_at": "2026-12-13T06:40+09:00",
+   "shared_at": "2026-12-12T18:40+09:00",
+   "link": "https://link.coupang.com/a/jnOvv4kkTI"
+  },
+  {
+   "id": "cpg_7420809688",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "하늘보리 에코 무라벨, 1.5L, 12개",
+   "icon": "🔥",
+   "img": "img/d/7420809688.jpg",
+   "price": "11,950원",
+   "orig_price": "14,760원",
+   "discount_pct": "19",
+   "benefit": "",
+   "verified_at": "2026-12-12T18:40+09:00",
+   "price_until": "2026-12-13T06:40+09:00",
+   "expires_at": "2026-12-13T06:40+09:00",
+   "shared_at": "2026-12-12T18:40+09:00",
+   "link": "https://link.coupang.com/a/jpXqoZIZnU"
+  },
   {
    "id": "rss_bf41ee8e67",
    "kind": "deal",
@@ -211,27 +253,6 @@
    "expires_at": "2026-12-12T22:00+09:00",
    "shared_at": "2026-12-12T10:00+09:00",
    "link": "https://naver.me/F1aioVF6"
-  },
-  {
-   "id": "rss_5232c0efd5",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "랩노쉬 프로틴 드링크 퍼펙트 메론, 메론맛, 350ml, 6개",
-   "icon": "🔥",
-   "img": "img/d/t2225296819.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-12T20:13+09:00",
-   "shared_at": "2026-12-12T09:07+09:00",
-   "link": "https://toss.shopping/_m/dsm6PRPw"
   }
  ]
 }
