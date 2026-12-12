@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-12T12:16+09:00",
+ "updated_at": "2026-12-12T14:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_7136860724",
+   "kind": "pick",
+   "via": [
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "달팽이리빙 퀴진드마망 자동 오픈 계란 한판 보관함 3단 30구",
+   "icon": "🔥",
+   "img": "img/d/7136860724.jpg",
+   "price": "7,120원",
+   "orig_price": "18,000원",
+   "discount_pct": "60",
+   "benefit": "",
+   "verified_at": "2026-12-10T17:52+09:00",
+   "price_until": "2026-12-15T14:16+09:00",
+   "expires_at": "2026-12-15T14:16+09:00",
+   "shared_at": "2026-12-12T14:16+09:00",
+   "link": "https://link.coupang.com/a/jiLPMus5bU"
+  },
   {
    "id": "rss_505e323ab5",
    "kind": "deal",
