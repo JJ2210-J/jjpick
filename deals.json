@@ -1,49 +1,7 @@
 {
- "updated_at": "2026-12-13T06:54+09:00",
+ "updated_at": "2026-12-13T08:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
-  {
-   "id": "cpg_37612",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "청우식품 참깨스틱 진, 220g, 2개",
-   "icon": "🔥",
-   "img": "img/d/37612.jpg",
-   "price": "4,360원",
-   "orig_price": "5,500원",
-   "discount_pct": "20",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-12T21:25+09:00",
-   "price_until": "2026-12-13T09:25+09:00",
-   "expires_at": "2026-12-13T09:25+09:00",
-   "shared_at": "2026-12-12T21:26+09:00",
-   "link": "https://link.coupang.com/a/jqahVFaci4"
-  },
-  {
-   "id": "cpg_6751052059",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "오리온 콤보 12 PACKS 과자세트, 미쯔블랙 6p + 초코칩쿠키 6p, 1세트",
-   "icon": "🔥",
-   "img": "img/d/6751052059.jpg",
-   "price": "6,840원",
-   "orig_price": "7,200원",
-   "discount_pct": "5",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-12T21:25+09:00",
-   "price_until": "2026-12-13T09:25+09:00",
-   "expires_at": "2026-12-13T09:25+09:00",
-   "shared_at": "2026-12-12T21:26+09:00",
-   "link": "https://link.coupang.com/a/jqaj2YUEbA"
-  },
   {
    "id": "cpg_8169416991",
    "kind": "deal",
@@ -55,13 +13,13 @@
    "name": "리츠 샌드위치 크래커, 864g, 1개",
    "icon": "🔥",
    "img": "img/d/8169416991.jpg",
-   "price": "11,410원",
-   "orig_price": "12,850원",
-   "discount_pct": "11",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-12T21:25+09:00",
-   "price_until": "2026-12-13T09:25+09:00",
-   "expires_at": "2026-12-13T09:25+09:00",
+   "price": "12,850원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-13T08:17+09:00",
+   "price_until": "2026-12-13T20:17+09:00",
+   "expires_at": "2026-12-13T20:17+09:00",
    "shared_at": "2026-12-12T21:26+09:00",
    "link": "https://link.coupang.com/a/jqdViiZIjI"
   },
@@ -80,32 +38,11 @@
    "orig_price": "",
    "discount_pct": "",
    "benefit": "",
-   "verified_at": "2026-12-12T21:25+09:00",
-   "price_until": "2026-12-13T09:25+09:00",
-   "expires_at": "2026-12-13T09:25+09:00",
+   "verified_at": "2026-12-13T08:17+09:00",
+   "price_until": "2026-12-13T20:17+09:00",
+   "expires_at": "2026-12-13T20:17+09:00",
    "shared_at": "2026-12-12T21:25+09:00",
    "link": "https://link.coupang.com/a/jqdS7z3HFc"
-  },
-  {
-   "id": "cpg_8505512562",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "퍼실 딥클린 플러스 라벤더젤 드럼용 액상세제 리필, 2L, 6개",
-   "icon": "🔥",
-   "img": "img/d/8505512562.jpg",
-   "price": "38,170원",
-   "orig_price": "137,400원",
-   "discount_pct": "72",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-12T20:08+09:00",
-   "price_until": "2026-12-13T08:08+09:00",
-   "expires_at": "2026-12-13T08:08+09:00",
-   "shared_at": "2026-12-12T20:08+09:00",
-   "link": "https://link.coupang.com/a/jqamchuhQO"
   }
  ]
 }
