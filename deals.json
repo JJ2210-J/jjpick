@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-12T21:24+09:00",
+ "updated_at": "2026-12-12T21:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_37612",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "청우식품 참깨스틱 진, 220g, 2개",
+   "icon": "🔥",
+   "img": "img/d/37612.jpg",
+   "price": "4,360원",
+   "orig_price": "5,500원",
+   "discount_pct": "20",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-12T21:25+09:00",
+   "price_until": "2026-12-13T09:25+09:00",
+   "expires_at": "2026-12-13T09:25+09:00",
+   "shared_at": "2026-12-12T21:26+09:00",
+   "link": "https://link.coupang.com/a/jqahVFaci4"
+  },
+  {
+   "id": "cpg_6751052059",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "오리온 콤보 12 PACKS 과자세트, 미쯔블랙 6p + 초코칩쿠키 6p, 1세트",
+   "icon": "🔥",
+   "img": "img/d/6751052059.jpg",
+   "price": "6,840원",
+   "orig_price": "7,200원",
+   "discount_pct": "5",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-12T21:25+09:00",
+   "price_until": "2026-12-13T09:25+09:00",
+   "expires_at": "2026-12-13T09:25+09:00",
+   "shared_at": "2026-12-12T21:26+09:00",
+   "link": "https://link.coupang.com/a/jqaj2YUEbA"
+  },
+  {
+   "id": "cpg_8169416991",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "리츠 샌드위치 크래커, 864g, 1개",
+   "icon": "🔥",
+   "img": "img/d/8169416991.jpg",
+   "price": "11,410원",
+   "orig_price": "12,850원",
+   "discount_pct": "11",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-12T21:25+09:00",
+   "price_until": "2026-12-13T09:25+09:00",
+   "expires_at": "2026-12-13T09:25+09:00",
+   "shared_at": "2026-12-12T21:26+09:00",
+   "link": "https://link.coupang.com/a/jqdViiZIjI"
+  },
+  {
+   "id": "cpg_9355738365",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "롯데웰푸드 칸쵸 초코, 196g, 2개",
+   "icon": "🔥",
+   "img": "img/d/9355738365.jpg",
+   "price": "4,960원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-12T21:25+09:00",
+   "price_until": "2026-12-13T09:25+09:00",
+   "expires_at": "2026-12-13T09:25+09:00",
+   "shared_at": "2026-12-12T21:25+09:00",
+   "link": "https://link.coupang.com/a/jqdS7z3HFc"
+  },
   {
    "id": "cpg_8505512562",
    "kind": "deal",
@@ -169,69 +253,6 @@
    "expires_at": "2026-12-13T06:17+09:00",
    "shared_at": "2026-12-12T12:15+09:00",
    "link": "https://link.coupang.com/a/jpz12dJto4"
-  },
-  {
-   "id": "cpg_9867825557",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "HP 2026 옴니북5 에어 14 코어5 코어 시리즈3",
-   "icon": "🔥",
-   "img": "img/d/9867825557.jpg",
-   "price": "1,199,000원",
-   "orig_price": "1,369,000원",
-   "discount_pct": "12",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-12T10:25+09:00",
-   "price_until": "2026-12-12T22:25+09:00",
-   "expires_at": "2026-12-12T22:25+09:00",
-   "shared_at": "2026-12-12T10:25+09:00",
-   "link": "https://link.coupang.com/a/jmT5DKLVXU"
-  },
-  {
-   "id": "cpg_9689517948",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "100% 국내산 농산물 전라도식 밥도둑 포기 배추김치, 3kg, 1개",
-   "icon": "🔥",
-   "img": "img/d/9689517948.jpg",
-   "price": "13,240원",
-   "orig_price": "19,550원",
-   "discount_pct": "32",
-   "benefit": "",
-   "verified_at": "2026-12-12T18:17+09:00",
-   "price_until": "2026-12-13T06:17+09:00",
-   "expires_at": "2026-12-13T06:17+09:00",
-   "shared_at": "2026-12-12T10:00+09:00",
-   "link": "https://link.coupang.com/a/jnVdx5n7RI"
-  },
-  {
-   "id": "rss_8c1d64b87d",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "먹거리·생필품",
-   "name": "닥터필 술깨Q 숙취해소제 필름 꿀물맛 헛개추출물 10매, 1개",
-   "icon": "🔥",
-   "img": "img/d/n10504084960.jpg",
-   "price": "16,200원",
-   "orig_price": "23,000원",
-   "discount_pct": "29",
-   "benefit": "",
-   "verified_at": "2026-12-12T10:00+09:00",
-   "price_until": "2026-12-12T22:00+09:00",
-   "expires_at": "2026-12-12T22:00+09:00",
-   "shared_at": "2026-12-12T10:00+09:00",
-   "link": "https://naver.me/F1aioVF6"
   }
  ]
 }
