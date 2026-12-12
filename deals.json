@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-12T10:25+09:00",
+ "updated_at": "2026-12-12T12:16+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_505e323ab5",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "오랄비 글라이드 컴포트 플러스 민트 치실, 40m, 8개, 1세트",
+   "icon": "🔥",
+   "img": "img/d/t2607434313.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-12T23:47+09:00",
+   "shared_at": "2026-12-12T12:16+09:00",
+   "link": "https://toss.shopping/_m/nw31YYO2"
+  },
+  {
+   "id": "rss_a5fdff670d",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "닥터필 브라이트닝 글루타치온 필름 30매, 1개",
+   "icon": "🔥",
+   "img": "img/d/n6911602483.jpg",
+   "price": "22,700원",
+   "orig_price": "31,000원",
+   "discount_pct": "26",
+   "benefit": "",
+   "verified_at": "2026-12-12T12:15+09:00",
+   "price_until": "2026-12-13T00:15+09:00",
+   "expires_at": "2026-12-13T00:15+09:00",
+   "shared_at": "2026-12-12T12:15+09:00",
+   "link": "https://naver.me/Ge7cfxvY"
+  },
+  {
+   "id": "cpg_177233",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "타바스코 핫소스, 150ml, 1개",
+   "icon": "🔥",
+   "img": "img/d/177233.jpg",
+   "price": "6,730원",
+   "orig_price": "11,480원",
+   "discount_pct": "41",
+   "benefit": "",
+   "verified_at": "2026-12-12T12:15+09:00",
+   "price_until": "2026-12-13T00:15+09:00",
+   "expires_at": "2026-12-13T00:15+09:00",
+   "shared_at": "2026-12-12T12:15+09:00",
+   "link": "https://link.coupang.com/a/jpz12dJto4"
+  },
   {
    "id": "cpg_9867825557",
    "kind": "deal",
