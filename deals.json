@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-12T15:24+09:00",
+ "updated_at": "2026-12-12T15:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_6959793257",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "토레타 무라벨 이온음료, 340ml, 20개",
+   "icon": "🔥",
+   "img": "img/d/6959793257.jpg",
+   "price": "12,460원",
+   "orig_price": "18,400원",
+   "discount_pct": "32",
+   "benefit": "",
+   "verified_at": "2026-12-12T15:25+09:00",
+   "price_until": "2026-12-13T03:25+09:00",
+   "expires_at": "2026-12-13T03:25+09:00",
+   "shared_at": "2026-12-12T15:25+09:00",
+   "link": "https://link.coupang.com/a/jpKyXg0MWO"
+  },
+  {
+   "id": "cpg_257055522",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "포스트 크랜베리 아몬드 그래놀라, 500g, 2개",
+   "icon": "🔥",
+   "img": "img/d/257055522.jpg",
+   "price": "8,160원",
+   "orig_price": "17,800원",
+   "discount_pct": "54",
+   "benefit": "",
+   "verified_at": "2026-12-12T15:25+09:00",
+   "price_until": "2026-12-13T03:25+09:00",
+   "expires_at": "2026-12-13T03:25+09:00",
+   "shared_at": "2026-12-12T15:25+09:00",
+   "link": "https://link.coupang.com/a/jpKCiQ01zE"
+  },
   {
    "id": "rss_505e323ab5",
    "kind": "deal",
