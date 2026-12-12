@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-12T09:24+09:00",
+ "updated_at": "2026-12-12T10:01+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_1a8c2a235a",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "곱창파는 청년들 한우곱창, 200g, 1개",
+   "icon": "🔥",
+   "img": "img/d/t2696522897.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-12T19:10+09:00",
+   "shared_at": "2026-12-12T10:01+09:00",
+   "link": "https://toss.shopping/_m/rxQIaxl4"
+  },
+  {
+   "id": "cpg_9689517948",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "100% 국내산 농산물 전라도식 밥도둑 포기 배추김치, 3kg, 1개",
+   "icon": "🔥",
+   "img": "img/d/9689517948.jpg",
+   "price": "13,240원",
+   "orig_price": "19,550원",
+   "discount_pct": "32",
+   "benefit": "",
+   "verified_at": "2026-12-12T10:00+09:00",
+   "price_until": "2026-12-12T22:00+09:00",
+   "expires_at": "2026-12-12T22:00+09:00",
+   "shared_at": "2026-12-12T10:00+09:00",
+   "link": "https://link.coupang.com/a/jnVdx5n7RI"
+  },
+  {
+   "id": "rss_8c1d64b87d",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "먹거리·생필품",
+   "name": "닥터필 술깨Q 숙취해소제 필름 꿀물맛 헛개추출물 10매, 1개",
+   "icon": "🔥",
+   "img": "img/d/n10504084960.jpg",
+   "price": "16,200원",
+   "orig_price": "23,000원",
+   "discount_pct": "29",
+   "benefit": "",
+   "verified_at": "2026-12-12T10:00+09:00",
+   "price_until": "2026-12-12T22:00+09:00",
+   "expires_at": "2026-12-12T22:00+09:00",
+   "shared_at": "2026-12-12T10:00+09:00",
+   "link": "https://naver.me/F1aioVF6"
+  },
   {
    "id": "rss_5232c0efd5",
    "kind": "deal",
