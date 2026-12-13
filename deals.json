@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T23:54+09:00",
+ "updated_at": "2026-12-14T00:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -192,67 +192,67 @@
    "link": "https://naver.me/xrzJ8gQU"
   },
   {
-   "id": "tsc_85942591",
+   "id": "cpg_9742668761",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
-   "cat": "리빙·가전·의류",
-   "name": "오븐에 구운 달광도넛 5가지맛, 20개입, 1박스",
-   "icon": "🔥",
-   "img": "img/d/t93217425.jpg",
-   "price": "11,370원",
-   "orig_price": "",
-   "discount_pct": "39",
-   "benefit": "",
-   "verified_at": "2026-12-13T10:01+09:00",
-   "price_until": "2026-12-13T22:01+09:00",
-   "expires_at": "2026-12-13T22:01+09:00",
-   "shared_at": "2026-12-13T12:15+09:00",
-   "link": "https://toss.shopping/_m/JuhRULUx"
-  },
-  {
-   "id": "tsc_100195815",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
+   "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "샤오커오라 비타민C 종합사탕, 100g, 1개",
+   "name": "LUSENT 루센트 우유팩 홀더 900ml 1L 주스팩 손잡이 카페 LS-MK01, 1개, 퍼플(색상)",
    "icon": "🔥",
-   "img": "img/d/t109933639.jpg",
-   "price": "3,860원",
-   "orig_price": "",
-   "discount_pct": "40",
+   "img": "img/d/9742668761.jpg",
+   "price": "11,900원",
+   "orig_price": "18,630원",
+   "discount_pct": "36",
    "benefit": "",
-   "verified_at": "2026-12-13T10:01+09:00",
-   "price_until": "2026-12-13T22:01+09:00",
-   "expires_at": "2026-12-13T22:01+09:00",
-   "shared_at": "2026-12-13T12:15+09:00",
-   "link": "https://toss.shopping/_m/ZNQOYesA"
+   "verified_at": "2026-12-13T17:52+09:00",
+   "price_until": "2026-12-14T05:52+09:00",
+   "expires_at": "2026-12-14T05:52+09:00",
+   "shared_at": "2026-12-13T10:25+09:00",
+   "link": "https://link.coupang.com/a/jlc4ufTV1g"
   },
   {
-   "id": "tsc_1563421005",
+   "id": "cpg_2437845",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
+   "store": "쿠팡",
    "cat": "생활특가",
-   "name": "리프레쉬 맥반석오징어, 300g, 13-25미 내외, 1개",
+   "name": "농심 사리곰탕면 110g, 10개",
    "icon": "🔥",
-   "img": "img/d/t159318281.jpg",
-   "price": "13,490원",
+   "img": "img/d/2437845.jpg",
+   "price": "9,200원",
    "orig_price": "",
-   "discount_pct": "50",
+   "discount_pct": "",
    "benefit": "",
-   "verified_at": "2026-12-13T10:01+09:00",
-   "price_until": "2026-12-13T22:01+09:00",
-   "expires_at": "2026-12-13T22:01+09:00",
-   "shared_at": "2026-12-13T12:15+09:00",
-   "link": "https://toss.shopping/_m/7KzOUFHB"
+   "verified_at": "2026-12-13T18:16+09:00",
+   "price_until": "2026-12-14T06:16+09:00",
+   "expires_at": "2026-12-14T06:16+09:00",
+   "shared_at": "2026-12-13T10:25+09:00",
+   "link": "https://link.coupang.com/a/jmFLgOfPXM"
+  },
+  {
+   "id": "cpg_8169416991",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "리츠 샌드위치 크래커, 864g, 1개",
+   "icon": "🔥",
+   "img": "img/d/8169416991.jpg",
+   "price": "12,850원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-13T18:16+09:00",
+   "price_until": "2026-12-14T06:16+09:00",
+   "expires_at": "2026-12-14T06:16+09:00",
+   "shared_at": "2026-12-12T21:26+09:00",
+   "link": "https://link.coupang.com/a/jqdViiZIjI"
   }
  ]
 }
