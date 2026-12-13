@@ -1,7 +1,133 @@
 {
- "updated_at": "2026-12-13T20:24+09:00",
+ "updated_at": "2026-12-13T21:27+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_072a1e5bd4",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "흑대추방울토마토, 1kg, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-14T08:10+09:00",
+   "shared_at": "2026-12-13T21:27+09:00",
+   "link": "https://toss.shopping/_m/RzgdfyEg"
+  },
+  {
+   "id": "rss_e3083f80a9",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "젤링베어즈 고급 문구세트 학용품세트 초등학교 유치원 입학 졸업 선물 새학기선물 HAPPY",
+   "icon": "🔥",
+   "img": "img/d/n7896221848.jpg",
+   "price": "16,900원",
+   "orig_price": "55,000원",
+   "discount_pct": "69",
+   "benefit": "",
+   "verified_at": "2026-12-13T21:25+09:00",
+   "price_until": "2026-12-14T09:25+09:00",
+   "expires_at": "2026-12-14T09:25+09:00",
+   "shared_at": "2026-12-13T21:27+09:00",
+   "link": "https://naver.me/5UVuyRSt"
+  },
+  {
+   "id": "rss_41161d180b",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "던킨 아메리카노, 400ml, 24개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-14T08:53+09:00",
+   "shared_at": "2026-12-13T21:26+09:00",
+   "link": "https://toss.shopping/_m/Ng48ZIiy"
+  },
+  {
+   "id": "rss_050cf3e810",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "컬러푸드 하루견과 5종, 20g, 100개입, 1개",
+   "icon": "🔥",
+   "img": "img/d/t120288363.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-14T08:53+09:00",
+   "shared_at": "2026-12-13T21:26+09:00",
+   "link": "https://toss.shopping/_m/tT6ODaRc"
+  },
+  {
+   "id": "rss_e742eb8d9c",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "국내산 전라도식 시원한 겨울 동치미 5kg 주문",
+   "icon": "🔥",
+   "img": "img/d/n6622110447.jpg",
+   "price": "8,900원",
+   "orig_price": "20,000원",
+   "discount_pct": "55",
+   "benefit": "",
+   "verified_at": "2026-12-13T21:25+09:00",
+   "price_until": "2026-12-14T09:25+09:00",
+   "expires_at": "2026-12-14T09:25+09:00",
+   "shared_at": "2026-12-13T21:26+09:00",
+   "link": "https://naver.me/x2Yp9zF0"
+  },
+  {
+   "id": "cpg_9804935611",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "[GUMMY 검미] 150ml 대용량 울트라홀드 케라틴 모발보호 포마드타입 저자극 강력세팅, 1개",
+   "icon": "🔥",
+   "img": "img/d/9804935611.jpg",
+   "price": "9,900원",
+   "orig_price": "19,900원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-13T21:25+09:00",
+   "price_until": "2026-12-14T09:25+09:00",
+   "expires_at": "2026-12-14T09:25+09:00",
+   "shared_at": "2026-12-13T21:25+09:00",
+   "link": "https://link.coupang.com/a/jrAn3VGpRk"
+  },
   {
    "id": "rss_3fedcc9a64",
    "kind": "deal",
@@ -127,132 +253,6 @@
    "expires_at": "2026-12-13T22:01+09:00",
    "shared_at": "2026-12-13T12:15+09:00",
    "link": "https://toss.shopping/_m/ZNQOYesA"
-  },
-  {
-   "id": "tsc_1563421005",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "리프레쉬 맥반석오징어, 300g, 13-25미 내외, 1개",
-   "icon": "🔥",
-   "img": "img/d/t159318281.jpg",
-   "price": "13,490원",
-   "orig_price": "",
-   "discount_pct": "50",
-   "benefit": "",
-   "verified_at": "2026-12-13T10:01+09:00",
-   "price_until": "2026-12-13T22:01+09:00",
-   "expires_at": "2026-12-13T22:01+09:00",
-   "shared_at": "2026-12-13T12:15+09:00",
-   "link": "https://toss.shopping/_m/7KzOUFHB"
-  },
-  {
-   "id": "cpg_9742668761",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "LUSENT 루센트 우유팩 홀더 900ml 1L 주스팩 손잡이 카페 LS-MK01, 1개, 퍼플(색상)",
-   "icon": "🔥",
-   "img": "img/d/9742668761.jpg",
-   "price": "11,900원",
-   "orig_price": "18,630원",
-   "discount_pct": "36",
-   "benefit": "",
-   "verified_at": "2026-12-13T17:52+09:00",
-   "price_until": "2026-12-14T05:52+09:00",
-   "expires_at": "2026-12-14T05:52+09:00",
-   "shared_at": "2026-12-13T10:25+09:00",
-   "link": "https://link.coupang.com/a/jlc4ufTV1g"
-  },
-  {
-   "id": "cpg_2437845",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "농심 사리곰탕면 110g, 10개",
-   "icon": "🔥",
-   "img": "img/d/2437845.jpg",
-   "price": "9,200원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-13T18:16+09:00",
-   "price_until": "2026-12-14T06:16+09:00",
-   "expires_at": "2026-12-14T06:16+09:00",
-   "shared_at": "2026-12-13T10:25+09:00",
-   "link": "https://link.coupang.com/a/jmFLgOfPXM"
-  },
-  {
-   "id": "rss_d82814d052",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "참도깨비 도국 감자탕 1kg 우거지 뼈해장국",
-   "icon": "🔥",
-   "img": "img/d/n11855475032.jpg",
-   "price": "4,970원",
-   "orig_price": "6,000원",
-   "discount_pct": "17",
-   "benefit": "",
-   "verified_at": "2026-12-13T10:00+09:00",
-   "price_until": "2026-12-13T22:00+09:00",
-   "expires_at": "2026-12-13T22:00+09:00",
-   "shared_at": "2026-12-13T10:00+09:00",
-   "link": "https://naver.me/Fc6hz8Eh"
-  },
-  {
-   "id": "cpg_8728689820",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "참프레 동물복지 수비드 닭가슴살 115g 3종 혼합구성 18팩/21팩/30팩, 18개",
-   "icon": "🔥",
-   "img": "img/d/8728689820.jpg",
-   "price": "50,800원",
-   "orig_price": "59,000원",
-   "discount_pct": "13",
-   "benefit": "",
-   "verified_at": "2026-12-13T10:00+09:00",
-   "price_until": "2026-12-13T22:00+09:00",
-   "expires_at": "2026-12-13T22:00+09:00",
-   "shared_at": "2026-12-13T10:00+09:00",
-   "link": "https://link.coupang.com/a/jqUACildGm"
-  },
-  {
-   "id": "cpg_8169416991",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "리츠 샌드위치 크래커, 864g, 1개",
-   "icon": "🔥",
-   "img": "img/d/8169416991.jpg",
-   "price": "12,850원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-13T18:16+09:00",
-   "price_until": "2026-12-14T06:16+09:00",
-   "expires_at": "2026-12-14T06:16+09:00",
-   "shared_at": "2026-12-12T21:26+09:00",
-   "link": "https://link.coupang.com/a/jqdViiZIjI"
   }
  ]
 }
