@@ -23,17 +23,29 @@
   .profile h1 .pk{color:var(--brand);}
   .profile .handle{font-size:13.5px;color:var(--brand);font-weight:700;margin-top:2px;}
   .profile p{font-size:13.5px;color:var(--text-sub);margin-top:6px;}
-  .kakao-banner-wrap{margin-top:12px;display:none;}
-  .kakao-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;text-decoration:none;background:#FEE500;border:1.5px solid #EBD100;color:#191919;border-radius:16px;padding:11px 15px;box-shadow:0 4px 12px rgba(235,209,0,.32);transition:.12s;}
-  .kakao-banner:hover{border-color:#C7A900;}
-  .kakao-banner:active{transform:scale(.99);}
-  .kakao-banner-main{font-size:14px;font-weight:800;line-height:1.3;}
-  .kakao-banner-sub{font-size:11.5px;color:#5A4B00;font-weight:600;margin-top:2px;}
-  .kakao-banner-go{font-size:20px;font-weight:800;color:#5A4B00;flex-shrink:0;}
-  .kakao-prev{display:block;margin-top:7px;padding-top:7px;border-top:1px dashed rgba(90,75,0,.35);font-size:12px;color:#3A3000;font-weight:600;line-height:1.55;}
+  .kakao-banner-wrap{margin-top:14px;display:none;}
+  /* 12-13 사용자 '카톡방 유도 디자인 다시' — 큰 노란 덩어리 → 브랜드 크림 카드 + 노란 버튼 하나 */
+  .kb{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 14px 12px;text-align:left;box-shadow:0 6px 18px rgba(201,110,84,.10);transition:.12s;}
+  .kb:hover{border-color:#E3CDB6;}
+  .kb:active{transform:scale(.99);}
+  .kb-top{display:flex;align-items:center;gap:11px;}
+  .kb-cat{width:46px;height:46px;border-radius:50%;flex-shrink:0;object-fit:cover;background:#FAF6F0;border:1px solid #E5D9C8;}
+  .kb-tt{min-width:0;}
+  .kb-eyebrow{font-size:11px;font-weight:700;color:var(--brand);letter-spacing:.02em;}
+  .kb-title{font-size:15.5px;font-weight:800;color:var(--ink);line-height:1.3;margin-top:1px;}
+  .kb-sub{font-size:12px;color:var(--text-sub);margin-top:2px;line-height:1.4;}
+  .kb-times{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px;}
+  .kb-times span{font-size:11px;font-weight:700;color:#7A5B45;background:#F6EDE2;border-radius:999px;padding:3px 9px;}
+  .kakao-prev{display:flex;align-items:center;gap:8px;margin-top:10px;padding:8px 10px;background:#FBF6EF;border-radius:12px;font-size:12px;color:var(--text);line-height:1.4;}
   .kakao-prev[hidden]{display:none;}
-  .kakao-prev b{font-weight:800;color:#191919;}
-  .kakao-prev .kp-h{font-size:11px;color:#5A4B00;font-weight:700;}
+  .kp-th{display:flex;flex-shrink:0;}
+  .kp-th img{width:28px;height:28px;border-radius:8px;object-fit:cover;border:2px solid #FBF6EF;margin-left:-8px;background:#fff;}
+  .kp-th img:first-child{margin-left:0;}
+  .kp-tx{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .kp-tx b{font-weight:800;color:var(--ink);}
+  .kb-btn{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:11px;background:#FEE500;color:#191919;border-radius:12px;padding:11px 12px;font-size:14px;font-weight:800;}
+  .kb-btn svg{flex-shrink:0;}
+  .kb-trust{font-size:11px;color:var(--text-sub);text-align:center;margin-top:7px;}
   .socials{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px;}
   .soc-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--text);background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:999px;text-decoration:none;transition:.12s;}
   .soc-btn:hover{border-color:var(--brand);color:var(--brand);}
@@ -284,7 +296,16 @@ function renderProfile(){
   }
   if (kbEl) {
     if (kakaoUrl) {
-      kbEl.innerHTML = '<a class="kakao-banner" data-ch="kakao" href="'+E(kakaoUrl)+'" target="_blank" rel="noopener"><span><span class="kakao-banner-main">🛒 생활비 아끼는 핫딜 줍줍방 들어가기</span><br><span class="kakao-banner-sub">쿠팡·생필품 할인 · 출근길·점심·퇴근길·밤 + 진짜 핫딜은 바로</span><span class="kakao-prev" id="kakaoPrev" hidden></span></span><span class="kakao-banner-go">›</span></a>';
+      kbEl.innerHTML = '<a class="kb" data-ch="kakao" href="'+E(kakaoUrl)+'" target="_blank" rel="noopener">'
+        + '<span class="kb-top"><img class="kb-cat" src="img/jjpick_cat_180.png" alt="" width="46" height="46"><span class="kb-tt">'
+        + '<span class="kb-eyebrow" style="display:block">JJ Pick 카톡방</span>'
+        + '<span class="kb-title" style="display:block">가격 확인한 특가만 골라 보내요</span>'
+        + '<span class="kb-sub" style="display:block">먹거리·생필품·주방템 · 쿠팡 위주</span></span></span>'
+        + '<span class="kb-times"><span>출근길</span><span>점심</span><span>퇴근길</span><span>밤</span></span>'
+        + '<span class="kakao-prev" id="kakaoPrev" hidden></span>'
+        + '<span class="kb-btn"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.3-2.8c.5.1.9.1 1.4.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카톡방 들어가기</span>'
+        + '<span class="kb-trust" style="display:block">익명 참여 · 말 안 해도 돼요 · 알림 끄기·나가기 자유</span>'
+        + '</a>';
       kbEl.style.display = "block";
       bindTrackLinks(kbEl);
       fillKakaoPrev();
@@ -402,13 +423,12 @@ function fillKakaoPrev(){
   const el = document.getElementById("kakaoPrev");
   if (!el) return;
   if (!KAKAO_PREV.length) { el.hidden = true; el.innerHTML = ""; return; }
-  const now = Date.now();
-  const short = n => { n = String(n || "").replace(/\s+/g, " ").trim(); return n.length > 18 ? n.slice(0, 17) + "…" : n; };
-  el.innerHTML = '<span class="kp-h">오늘 방에 보낸 특가</span><br>' + KAKAO_PREV.map(x => {
-    const pu = Date.parse(x.price_until || "");
-    const pr = x.price && !isNaN(pu) && pu > now ? ' <b>' + E(x.price) + '</b>' : '';
-    return '· ' + E(short(x.name)) + pr;
-  }).join("<br>");
+  const short = n => { n = String(n || "").replace(/\s+/g, " ").replace(/^\[[^\]]*\]\s*/, "").trim(); return n.length > 16 ? n.slice(0, 15) + "…" : n; };
+  const okImg = x => /^img\/[dt]\/[A-Za-z0-9_]+\.jpg$/.test(x.img || "");
+  const th = KAKAO_PREV.filter(okImg).slice(0, 3).map(x => '<img src="' + E(x.img) + '" alt="" width="28" height="28" loading="lazy">').join("");
+  const first = KAKAO_PREV[0];
+  const more = KAKAO_PREV.length > 1 ? ' 외 ' + (KAKAO_PREV.length - 1) + '개' : '';
+  el.innerHTML = (th ? '<span class="kp-th">' + th + '</span>' : '') + '<span class="kp-tx">오늘 보낸 특가 · <b>' + E(short(first.name)) + '</b>' + more + '</span>';
   el.hidden = false;
 }
 
