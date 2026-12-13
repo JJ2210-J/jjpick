@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T05:54+09:00",
+ "updated_at": "2026-12-14T06:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -148,69 +148,6 @@
    "expires_at": "2026-12-14T06:40+09:00",
    "shared_at": "2026-12-13T18:40+09:00",
    "link": "https://naver.me/xPYoCLHp"
-  },
-  {
-   "id": "rss_510635fece",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "삼양식품 삼양라면, 120g, 20개",
-   "icon": "🔥",
-   "img": "img/d/t1493768943.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-14T06:13+09:00",
-   "shared_at": "2026-12-13T18:40+09:00",
-   "link": "https://toss.shopping/_m/19x3W2Gr"
-  },
-  {
-   "id": "cpg_2437845",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "농심 사리곰탕면 110g, 10개",
-   "icon": "🔥",
-   "img": "img/d/2437845.jpg",
-   "price": "9,200원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-13T18:16+09:00",
-   "price_until": "2026-12-14T06:16+09:00",
-   "expires_at": "2026-12-14T06:16+09:00",
-   "shared_at": "2026-12-13T10:25+09:00",
-   "link": "https://link.coupang.com/a/jmFLgOfPXM"
-  },
-  {
-   "id": "cpg_8169416991",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "리츠 샌드위치 크래커, 864g, 1개",
-   "icon": "🔥",
-   "img": "img/d/8169416991.jpg",
-   "price": "12,850원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-13T18:16+09:00",
-   "price_until": "2026-12-14T06:16+09:00",
-   "expires_at": "2026-12-14T06:16+09:00",
-   "shared_at": "2026-12-12T21:26+09:00",
-   "link": "https://link.coupang.com/a/jqdViiZIjI"
   }
  ]
 }
