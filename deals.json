@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-13T11:54+09:00",
+ "updated_at": "2026-12-13T12:15+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "tsc_85942591",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "리빙·가전·의류",
+   "name": "오븐에 구운 달광도넛 5가지맛, 20개입, 1박스",
+   "icon": "🔥",
+   "img": "img/d/t93217425.jpg",
+   "price": "11,370원",
+   "orig_price": "",
+   "discount_pct": "39",
+   "benefit": "",
+   "verified_at": "2026-12-13T10:01+09:00",
+   "price_until": "2026-12-13T22:01+09:00",
+   "expires_at": "2026-12-13T22:01+09:00",
+   "shared_at": "2026-12-13T12:15+09:00",
+   "link": "https://toss.shopping/_m/JuhRULUx"
+  },
+  {
+   "id": "tsc_100195815",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "샤오커오라 비타민C 종합사탕, 100g, 1개",
+   "icon": "🔥",
+   "img": "img/d/t109933639.jpg",
+   "price": "3,860원",
+   "orig_price": "",
+   "discount_pct": "40",
+   "benefit": "",
+   "verified_at": "2026-12-13T10:01+09:00",
+   "price_until": "2026-12-13T22:01+09:00",
+   "expires_at": "2026-12-13T22:01+09:00",
+   "shared_at": "2026-12-13T12:15+09:00",
+   "link": "https://toss.shopping/_m/ZNQOYesA"
+  },
+  {
+   "id": "tsc_1563421005",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "리프레쉬 맥반석오징어, 300g, 13-25미 내외, 1개",
+   "icon": "🔥",
+   "img": "img/d/t159318281.jpg",
+   "price": "13,490원",
+   "orig_price": "",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-13T10:01+09:00",
+   "price_until": "2026-12-13T22:01+09:00",
+   "expires_at": "2026-12-13T22:01+09:00",
+   "shared_at": "2026-12-13T12:15+09:00",
+   "link": "https://toss.shopping/_m/7KzOUFHB"
+  },
   {
    "id": "cpg_9742668761",
    "kind": "deal",
