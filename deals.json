@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T21:27+09:00",
+ "updated_at": "2026-12-13T23:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -192,27 +192,6 @@
    "link": "https://naver.me/xrzJ8gQU"
   },
   {
-   "id": "rss_eeb03db08a",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "부광약품 콤팩트케어 칫솔 12입 + 콤팩트헤드 칫솔 12입, 2세트, 24개입",
-   "icon": "🔥",
-   "img": "img/d/t2648335149.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-13T23:47+09:00",
-   "shared_at": "2026-12-13T13:37+09:00",
-   "link": "https://toss.shopping/_m/9lFfpscD"
-  },
-  {
    "id": "tsc_85942591",
    "kind": "deal",
    "via": [
@@ -253,6 +232,27 @@
    "expires_at": "2026-12-13T22:01+09:00",
    "shared_at": "2026-12-13T12:15+09:00",
    "link": "https://toss.shopping/_m/ZNQOYesA"
+  },
+  {
+   "id": "tsc_1563421005",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "리프레쉬 맥반석오징어, 300g, 13-25미 내외, 1개",
+   "icon": "🔥",
+   "img": "img/d/t159318281.jpg",
+   "price": "13,490원",
+   "orig_price": "",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-13T10:01+09:00",
+   "price_until": "2026-12-13T22:01+09:00",
+   "expires_at": "2026-12-13T22:01+09:00",
+   "shared_at": "2026-12-13T12:15+09:00",
+   "link": "https://toss.shopping/_m/7KzOUFHB"
   }
  ]
 }
