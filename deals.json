@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T06:24+09:00",
+ "updated_at": "2026-12-14T06:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -127,27 +127,6 @@
    "expires_at": "2026-12-14T09:25+09:00",
    "shared_at": "2026-12-13T21:25+09:00",
    "link": "https://link.coupang.com/a/jrAn3VGpRk"
-  },
-  {
-   "id": "rss_3fedcc9a64",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "올챌린지 3겹 슬림티슈 50매 8개입 휴대용 차량용 집들이선물 미용 갑티슈",
-   "icon": "🔥",
-   "img": "img/d/n12186364963.jpg",
-   "price": "7,900원",
-   "orig_price": "20,000원",
-   "discount_pct": "60",
-   "benefit": "",
-   "verified_at": "2026-12-13T18:40+09:00",
-   "price_until": "2026-12-14T06:40+09:00",
-   "expires_at": "2026-12-14T06:40+09:00",
-   "shared_at": "2026-12-13T18:40+09:00",
-   "link": "https://naver.me/xPYoCLHp"
   }
  ]
 }
