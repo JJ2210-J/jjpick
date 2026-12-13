@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-13T09:24+09:00",
+ "updated_at": "2026-12-13T10:00+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_d82814d052",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "참도깨비 도국 감자탕 1kg 우거지 뼈해장국",
+   "icon": "🔥",
+   "img": "img/d/n11855475032.jpg",
+   "price": "4,970원",
+   "orig_price": "6,000원",
+   "discount_pct": "17",
+   "benefit": "",
+   "verified_at": "2026-12-13T10:00+09:00",
+   "price_until": "2026-12-13T22:00+09:00",
+   "expires_at": "2026-12-13T22:00+09:00",
+   "shared_at": "2026-12-13T10:00+09:00",
+   "link": "https://naver.me/Fc6hz8Eh"
+  },
+  {
+   "id": "cpg_8728689820",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "참프레 동물복지 수비드 닭가슴살 115g 3종 혼합구성 18팩/21팩/30팩, 18개",
+   "icon": "🔥",
+   "img": "img/d/8728689820.jpg",
+   "price": "50,800원",
+   "orig_price": "59,000원",
+   "discount_pct": "13",
+   "benefit": "",
+   "verified_at": "2026-12-13T10:00+09:00",
+   "price_until": "2026-12-13T22:00+09:00",
+   "expires_at": "2026-12-13T22:00+09:00",
+   "shared_at": "2026-12-13T10:00+09:00",
+   "link": "https://link.coupang.com/a/jqUACildGm"
+  },
   {
    "id": "rss_acc9c9358f",
    "kind": "deal",
