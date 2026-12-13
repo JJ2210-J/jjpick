@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-13T08:24+09:00",
+ "updated_at": "2026-12-13T09:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_acc9c9358f",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "동아오츠카 나랑드사이다 제로, 파인애플, 350ml, 20개",
+   "icon": "🔥",
+   "img": "img/d/t57078809.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-13T20:13+09:00",
+   "shared_at": "2026-12-13T09:07+09:00",
+   "link": "https://toss.shopping/_m/3V8VbZxa"
+  },
   {
    "id": "cpg_8169416991",
    "kind": "deal",
