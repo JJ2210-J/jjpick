@@ -362,7 +362,10 @@ function renderList(){
   filtered.forEach((entry)=>{
     const p = entry.p, no = entry.no, picked = entry.picked;
     const s = STORES[p.store] || FALLBACK;
-    const safeLink = safeUrl(p.link);
+    // 12-13 유입별 링크 — 쿠팡 실적이 채널 아이디(instaitem·shortsitem·kakaoitem·threadsitem·clipitem)로 갈라져 '어디서 와서 샀나'가 보임 · 없으면 옛 link(jjhubitem)
+    const SRC_SUB = { instagram:"instaitem", youtube:"shortsitem", kakao:"kakaoitem", kakaojoin:"kakaoitem", threads:"threadsitem", naver:"clipitem" };
+    const srcLink = (p.links && SRC_SUB[SOURCE] && /^https:\/\/link\.coupang\.com\//.test(p.links[SRC_SUB[SOURCE]] || "")) ? p.links[SRC_SUB[SOURCE]] : p.link;
+    const safeLink = safeUrl(srcLink);
     const hasLink = Boolean(safeLink);
     const a = document.createElement(hasLink ? "a" : "div");
     a.className = "item" + (picked ? " picked" : "") + (hasLink ? "" : " nolink");
