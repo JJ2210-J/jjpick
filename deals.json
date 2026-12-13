@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T10:25+09:00",
+ "updated_at": "2026-12-13T11:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -34,13 +34,13 @@
    "name": "농심 사리곰탕면 110g, 10개",
    "icon": "🔥",
    "img": "img/d/2437845.jpg",
-   "price": "8,280원",
-   "orig_price": "9,200원",
-   "discount_pct": "10",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-13T10:25+09:00",
-   "price_until": "2026-12-13T22:25+09:00",
-   "expires_at": "2026-12-13T22:25+09:00",
+   "price": "9,200원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-13T11:51+09:00",
+   "price_until": "2026-12-13T23:51+09:00",
+   "expires_at": "2026-12-13T23:51+09:00",
    "shared_at": "2026-12-13T10:25+09:00",
    "link": "https://link.coupang.com/a/jmFLgOfPXM"
   },
