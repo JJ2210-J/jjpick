@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T08:41+09:00",
+ "updated_at": "2026-12-14T08:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -85,48 +85,6 @@
    "expires_at": "2026-12-14T09:25+09:00",
    "shared_at": "2026-12-13T21:27+09:00",
    "link": "https://naver.me/5UVuyRSt"
-  },
-  {
-   "id": "rss_41161d180b",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "던킨 아메리카노, 400ml, 24개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-14T08:53+09:00",
-   "shared_at": "2026-12-13T21:26+09:00",
-   "link": "https://toss.shopping/_m/Ng48ZIiy"
-  },
-  {
-   "id": "rss_050cf3e810",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "컬러푸드 하루견과 5종, 20g, 100개입, 1개",
-   "icon": "🔥",
-   "img": "img/d/t120288363.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-14T08:53+09:00",
-   "shared_at": "2026-12-13T21:26+09:00",
-   "link": "https://toss.shopping/_m/tT6ODaRc"
   },
   {
    "id": "rss_e742eb8d9c",
