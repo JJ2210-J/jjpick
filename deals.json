@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:40+09:00",
+ "updated_at": "2026-12-13T20:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -234,25 +234,25 @@
    "link": "https://link.coupang.com/a/jqUACildGm"
   },
   {
-   "id": "rss_acc9c9358f",
+   "id": "cpg_8169416991",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "동아오츠카 나랑드사이다 제로, 파인애플, 350ml, 20개",
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "리츠 샌드위치 크래커, 864g, 1개",
    "icon": "🔥",
-   "img": "img/d/t57078809.jpg",
-   "price": "",
+   "img": "img/d/8169416991.jpg",
+   "price": "12,850원",
    "orig_price": "",
    "discount_pct": "",
    "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-13T20:13+09:00",
-   "shared_at": "2026-12-13T09:07+09:00",
-   "link": "https://toss.shopping/_m/3V8VbZxa"
+   "verified_at": "2026-12-13T18:16+09:00",
+   "price_until": "2026-12-14T06:16+09:00",
+   "expires_at": "2026-12-14T06:16+09:00",
+   "shared_at": "2026-12-12T21:26+09:00",
+   "link": "https://link.coupang.com/a/jqdViiZIjI"
   }
  ]
 }
