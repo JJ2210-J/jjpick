@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-13T13:47+09:00",
+ "updated_at": "2026-12-13T15:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_edb4c68af2",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "[단7일 1+1] 소미화장품 클라우드 딥 글로우 미스트 100ml 속건조 해결 저자극 수분 광채",
+   "icon": "🔥",
+   "img": "img/d/n12089605733.jpg",
+   "price": "11,900원",
+   "orig_price": "22,800원",
+   "discount_pct": "47",
+   "benefit": "",
+   "verified_at": "2026-12-13T15:25+09:00",
+   "price_until": "2026-12-14T03:25+09:00",
+   "expires_at": "2026-12-14T03:25+09:00",
+   "shared_at": "2026-12-13T15:25+09:00",
+   "link": "https://naver.me/xrzJ8gQU"
+  },
   {
    "id": "rss_eeb03db08a",
    "kind": "deal",
@@ -232,27 +253,6 @@
    "expires_at": "2026-12-13T20:17+09:00",
    "shared_at": "2026-12-12T21:25+09:00",
    "link": "https://link.coupang.com/a/jqdS7z3HFc"
-  },
-  {
-   "id": "cpg_9786223392",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "에코문 마카다미아 오일 500ml 베이스오일",
-   "icon": "🔥",
-   "img": "img/d/9786223392.jpg",
-   "price": "3,000원",
-   "orig_price": "10,000원",
-   "discount_pct": "60",
-   "benefit": "",
-   "verified_at": "2026-12-13T12:52+09:00",
-   "price_until": "2026-12-14T00:52+09:00",
-   "expires_at": "2026-12-14T00:52+09:00",
-   "shared_at": "2026-12-11T08:40+09:00",
-   "link": "https://link.coupang.com/a/jmSaq2jhCe"
   }
  ]
 }
