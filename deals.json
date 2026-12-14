@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T08:54+09:00",
+ "updated_at": "2026-12-14T09:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -64,48 +64,6 @@
    "expires_at": "2026-12-14T20:40+09:00",
    "shared_at": "2026-12-14T08:40+09:00",
    "link": "https://naver.me/GQGE45uW"
-  },
-  {
-   "id": "rss_e3083f80a9",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "젤링베어즈 고급 문구세트 학용품세트 초등학교 유치원 입학 졸업 선물 새학기선물 HAPPY",
-   "icon": "🔥",
-   "img": "img/d/n7896221848.jpg",
-   "price": "16,900원",
-   "orig_price": "55,000원",
-   "discount_pct": "69",
-   "benefit": "",
-   "verified_at": "2026-12-13T21:25+09:00",
-   "price_until": "2026-12-14T09:25+09:00",
-   "expires_at": "2026-12-14T09:25+09:00",
-   "shared_at": "2026-12-13T21:27+09:00",
-   "link": "https://naver.me/5UVuyRSt"
-  },
-  {
-   "id": "rss_e742eb8d9c",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "국내산 전라도식 시원한 겨울 동치미 5kg 주문",
-   "icon": "🔥",
-   "img": "img/d/n6622110447.jpg",
-   "price": "8,900원",
-   "orig_price": "20,000원",
-   "discount_pct": "55",
-   "benefit": "",
-   "verified_at": "2026-12-13T21:25+09:00",
-   "price_until": "2026-12-14T09:25+09:00",
-   "expires_at": "2026-12-14T09:25+09:00",
-   "shared_at": "2026-12-13T21:26+09:00",
-   "link": "https://naver.me/x2Yp9zF0"
   },
   {
    "id": "cpg_9804935611",
