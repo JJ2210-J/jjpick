@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-14T21:24+09:00",
+ "updated_at": "2026-12-14T21:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9483188867",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "오리온 카스테라 12p, 360g, 6개",
+   "icon": "🔥",
+   "img": "img/d/9483188867.jpg",
+   "price": "24,780원",
+   "orig_price": "36,000원",
+   "discount_pct": "31",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-14T21:25+09:00",
+   "price_until": "2026-12-15T09:25+09:00",
+   "expires_at": "2026-12-15T09:25+09:00",
+   "shared_at": "2026-12-14T21:25+09:00",
+   "link": "https://link.coupang.com/a/jsFrGZqP1w"
+  },
+  {
+   "id": "rss_7106e07a9a",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "설향 딸기, 중소과, 350g, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-15T08:10+09:00",
+   "shared_at": "2026-12-14T21:25+09:00",
+   "link": "https://toss.shopping/_m/9BC30FZ2"
+  },
+  {
+   "id": "rss_6863f81322",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "농심 신라면, 120g, 5개입, 2봉 + 안성탕면, 125g, 5개입, 1봉 + 너구리, 120g, 5개입, 1봉",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-15T08:10+09:00",
+   "shared_at": "2026-12-14T21:25+09:00",
+   "link": "https://toss.shopping/_m/RqTT6HXB"
+  },
   {
    "id": "rss_e8f0a2e31c",
    "kind": "deal",
@@ -190,69 +253,6 @@
    "expires_at": "2026-12-15T06:17+09:00",
    "shared_at": "2026-12-14T12:15+09:00",
    "link": "https://link.coupang.com/a/jsUD2QJhS0"
-  },
-  {
-   "id": "cpg_9617698135",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "12,930원",
-   "orig_price": "24,900원",
-   "discount_pct": "48",
-   "benefit": "",
-   "verified_at": "2026-12-14T18:16+09:00",
-   "price_until": "2026-12-15T06:16+09:00",
-   "expires_at": "2026-12-15T06:16+09:00",
-   "shared_at": "2026-12-14T10:26+09:00",
-   "link": "https://link.coupang.com/a/jsFeYSJn9E"
-  },
-  {
-   "id": "cpg_8367276124",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "르샤트라1802 인퓨전 초고농축 섬유유연제 피오니부케향 본품, 5.7L, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "12,830원",
-   "orig_price": "36,200원",
-   "discount_pct": "64",
-   "benefit": "",
-   "verified_at": "2026-12-14T20:56+09:00",
-   "price_until": "2026-12-15T07:00+09:00",
-   "expires_at": "2026-12-15T07:00+09:00",
-   "shared_at": "2026-12-14T10:26+09:00",
-   "link": "https://link.coupang.com/a/jsFgZ9vJcW"
-  },
-  {
-   "id": "cpg_7235489530",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "리큐 진한겔 하이브리드 드럼세탁기용 액상세제 플로럴 부케향 리필, 2.1L, 4개",
-   "icon": "🔥",
-   "img": "",
-   "price": "11,520원",
-   "orig_price": "35,600원",
-   "discount_pct": "67",
-   "benefit": "",
-   "verified_at": "2026-12-14T20:56+09:00",
-   "price_until": "2026-12-15T07:00+09:00",
-   "expires_at": "2026-12-15T07:00+09:00",
-   "shared_at": "2026-12-14T10:25+09:00",
-   "link": "https://link.coupang.com/a/jsFdYhbhJc"
   }
  ]
 }
