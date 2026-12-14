@@ -403,6 +403,19 @@
       "img": "img/p027.jpg",
       "link": "https://link.coupang.com/a/js7GsuAdrM",
       "coupang_id": "4876526129"
+    },
+    {
+      "id": "p028",
+      "no": 23,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "코멧 매직블럭 중형 100개",
+      "desc": "중형 100개입 · 개당 60원",
+      "price": "6,000원",
+      "icon": "🧽",
+      "img": "img/p028.jpg",
+      "link": "https://link.coupang.com/a/js7JTTtfHw",
+      "coupang_id": "2311796549"
     }
   ]
 }
