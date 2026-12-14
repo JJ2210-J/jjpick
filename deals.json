@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-14T18:24+09:00",
+ "updated_at": "2026-12-14T18:41+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_6673744189",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "돈시몬 생과일 착즙 애플 주스, 1L, 4개",
+   "icon": "🔥",
+   "img": "img/d/6673744189.jpg",
+   "price": "17,140원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-14T18:40+09:00",
+   "price_until": "2026-12-15T06:40+09:00",
+   "expires_at": "2026-12-15T06:40+09:00",
+   "shared_at": "2026-12-14T18:40+09:00",
+   "link": "https://link.coupang.com/a/jtfkjjSqc0"
+  },
+  {
+   "id": "rss_b5f25ae22e",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "농심 육개장 사발면, 86g, 12개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-15T06:13+09:00",
+   "shared_at": "2026-12-14T18:40+09:00",
+   "link": "https://toss.shopping/_m/jKgVvBda"
+  },
+  {
+   "id": "rss_247990507d",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "프로즌 화덕 브레드 파누오쪼 바질 치즈 샌드위치, 450g, 3개입, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-15T06:13+09:00",
+   "shared_at": "2026-12-14T18:40+09:00",
+   "link": "https://toss.shopping/_m/zimxObBv"
+  },
   {
    "id": "cpg_4852504331",
    "kind": "pick",
@@ -190,69 +253,6 @@
    "expires_at": "2026-12-15T06:16+09:00",
    "shared_at": "2026-12-14T10:25+09:00",
    "link": "https://link.coupang.com/a/jsFdYhbhJc"
-  },
-  {
-   "id": "rss_f4c51b7047",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "펩시 제로 슈거 라임향, 355ml, 24개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-14T20:13+09:00",
-   "shared_at": "2026-12-14T08:41+09:00",
-   "link": "https://toss.shopping/_m/9Nh5ABfl"
-  },
-  {
-   "id": "rss_b5b0dce24c",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "토해원 제주 타이벡 감귤 산지직송 고당도 로얄과 1.5kg 2kg 2.5kg 4kg 5kg",
-   "icon": "🔥",
-   "img": "img/d/n13833988589.jpg",
-   "price": "12,700원",
-   "orig_price": "22,200원",
-   "discount_pct": "42",
-   "benefit": "",
-   "verified_at": "2026-12-14T08:40+09:00",
-   "price_until": "2026-12-14T20:40+09:00",
-   "expires_at": "2026-12-14T20:40+09:00",
-   "shared_at": "2026-12-14T08:40+09:00",
-   "link": "https://naver.me/58qnH6M2"
-  },
-  {
-   "id": "rss_af82aca734",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "집에서먹자 곱창전골 곱이고운 푸짐한 간편조리 캠핑 시래기 곱창전골 1kg",
-   "icon": "🔥",
-   "img": "img/d/n4755815917.jpg",
-   "price": "9,900원",
-   "orig_price": "16,900원",
-   "discount_pct": "41",
-   "benefit": "",
-   "verified_at": "2026-12-14T08:40+09:00",
-   "price_until": "2026-12-14T20:40+09:00",
-   "expires_at": "2026-12-14T20:40+09:00",
-   "shared_at": "2026-12-14T08:40+09:00",
-   "link": "https://naver.me/GQGE45uW"
   }
  ]
 }
