@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-14T18:41+09:00",
+ "updated_at": "2026-12-14T20:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_e8f0a2e31c",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "농심 얼큰한 너구리, 120g, 5개입, 4개",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-15T06:13+09:00",
+   "shared_at": "2026-12-14T20:07+09:00",
+   "link": "https://toss.shopping/_m/Hjr8MOju"
+  },
   {
    "id": "cpg_6673744189",
    "kind": "deal",
@@ -211,27 +232,6 @@
    "expires_at": "2026-12-15T06:16+09:00",
    "shared_at": "2026-12-14T10:26+09:00",
    "link": "https://link.coupang.com/a/jsFgZ9vJcW"
-  },
-  {
-   "id": "rss_46705099aa",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "더 빅토리아, 플레인, 500ml, 20개",
-   "icon": "🔥",
-   "img": "img/d/t56485011.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-14T20:13+09:00",
-   "shared_at": "2026-12-14T10:25+09:00",
-   "link": "https://toss.shopping/_m/9XXfTHgv"
   },
   {
    "id": "cpg_7235489530",
