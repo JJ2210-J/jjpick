@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T20:24+09:00",
+ "updated_at": "2026-12-14T21:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -38,9 +38,9 @@
    "orig_price": "",
    "discount_pct": "",
    "benefit": "",
-   "verified_at": "2026-12-14T18:40+09:00",
-   "price_until": "2026-12-15T06:40+09:00",
-   "expires_at": "2026-12-15T06:40+09:00",
+   "verified_at": "2026-12-14T20:57+09:00",
+   "price_until": "2026-12-15T08:57+09:00",
+   "expires_at": "2026-12-15T08:57+09:00",
    "shared_at": "2026-12-14T18:40+09:00",
    "link": "https://link.coupang.com/a/jtfkjjSqc0"
   },
@@ -227,9 +227,9 @@
    "orig_price": "36,200원",
    "discount_pct": "64",
    "benefit": "",
-   "verified_at": "2026-12-14T18:16+09:00",
-   "price_until": "2026-12-15T06:16+09:00",
-   "expires_at": "2026-12-15T06:16+09:00",
+   "verified_at": "2026-12-14T20:56+09:00",
+   "price_until": "2026-12-15T07:00+09:00",
+   "expires_at": "2026-12-15T07:00+09:00",
    "shared_at": "2026-12-14T10:26+09:00",
    "link": "https://link.coupang.com/a/jsFgZ9vJcW"
   },
@@ -248,9 +248,9 @@
    "orig_price": "35,600원",
    "discount_pct": "67",
    "benefit": "",
-   "verified_at": "2026-12-14T18:16+09:00",
-   "price_until": "2026-12-15T06:16+09:00",
-   "expires_at": "2026-12-15T06:16+09:00",
+   "verified_at": "2026-12-14T20:56+09:00",
+   "price_until": "2026-12-15T07:00+09:00",
+   "expires_at": "2026-12-15T07:00+09:00",
    "shared_at": "2026-12-14T10:25+09:00",
    "link": "https://link.coupang.com/a/jsFdYhbhJc"
   }
