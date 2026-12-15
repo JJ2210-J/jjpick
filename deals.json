@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:24+09:00",
+ "updated_at": "2026-12-16T01:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -169,27 +169,6 @@
    "expires_at": "2026-12-16T05:07+09:00",
    "shared_at": "2026-12-15T17:07+09:00",
    "link": "https://link.coupang.com/a/juPMf3H23p"
-  },
-  {
-   "id": "rss_810dadf142",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "데카트론 남성 하프집 러닝 긴팔 티 런 웜 100",
-   "icon": "🔥",
-   "img": "img/d/n13727604922.jpg",
-   "price": "14,900원",
-   "orig_price": "21,900원",
-   "discount_pct": "31",
-   "benefit": "",
-   "verified_at": "2026-12-15T13:37+09:00",
-   "price_until": "2026-12-16T01:37+09:00",
-   "expires_at": "2026-12-16T01:37+09:00",
-   "shared_at": "2026-12-15T13:37+09:00",
-   "link": "https://naver.me/IgMH0Yrm"
   },
   {
    "id": "cpg_9758954485",
