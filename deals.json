@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T01:54+09:00",
+ "updated_at": "2026-12-16T05:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -148,27 +148,6 @@
    "expires_at": "2026-12-16T06:40+09:00",
    "shared_at": "2026-12-15T18:41+09:00",
    "link": "https://link.coupang.com/a/juyM2XMPWC"
-  },
-  {
-   "id": "cpg_9811527195",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "롯데웰푸드 빈츠 프리미어 황치즈 치플레, 102g, 2개",
-   "icon": "🔥",
-   "img": "img/d/9811527195.jpg",
-   "price": "6,400원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-15T17:07+09:00",
-   "price_until": "2026-12-16T05:07+09:00",
-   "expires_at": "2026-12-16T05:07+09:00",
-   "shared_at": "2026-12-15T17:07+09:00",
-   "link": "https://link.coupang.com/a/juPMf3H23p"
   },
   {
    "id": "cpg_9758954485",
