@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T06:24+09:00",
+ "updated_at": "2026-12-16T06:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -64,90 +64,6 @@
    "expires_at": "2026-12-16T08:07+09:00",
    "shared_at": "2026-12-15T20:07+09:00",
    "link": "https://link.coupang.com/a/ju80aazatU"
-  },
-  {
-   "id": "rss_943e0d8ab7",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "[김채소x리피] 유러피안 샐러드 야채 프릴아이스 1kg, 1개",
-   "icon": "🔥",
-   "img": "img/d/n13738826786.jpg",
-   "price": "5,800원",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "2026-12-15T18:40+09:00",
-   "price_until": "2026-12-16T06:40+09:00",
-   "expires_at": "2026-12-16T06:40+09:00",
-   "shared_at": "2026-12-15T18:43+09:00",
-   "link": "https://naver.me/GB3Qg5fG"
-  },
-  {
-   "id": "rss_20af50dc95",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "먹거리·생필품",
-   "name": "구운계란 맥반석 구운란 훈제 달걀 쫄깃한 찜질방 탱글촉촉 무항생제 대란 30구",
-   "icon": "🔥",
-   "img": "img/d/n13923023729.jpg",
-   "price": "12,900원",
-   "orig_price": "18,000원",
-   "discount_pct": "28",
-   "benefit": "",
-   "verified_at": "2026-12-15T18:40+09:00",
-   "price_until": "2026-12-16T06:40+09:00",
-   "expires_at": "2026-12-16T06:40+09:00",
-   "shared_at": "2026-12-15T18:42+09:00",
-   "link": "https://naver.me/xtNvyqgW"
-  },
-  {
-   "id": "rss_9e3f96d599",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "리빙·가전·의류",
-   "name": "필립스 면도기 SkinIQ 5000 전기면도기 S5880/33",
-   "icon": "🔥",
-   "img": "img/d/n9591672879.jpg",
-   "price": "134,000원",
-   "orig_price": "269,000원",
-   "discount_pct": "50",
-   "benefit": "",
-   "verified_at": "2026-12-15T18:40+09:00",
-   "price_until": "2026-12-16T06:40+09:00",
-   "expires_at": "2026-12-16T06:40+09:00",
-   "shared_at": "2026-12-15T18:42+09:00",
-   "link": "https://naver.me/xeFIGjQ7"
-  },
-  {
-   "id": "cpg_8683065815",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "나랑드사이다 제로 245ml(10캔) + 나랑드사이다 제로 파인애플 245ml(10캔) + 나랑드사이다 제로 그린애플 245ml(10캔), 30",
-   "icon": "🔥",
-   "img": "img/d/8683065815.jpg",
-   "price": "5,000원",
-   "orig_price": "8,950원",
-   "discount_pct": "93",
-   "benefit": "",
-   "verified_at": "2026-12-15T18:40+09:00",
-   "price_until": "2026-12-16T06:40+09:00",
-   "expires_at": "2026-12-16T06:40+09:00",
-   "shared_at": "2026-12-15T18:41+09:00",
-   "link": "https://link.coupang.com/a/juyM2XMPWC"
   },
   {
    "id": "cpg_4852504331",
