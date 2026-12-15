@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T21:26+09:00",
+ "updated_at": "2026-12-15T23:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -192,48 +192,6 @@
    "link": "https://naver.me/IgMH0Yrm"
   },
   {
-   "id": "rss_65548652bd",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "애슐리 볶음밥, 6인분, 통새우 2개 + 랍스터 2개 + 버터와규 2개, 1380g, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-15T23:20+09:00",
-   "shared_at": "2026-12-15T12:16+09:00",
-   "link": "https://toss.shopping/_m/tzDIZ7wb"
-  },
-  {
-   "id": "rss_2c7d33025f",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "펩시 제로슈거 라임향, 210ml, 60개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-15T23:20+09:00",
-   "shared_at": "2026-12-15T12:15+09:00",
-   "link": "https://toss.shopping/_m/Bgww5vba"
-  },
-  {
    "id": "rss_dfeb91c657",
    "kind": "deal",
    "via": [
@@ -253,6 +211,48 @@
    "expires_at": "2026-12-16T00:15+09:00",
    "shared_at": "2026-12-15T12:15+09:00",
    "link": "https://naver.me/GkIPVpSH"
+  },
+  {
+   "id": "rss_1c855c97a8",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "광천김 3대째 달인 김자반, 60g, 5봉",
+   "icon": "🔥",
+   "img": "",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-15T23:47+09:00",
+   "shared_at": "2026-12-15T12:15+09:00",
+   "link": "https://toss.shopping/_m/hEO2Dabf"
+  },
+  {
+   "id": "cpg_9758954485",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "난각번호2번 구운계란 30구60구 HACCP인증 청라구운계란, 1개, 30구",
+   "icon": "🔥",
+   "img": "img/d/9758954485.jpg",
+   "price": "11,900원",
+   "orig_price": "14,900원",
+   "discount_pct": "20",
+   "benefit": "",
+   "verified_at": "2026-12-15T18:17+09:00",
+   "price_until": "2026-12-16T06:17+09:00",
+   "expires_at": "2026-12-16T06:17+09:00",
+   "shared_at": "2026-12-15T08:40+09:00",
+   "link": "https://link.coupang.com/a/jtfh9CQpps"
   }
  ]
 }
