@@ -1,28 +1,7 @@
 {
- "updated_at": "2026-12-16T06:54+09:00",
+ "updated_at": "2026-12-16T07:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
-  {
-   "id": "cpg_8106558400",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "매일바이오 ZERO 요구르트, 190ml, 24개",
-   "icon": "🔥",
-   "img": "",
-   "price": "9,700원",
-   "orig_price": "24,000원",
-   "discount_pct": "59",
-   "benefit": "",
-   "verified_at": "2026-12-15T21:25+09:00",
-   "price_until": "2026-12-16T07:00+09:00",
-   "expires_at": "2026-12-16T07:00+09:00",
-   "shared_at": "2026-12-15T21:26+09:00",
-   "link": "https://link.coupang.com/a/ju05CTKHHo"
-  },
   {
    "id": "rss_d22dbca3b6",
    "kind": "deal",
