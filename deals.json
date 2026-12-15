@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-15T18:43+09:00",
+ "updated_at": "2026-12-15T20:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_1022171",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "오리온 도도한 나쵸 치즈맛, 92g, 4개",
+   "icon": "🔥",
+   "img": "img/d/1022171.jpg",
+   "price": "3,940원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-15T20:07+09:00",
+   "price_until": "2026-12-16T08:07+09:00",
+   "expires_at": "2026-12-16T08:07+09:00",
+   "shared_at": "2026-12-15T20:07+09:00",
+   "link": "https://link.coupang.com/a/ju80aazatU"
+  },
   {
    "id": "rss_943e0d8ab7",
    "kind": "deal",
@@ -232,27 +253,6 @@
    "expires_at": "2026-12-15T23:47+09:00",
    "shared_at": "2026-12-15T12:15+09:00",
    "link": "https://toss.shopping/_m/hEO2Dabf"
-  },
-  {
-   "id": "rss_d8460093fd",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "CJ제일제당 백설 스팸 클래식 200g 3개 + 스팸 25% 라이트 200g 1개, 1세트",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-15T20:13+09:00",
-   "shared_at": "2026-12-15T10:25+09:00",
-   "link": "https://toss.shopping/_m/ZNPqWR75"
   }
  ]
 }
