@@ -365,7 +365,7 @@ function renderList(){
   });
   const hasSearch = searchQuery.trim().length > 0;
   const filtered = all.filter(x => {
-    const storeOk = active==="전체" || x.p.store===active || (!hasSearch && x.picked);
+    const storeOk = active==="전체" || x.p.cat===active || (!hasSearch && x.picked);  // 12-16 칩 = 분류(리빙·주방) · 가게 칩은 상품이 다 쿠팡이라 무의미
     return storeOk && matchesSearch(x, searchQuery);
   });
   filtered.sort((a, b) => (b.picked ? 1 : 0) - (a.picked ? 1 : 0)
@@ -508,9 +508,10 @@ fetch("products.json", {cache:"no-store"})
   .then(r=>{ if(!r.ok) throw new Error("not found"); return r.json(); })
   .then(d=>{
     DATA = d;
-    const used = [];
-    (DATA.products||[]).forEach(p=>{ if(p.store && used.indexOf(p.store)===-1) used.push(p.store); });
-    FILTERS = ["전체"].concat(used);
+    const cnt = {};
+    (DATA.products||[]).forEach(p=>{ if(p.cat) cnt[p.cat] = (cnt[p.cat]||0) + 1; });
+    const used = Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
+    FILTERS = used.length > 1 ? ["전체"].concat(used) : [];  // 분류가 하나뿐이면 칩 숨김
     renderProfile(); renderChips(); renderList(); track("hub_open", {});
   })
   .catch(()=>{
