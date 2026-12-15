@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T23:24+09:00",
+ "updated_at": "2026-12-15T23:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -213,27 +213,6 @@
    "link": "https://naver.me/GkIPVpSH"
   },
   {
-   "id": "rss_1c855c97a8",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "광천김 3대째 달인 김자반, 60g, 5봉",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-15T23:47+09:00",
-   "shared_at": "2026-12-15T12:15+09:00",
-   "link": "https://toss.shopping/_m/hEO2Dabf"
-  },
-  {
    "id": "cpg_9758954485",
    "kind": "deal",
    "via": [
@@ -253,6 +232,27 @@
    "expires_at": "2026-12-16T06:17+09:00",
    "shared_at": "2026-12-15T08:40+09:00",
    "link": "https://link.coupang.com/a/jtfh9CQpps"
+  },
+  {
+   "id": "cpg_4852504331",
+   "kind": "pick",
+   "via": [
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 이동접이식 빨래건조대 특대형",
+   "icon": "🔥",
+   "img": "img/d/4852504331.jpg",
+   "price": "24,890원",
+   "orig_price": "54,900원",
+   "discount_pct": "54",
+   "benefit": "",
+   "verified_at": "2026-12-15T08:17+09:00",
+   "price_until": "2026-12-17T12:36+09:00",
+   "expires_at": "2026-12-17T12:36+09:00",
+   "shared_at": "2026-12-14T12:36+09:00",
+   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
