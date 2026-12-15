@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-15T18:24+09:00",
+ "updated_at": "2026-12-15T18:43+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_943e0d8ab7",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "[김채소x리피] 유러피안 샐러드 야채 프릴아이스 1kg, 1개",
+   "icon": "🔥",
+   "img": "img/d/n13738826786.jpg",
+   "price": "5,800원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-15T18:40+09:00",
+   "price_until": "2026-12-16T06:40+09:00",
+   "expires_at": "2026-12-16T06:40+09:00",
+   "shared_at": "2026-12-15T18:43+09:00",
+   "link": "https://naver.me/GB3Qg5fG"
+  },
+  {
+   "id": "rss_20af50dc95",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "먹거리·생필품",
+   "name": "구운계란 맥반석 구운란 훈제 달걀 쫄깃한 찜질방 탱글촉촉 무항생제 대란 30구",
+   "icon": "🔥",
+   "img": "img/d/n13923023729.jpg",
+   "price": "12,900원",
+   "orig_price": "18,000원",
+   "discount_pct": "28",
+   "benefit": "",
+   "verified_at": "2026-12-15T18:40+09:00",
+   "price_until": "2026-12-16T06:40+09:00",
+   "expires_at": "2026-12-16T06:40+09:00",
+   "shared_at": "2026-12-15T18:42+09:00",
+   "link": "https://naver.me/xtNvyqgW"
+  },
+  {
+   "id": "rss_9e3f96d599",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "리빙·가전·의류",
+   "name": "필립스 면도기 SkinIQ 5000 전기면도기 S5880/33",
+   "icon": "🔥",
+   "img": "img/d/n9591672879.jpg",
+   "price": "134,000원",
+   "orig_price": "269,000원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-15T18:40+09:00",
+   "price_until": "2026-12-16T06:40+09:00",
+   "expires_at": "2026-12-16T06:40+09:00",
+   "shared_at": "2026-12-15T18:42+09:00",
+   "link": "https://naver.me/xeFIGjQ7"
+  },
+  {
+   "id": "cpg_8683065815",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "나랑드사이다 제로 245ml(10캔) + 나랑드사이다 제로 파인애플 245ml(10캔) + 나랑드사이다 제로 그린애플 245ml(10캔), 30",
+   "icon": "🔥",
+   "img": "img/d/8683065815.jpg",
+   "price": "5,000원",
+   "orig_price": "8,950원",
+   "discount_pct": "93",
+   "benefit": "",
+   "verified_at": "2026-12-15T18:40+09:00",
+   "price_until": "2026-12-16T06:40+09:00",
+   "expires_at": "2026-12-16T06:40+09:00",
+   "shared_at": "2026-12-15T18:41+09:00",
+   "link": "https://link.coupang.com/a/juyM2XMPWC"
+  },
   {
    "id": "cpg_9811527195",
    "kind": "deal",
@@ -169,90 +253,6 @@
    "expires_at": "2026-12-15T20:13+09:00",
    "shared_at": "2026-12-15T10:25+09:00",
    "link": "https://toss.shopping/_m/ZNPqWR75"
-  },
-  {
-   "id": "rss_817a3ec519",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "스파클 생수, 무라벨, 500ml, 80개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-15T20:13+09:00",
-   "shared_at": "2026-12-15T08:41+09:00",
-   "link": "https://toss.shopping/_m/zuu8a2I7"
-  },
-  {
-   "id": "rss_e0962d2863",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 1.25L, 12개",
-   "icon": "🔥",
-   "img": "",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-15T20:13+09:00",
-   "shared_at": "2026-12-15T08:41+09:00",
-   "link": "https://toss.shopping/_m/Fr70Rf04"
-  },
-  {
-   "id": "cpg_9758954485",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "난각번호2번 구운계란 30구60구 HACCP인증 청라구운계란, 1개, 30구",
-   "icon": "🔥",
-   "img": "img/d/9758954485.jpg",
-   "price": "11,900원",
-   "orig_price": "14,900원",
-   "discount_pct": "20",
-   "benefit": "",
-   "verified_at": "2026-12-15T18:17+09:00",
-   "price_until": "2026-12-16T06:17+09:00",
-   "expires_at": "2026-12-16T06:17+09:00",
-   "shared_at": "2026-12-15T08:40+09:00",
-   "link": "https://link.coupang.com/a/jtfh9CQpps"
-  },
-  {
-   "id": "rss_aa1872c9bb",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "먹거리·생필품",
-   "name": "기장연화리 가마솥전복죽 200g x 3팩 완도전복 간편식 아침대용",
-   "icon": "🔥",
-   "img": "img/d/n13628551653.jpg",
-   "price": "18,600원",
-   "orig_price": "35,000원",
-   "discount_pct": "46",
-   "benefit": "",
-   "verified_at": "2026-12-15T08:40+09:00",
-   "price_until": "2026-12-15T20:40+09:00",
-   "expires_at": "2026-12-15T20:40+09:00",
-   "shared_at": "2026-12-15T08:40+09:00",
-   "link": "https://naver.me/GEdOwpU9"
   }
  ]
 }
