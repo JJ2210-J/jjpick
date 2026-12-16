@@ -1,7 +1,91 @@
 {
- "updated_at": "2026-12-16T09:45+09:00",
+ "updated_at": "2026-12-16T10:27+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_188227098",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
+   "icon": "🔥",
+   "img": "",
+   "price": "8,990원",
+   "orig_price": "18,000원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-16T10:25+09:00",
+   "price_until": "2026-12-16T22:25+09:00",
+   "expires_at": "2026-12-16T22:25+09:00",
+   "shared_at": "2026-12-16T10:27+09:00",
+   "link": "https://link.coupang.com/a/jvY6hLiPlc"
+  },
+  {
+   "id": "cpg_9711973763",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "액츠 퍼펙트 실내건조 일반용 프레시 플로럴향 액상세제 본품, 3.2L, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "7,950원",
+   "orig_price": "17,900원",
+   "discount_pct": "55",
+   "benefit": "",
+   "verified_at": "2026-12-16T10:25+09:00",
+   "price_until": "2026-12-16T22:25+09:00",
+   "expires_at": "2026-12-16T22:25+09:00",
+   "shared_at": "2026-12-16T10:26+09:00",
+   "link": "https://link.coupang.com/a/jvY5hd8qiG"
+  },
+  {
+   "id": "cpg_9371774",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "코카콜라 오리지널, 190ml, 30개",
+   "icon": "🔥",
+   "img": "",
+   "price": "13,480원",
+   "orig_price": "21,900원",
+   "discount_pct": "38",
+   "benefit": "",
+   "verified_at": "2026-12-16T10:25+09:00",
+   "price_until": "2026-12-16T22:25+09:00",
+   "expires_at": "2026-12-16T22:25+09:00",
+   "shared_at": "2026-12-16T10:26+09:00",
+   "link": "https://link.coupang.com/a/jvY7ituLHE"
+  },
+  {
+   "id": "cpg_9709169549",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "[하루딱50박스] 최대15brix 세척사과 껍질째먹는 햇사과, 1박스, 3kg",
+   "icon": "🔥",
+   "img": "",
+   "price": "10,600원",
+   "orig_price": "29,900원",
+   "discount_pct": "64",
+   "benefit": "",
+   "verified_at": "2026-12-16T10:25+09:00",
+   "price_until": "2026-12-16T22:25+09:00",
+   "expires_at": "2026-12-16T22:25+09:00",
+   "shared_at": "2026-12-16T10:25+09:00",
+   "link": "https://link.coupang.com/a/jvY2eUZdg4"
+  },
   {
    "id": "rss_6c11adb878",
    "kind": "deal",
