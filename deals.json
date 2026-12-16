@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-16T21:24+09:00",
+ "updated_at": "2026-12-16T21:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_12858325573",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "난각번호1번 날계란 아침에 자연방사 1번란계란 무항생제특란",
+   "icon": "🔥",
+   "img": "img/d/n12858325573.jpg",
+   "price": "13,800원",
+   "orig_price": "46,900원",
+   "discount_pct": "70",
+   "benefit": "",
+   "verified_at": "2026-12-16T21:25+09:00",
+   "price_until": "2026-12-17T09:25+09:00",
+   "expires_at": "2026-12-17T09:25+09:00",
+   "shared_at": "2026-12-16T21:26+09:00",
+   "link": "https://naver.me/GRDWdApA"
+  },
+  {
+   "id": "cpg_6956566517",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "곰곰 고소한 보리차 무라벨, 20개, 500ml",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,650원",
+   "orig_price": "28,600원",
+   "discount_pct": "66",
+   "benefit": "",
+   "verified_at": "2026-12-16T21:25+09:00",
+   "price_until": "2026-12-17T07:00+09:00",
+   "expires_at": "2026-12-17T07:00+09:00",
+   "shared_at": "2026-12-16T21:26+09:00",
+   "link": "https://link.coupang.com/a/jwRrfmRrQi"
+  },
+  {
+   "id": "rss_87673d4768",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "[물없이세차증정] 디테일링 식스센스 실리콘 발수코팅 하이브리드 와이퍼 자동차 윈도우브러쉬",
+   "icon": "🔥",
+   "img": "img/d/n13058175690.jpg",
+   "price": "12,900원",
+   "orig_price": "29,600원",
+   "discount_pct": "56",
+   "benefit": "",
+   "verified_at": "2026-12-16T21:25+09:00",
+   "price_until": "2026-12-17T09:25+09:00",
+   "expires_at": "2026-12-17T09:25+09:00",
+   "shared_at": "2026-12-16T21:25+09:00",
+   "link": "https://naver.me/5UVOPO9g"
+  },
   {
    "id": "rss_30a0010c21",
    "kind": "deal",
@@ -190,48 +253,6 @@
    "expires_at": "2026-12-17T07:00+09:00",
    "shared_at": "2026-12-16T10:26+09:00",
    "link": "https://link.coupang.com/a/jvY7ituLHE"
-  },
-  {
-   "id": "cpg_9709169549",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "[하루딱50박스] 최대15brix 세척사과 껍질째먹는 햇사과, 1박스, 3kg",
-   "icon": "🔥",
-   "img": "",
-   "price": "10,600원",
-   "orig_price": "29,900원",
-   "discount_pct": "64",
-   "benefit": "",
-   "verified_at": "2026-12-16T11:50+09:00",
-   "price_until": "2026-12-16T23:50+09:00",
-   "expires_at": "2026-12-16T23:50+09:00",
-   "shared_at": "2026-12-16T10:25+09:00",
-   "link": "https://link.coupang.com/a/jvY2eUZdg4"
-  },
-  {
-   "id": "cpg_4852504331",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 이동접이식 빨래건조대 특대형",
-   "icon": "🔥",
-   "img": "img/d/4852504331.jpg",
-   "price": "24,890원",
-   "orig_price": "54,900원",
-   "discount_pct": "54",
-   "benefit": "",
-   "verified_at": "2026-12-16T18:17+09:00",
-   "price_until": "2026-12-17T06:17+09:00",
-   "expires_at": "2026-12-17T12:36+09:00",
-   "shared_at": "2026-12-14T12:36+09:00",
-   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
