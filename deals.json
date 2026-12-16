@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:26+09:00",
+ "updated_at": "2026-12-17T06:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -150,48 +150,6 @@
    "link": "https://link.coupang.com/a/jwFX0BJoia"
   },
   {
-   "id": "cpg_2783169",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "가그린 어린이용 구강세정제 사과향, 380ml, 3개",
-   "icon": "🔥",
-   "img": "",
-   "price": "6,790원",
-   "orig_price": "16,500원",
-   "discount_pct": "58",
-   "benefit": "",
-   "verified_at": "2026-12-16T18:16+09:00",
-   "price_until": "2026-12-17T06:16+09:00",
-   "expires_at": "2026-12-17T06:16+09:00",
-   "shared_at": "2026-12-16T12:15+09:00",
-   "link": "https://link.coupang.com/a/jweiBCkfKL"
-  },
-  {
-   "id": "cpg_7518506015",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "스너글 고농축 섬유유연제 블루 스파클 플러스 본품, 4L, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "13,000원",
-   "orig_price": "31,500원",
-   "discount_pct": "58",
-   "benefit": "",
-   "verified_at": "2026-12-16T18:16+09:00",
-   "price_until": "2026-12-17T06:16+09:00",
-   "expires_at": "2026-12-17T06:16+09:00",
-   "shared_at": "2026-12-16T12:15+09:00",
-   "link": "https://link.coupang.com/a/jwemEAYwAm"
-  },
-  {
    "id": "cpg_188227098",
    "kind": "deal",
    "via": [
@@ -253,6 +211,27 @@
    "expires_at": "2026-12-17T07:00+09:00",
    "shared_at": "2026-12-16T10:26+09:00",
    "link": "https://link.coupang.com/a/jvY7ituLHE"
+  },
+  {
+   "id": "cpg_4852504331",
+   "kind": "pick",
+   "via": [
+    "쓰레드"
+   ],
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 이동접이식 빨래건조대 특대형",
+   "icon": "🔥",
+   "img": "img/d/4852504331.jpg",
+   "price": "24,890원",
+   "orig_price": "54,900원",
+   "discount_pct": "54",
+   "benefit": "",
+   "verified_at": "2026-12-16T18:17+09:00",
+   "price_until": "2026-12-17T12:36+09:00",
+   "expires_at": "2026-12-17T12:36+09:00",
+   "shared_at": "2026-12-14T12:36+09:00",
+   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
