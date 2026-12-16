@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-16T19:24+09:00",
+ "updated_at": "2026-12-16T20:54+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_30a0010c21",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "생활특가",
+   "name": "가락시장521 3XL 대왕쥐포 300g 특대형 고급 참쥐포 쥐취포",
+   "icon": "🔥",
+   "img": "img/d/n13720944397.jpg",
+   "price": "8,490원",
+   "orig_price": "9,900원",
+   "discount_pct": "14",
+   "benefit": "",
+   "verified_at": "2026-12-16T20:37+09:00",
+   "price_until": "2026-12-17T08:37+09:00",
+   "expires_at": "2026-12-17T08:37+09:00",
+   "shared_at": "2026-12-16T20:37+09:00",
+   "link": "https://naver.me/GT4oAoLE"
+  },
   {
    "id": "bc_4831722486",
    "kind": "deal",
@@ -192,67 +213,25 @@
    "link": "https://link.coupang.com/a/jvY2eUZdg4"
   },
   {
-   "id": "rss_6c11adb878",
-   "kind": "deal",
+   "id": "cpg_4852504331",
+   "kind": "pick",
    "via": [
-    "카톡"
+    "쓰레드"
    ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "청폐88 수동식흉벽진동기 목가래 제거기 배출기 객담 유도기 폐청소 호흡 재활 폐활량 운동기",
+   "store": "쿠팡",
+   "cat": "리빙·가전·의류",
+   "name": "코멧 이동접이식 빨래건조대 특대형",
    "icon": "🔥",
-   "img": "img/d/n2082613348.jpg",
-   "price": "22,000원",
-   "orig_price": "",
-   "discount_pct": "",
+   "img": "img/d/4852504331.jpg",
+   "price": "24,890원",
+   "orig_price": "54,900원",
+   "discount_pct": "54",
    "benefit": "",
-   "verified_at": "2026-12-16T08:40+09:00",
-   "price_until": "2026-12-16T20:40+09:00",
-   "expires_at": "2026-12-16T20:40+09:00",
-   "shared_at": "2026-12-16T08:42+09:00",
-   "link": "https://naver.me/xCjSdwlk"
-  },
-  {
-   "id": "rss_60a5547c45",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "유럽종 완숙 토마토 2kg 3kg 5kg 국내산 찰토마토",
-   "icon": "🔥",
-   "img": "img/d/n6182050792.jpg",
-   "price": "9,900원",
-   "orig_price": "26,000원",
-   "discount_pct": "61",
-   "benefit": "",
-   "verified_at": "2026-12-16T08:40+09:00",
-   "price_until": "2026-12-16T20:40+09:00",
-   "expires_at": "2026-12-16T20:40+09:00",
-   "shared_at": "2026-12-16T08:41+09:00",
-   "link": "https://naver.me/5kPFMnYf"
-  },
-  {
-   "id": "rss_30c2e671bc",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "통영 비단 홍가리비 제철 산지직송 2kg 3kg 4kg",
-   "icon": "🔥",
-   "img": "img/d/n7066709745.jpg",
-   "price": "9,100원",
-   "orig_price": "25,000원",
-   "discount_pct": "63",
-   "benefit": "",
-   "verified_at": "2026-12-16T08:40+09:00",
-   "price_until": "2026-12-16T20:40+09:00",
-   "expires_at": "2026-12-16T20:40+09:00",
-   "shared_at": "2026-12-16T08:41+09:00",
-   "link": "https://naver.me/5Yo77rk1"
+   "verified_at": "2026-12-16T18:17+09:00",
+   "price_until": "2026-12-17T06:17+09:00",
+   "expires_at": "2026-12-17T12:36+09:00",
+   "shared_at": "2026-12-14T12:36+09:00",
+   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
