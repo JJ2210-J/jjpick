@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-16T18:24+09:00",
+ "updated_at": "2026-12-16T18:41+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_4831722486",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "난각번호1번 계란 유정란 자연방사 동물복지 무항생제 방목 달걀",
+   "icon": "🔥",
+   "img": "img/d/n4831722486.jpg",
+   "price": "20,200원",
+   "orig_price": "34,600원",
+   "discount_pct": "41",
+   "benefit": "",
+   "verified_at": "2026-12-16T18:40+09:00",
+   "price_until": "2026-12-17T06:40+09:00",
+   "expires_at": "2026-12-17T06:40+09:00",
+   "shared_at": "2026-12-16T18:41+09:00",
+   "link": "https://naver.me/G6RTQJpQ"
+  },
+  {
+   "id": "cpg_8514026849",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "프로샷 G 연료첨가제 500ml, 2개, 가솔린/휘발유",
+   "icon": "🔥",
+   "img": "img/d/8514026849.jpg",
+   "price": "21,300원",
+   "orig_price": "38,000원",
+   "discount_pct": "43",
+   "benefit": "",
+   "verified_at": "2026-12-16T18:40+09:00",
+   "price_until": "2026-12-17T06:40+09:00",
+   "expires_at": "2026-12-17T06:40+09:00",
+   "shared_at": "2026-12-16T18:40+09:00",
+   "link": "https://link.coupang.com/a/jwy7JxI87g"
+  },
+  {
+   "id": "cpg_8529746863",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "맛꾼 파손보상 촉촉쫄깃 맥반석 구운계란 찜질방, 30구, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,400원",
+   "orig_price": "35,000원",
+   "discount_pct": "73",
+   "benefit": "",
+   "verified_at": "2026-12-16T18:40+09:00",
+   "price_until": "2026-12-17T06:40+09:00",
+   "expires_at": "2026-12-17T06:40+09:00",
+   "shared_at": "2026-12-16T18:40+09:00",
+   "link": "https://link.coupang.com/a/jwFX0BJoia"
+  },
   {
    "id": "cpg_2783169",
    "kind": "deal",
@@ -190,48 +253,6 @@
    "expires_at": "2026-12-16T20:40+09:00",
    "shared_at": "2026-12-16T08:41+09:00",
    "link": "https://naver.me/5kPFMnYf"
-  },
-  {
-   "id": "rss_30c2e671bc",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "생활특가",
-   "name": "통영 비단 홍가리비 제철 산지직송 2kg 3kg 4kg",
-   "icon": "🔥",
-   "img": "img/d/n7066709745.jpg",
-   "price": "9,100원",
-   "orig_price": "25,000원",
-   "discount_pct": "63",
-   "benefit": "",
-   "verified_at": "2026-12-16T08:40+09:00",
-   "price_until": "2026-12-16T20:40+09:00",
-   "expires_at": "2026-12-16T20:40+09:00",
-   "shared_at": "2026-12-16T08:41+09:00",
-   "link": "https://naver.me/5Yo77rk1"
-  },
-  {
-   "id": "cpg_4852504331",
-   "kind": "pick",
-   "via": [
-    "쓰레드"
-   ],
-   "store": "쿠팡",
-   "cat": "리빙·가전·의류",
-   "name": "코멧 이동접이식 빨래건조대 특대형",
-   "icon": "🔥",
-   "img": "img/d/4852504331.jpg",
-   "price": "24,890원",
-   "orig_price": "54,900원",
-   "discount_pct": "54",
-   "benefit": "",
-   "verified_at": "2026-12-16T18:17+09:00",
-   "price_until": "2026-12-17T06:17+09:00",
-   "expires_at": "2026-12-17T12:36+09:00",
-   "shared_at": "2026-12-14T12:36+09:00",
-   "link": "https://link.coupang.com/a/jiLO9cusY8"
   }
  ]
 }
