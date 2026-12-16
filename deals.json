@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-16T11:54+09:00",
+ "updated_at": "2026-12-16T12:15+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_2783169",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "가그린 어린이용 구강세정제 사과향, 380ml, 3개",
+   "icon": "🔥",
+   "img": "",
+   "price": "6,790원",
+   "orig_price": "16,500원",
+   "discount_pct": "58",
+   "benefit": "",
+   "verified_at": "2026-12-16T12:15+09:00",
+   "price_until": "2026-12-17T00:15+09:00",
+   "expires_at": "2026-12-17T00:15+09:00",
+   "shared_at": "2026-12-16T12:15+09:00",
+   "link": "https://link.coupang.com/a/jweiBCkfKL"
+  },
+  {
+   "id": "cpg_7518506015",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "스너글 고농축 섬유유연제 블루 스파클 플러스 본품, 4L, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "13,000원",
+   "orig_price": "31,500원",
+   "discount_pct": "58",
+   "benefit": "",
+   "verified_at": "2026-12-16T12:15+09:00",
+   "price_until": "2026-12-17T00:15+09:00",
+   "expires_at": "2026-12-17T00:15+09:00",
+   "shared_at": "2026-12-16T12:15+09:00",
+   "link": "https://link.coupang.com/a/jwemEAYwAm"
+  },
   {
    "id": "cpg_188227098",
    "kind": "deal",
