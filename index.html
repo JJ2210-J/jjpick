@@ -111,6 +111,13 @@
   .dsub{font-size:10.5px;line-height:1.3;color:var(--text-sub);font-weight:700;}
   .noprice{font-size:11.5px;color:var(--text-sub);font-weight:700;}
   .low30{font-size:10px;font-weight:800;color:#1B64DA;background:#E8F1FE;padding:1px 6px;border-radius:6px;flex-shrink:0;}
+  /* 12-17 특가 칸 바로 아래 카톡방 단추 한 번 더(docs/카톡방_유도_조사_1217.md §6 1순위) — 맨 위 배너와 같은 노란 단추 · 약속 한 줄 */
+  .deals-kakao{margin:-2px 18px 12px;padding:10px 12px 9px;background:var(--card);border:1px solid var(--line);border-radius:14px;text-align:center;}
+  .deals-kakao[hidden]{display:none;}
+  .dk-t{font-size:12.5px;font-weight:800;color:var(--ink);}
+  .deals-kakao .kb-btn{margin-top:7px;text-decoration:none;}
+  .dk-p{font-size:11px;color:var(--text-sub);margin-top:6px;line-height:1.45;word-break:keep-all;}
+  .dk-p + .dk-p{margin-top:1px;}
   footer{text-align:center;font-size:12px;color:#B0A593;padding:22px 20px 8px;}
   footer a{color:var(--brand);text-decoration:none;font-weight:700;}
 </style>
@@ -128,6 +135,7 @@
   </div>
   <div class="notice" id="notice"></div>
   <section class="deals" id="deals" hidden aria-label="오늘 특가"></section>
+  <div class="deals-kakao" id="dealsKakao" hidden></div>
   <div class="toolbar">
     <div class="search-box">
       <div class="search-inner">
@@ -220,10 +228,12 @@ function track(event, data){
           title: (payload.store || "") + " · " + (payload.name || "") + " (" + SOURCE + ")"
         });
       } else if (event === "kakao_cta_click") {
+        // 12-17 단추 자리 구분 — pos 있으면 click/<출처>/kakao_cta/<자리>(특가 칸 아래 = deals) · 없으면 옛 경로(맨 위 배너·바닥 링크) 그대로
+        const pos = String(payload.pos || "").replace(/[^a-z0-9_-]/gi, "");
         window.goatcounter.count({
           event: true,
-          path:  "click/" + SOURCE + "/kakao_cta",
-          title: "kakao_cta (" + SOURCE + ")"
+          path:  "click/" + SOURCE + "/kakao_cta" + (pos ? "/" + pos : ""),
+          title: "kakao_cta" + (pos ? " " + pos : "") + " (" + SOURCE + ")"
         });
       } else if (event === "social_click") {
         window.goatcounter.count({
@@ -280,6 +290,7 @@ function renderProfile(){
   const kbEl = document.getElementById("kakaoBannerWrap");
   const socEl = document.getElementById("socials");
   const kakaoUrl = safeUrl(pf.kakao);
+  KAKAO_URL = kakaoUrl;
   const links = [];
   if (safeUrl(pf.insta))   links.push({ key:"insta",   label:"📸 인스타그램",         url:safeUrl(pf.insta),   cls:"soc-btn" });
   if (safeUrl(pf.youtube)) links.push({ key:"youtube", label:"▶️ 유튜브",             url:safeUrl(pf.youtube), cls:"soc-btn" });
@@ -324,6 +335,7 @@ function renderProfile(){
   const ftLinks = allFooterLinks.map(l => '<a data-ch="'+E(l.key)+'" href="'+E(l.url)+'" target="_blank" rel="noopener">'+l.label+'</a>').join(" · ");
   ft.innerHTML = "© " + E(pf.name) + (ftLinks ? " · " + ftLinks : "");
   bindTrackLinks(ft);
+  fillDealsKakao();
 }
 
 function renderChips(){
@@ -432,6 +444,28 @@ function fillKakaoPrev(){
   el.hidden = false;
 }
 
+/* 12-17 특가 칸 바로 아래 카톡방 단추 한 번 더(docs/카톡방_유도_조사_1217.md §6 1순위 · 7일 허브 방문 37 → 카톡 단추 3)
+   같은 링크(products.json profile.kakao) · 같은 이벤트(kakao_cta_click) + pos "deals" = GoatCounter click/<출처>/kakao_cta/deals
+   딜 칸이 보일 때만(없으면 맨 위 배너 바로 밑에 겹쳐 붙음) · 카톡 주소(renderProfile)·딜(renderDealStrip)은 다른 fetch → 늦게 끝나는 쪽이 채움
+   ?pick= 으로 딜 칸이 목록 아래로 가면 같이 따라감 · #deals 밖 형제 요소라 탭 눌러 다시 그려도 안 지워짐
+   시각 = run_kakao_daily.SLOTS(평일 첫 08:40) · ledger/weekend_schedule.json kakao(주말 첫 10:00) · 둘 다 끝 21:25 → 시각 바뀌면 이 줄도 같이 */
+let KAKAO_URL = "";
+const KAKAO_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.3-2.8c.5.1.9.1 1.4.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>';
+function fillDealsKakao(){
+  const box = document.getElementById("dealsKakao");
+  const dl = document.getElementById("deals");
+  if (!box || !dl) return;
+  if (!KAKAO_URL || dl.hidden) { box.hidden = true; box.innerHTML = ""; return; }
+  if (dl.nextElementSibling !== box && dl.parentNode) dl.parentNode.insertBefore(box, dl.nextSibling);
+  box.innerHTML = '<div class="dk-t">이런 특가, 카톡방으로 받아 보기</div>'
+    + '<a class="kb-btn" data-ch="kakao" data-pos="deals" href="' + E(KAKAO_URL) + '" target="_blank" rel="noopener">' + KAKAO_ICON + '카톡방 들어가기</a>'
+    + '<div class="dk-p">익명 입장 · 알림 꺼도 돼요 · 언제든 나가기</div>'
+    + '<div class="dk-p">평일 아침 8:40·주말 오전 10시부터 밤 9:25까지 보내요</div>';
+  const a = box.querySelector("a");
+  if (a) a.addEventListener("click", function(){ track("kakao_cta_click", { from: SOURCE, channel: "kakao", pos: "deals", label: "deals" }); });
+  box.hidden = false;
+}
+
 /* 특가 한 칸 — deals.json(kakao_auto/hub_deals.py · 카톡·쓰레드에서 나눈 딜) + toss_hub.json(kakao_auto/toss_hub.py · 토스 하루특가·베스트).
    탭 = 카톡·쓰레드 / 토스 하루특가 / 베스트(빈 탭은 안 보임) · 카드 = 옆으로 넘김.
    expires_at 지난 칸·price_until 지난 가격은 여기서도 숨김(PC 가 꺼져 파일이 안 바뀌어도 옛 가격이 안 남게). 파일이 없거나 깨져도 상품 목록엔 영향 없음.
@@ -451,7 +485,7 @@ function renderDealStrip(dk, dt){
     { key: "today", label: "토스 하루특가", items: ((dt && dt.today) || []).filter(tossOk) },
     { key: "best", label: "토스 베스트", items: ((dt && dt.best) || []).filter(tossOk) },
   ].filter(t => t.items.length);
-  if (!TABS.length) { el.hidden = true; el.innerHTML = ""; return; }
+  if (!TABS.length) { el.hidden = true; el.innerHTML = ""; fillDealsKakao(); return; }
   // 사진 있는 카드 먼저(같은 줄 안 순서는 그대로) — 빈 🔥 칸이 앞에 몰려 보이지 않게
   const hasImg = x => /^img\/[dt]\/[A-Za-z0-9_]+\.jpg$/.test(x.img || "");
   TABS.forEach(t => { t.items = t.items.filter(hasImg).concat(t.items.filter(x => !hasImg(x))); });
@@ -499,6 +533,7 @@ function renderDealStrip(dk, dt){
   };
   draw();
   el.hidden = false;
+  fillDealsKakao();
   if (location.hash === "#deals" || location.hash === "#today") el.scrollIntoView({ block: "start" });
 }
 const _getJson = u => fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);
