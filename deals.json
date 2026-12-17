@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-17T12:45+09:00",
+ "updated_at": "2026-12-17T15:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "rss_6a9fbac31b",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "먹거리·생필품",
+   "name": "월치 니치퍼퓸캡슐세제 유니버셜 38개입+파워풀 38개입+ 캡슐세제 2개입+바디워시 60ml 증정",
+   "icon": "🔥",
+   "img": "img/d/n10839881038.jpg",
+   "price": "30,900원",
+   "orig_price": "41,800원",
+   "discount_pct": "26",
+   "benefit": "",
+   "verified_at": "2026-12-17T15:25+09:00",
+   "price_until": "2026-12-20T15:25+09:00",
+   "expires_at": "2026-12-20T15:25+09:00",
+   "shared_at": "2026-12-17T15:26+09:00",
+   "link": "https://naver.me/xjY1BdMc"
+  },
   {
    "id": "cpg_8157283424",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2026-12-18T08:40+09:00",
    "shared_at": "2026-12-15T08:40+09:00",
    "link": "https://naver.me/GEdOwpU9"
-  },
-  {
-   "id": "rss_6863f81322",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "농심 신라면, 120g, 5개입, 2봉 + 안성탕면, 125g, 5개입, 1봉 + 너구리, 120g, 5개입, 1봉",
-   "icon": "🔥",
-   "img": "img/d/t1069403087.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-17T20:10+09:00",
-   "shared_at": "2026-12-14T21:25+09:00",
-   "link": "https://toss.shopping/_m/bVl6pYGg"
   }
  ],
  "video_items": [
