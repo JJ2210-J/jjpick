@@ -81,6 +81,7 @@
   .go{flex-shrink:0;color:#CDBBA3;font-size:22px;font-weight:700;}
   .item.picked{border:2px solid var(--brand);background:#FFFDF9;box-shadow:0 8px 22px rgba(201,110,84,.18);position:relative;}
   .pick-badge{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--brand);padding:2px 7px;border-radius:999px;margin-bottom:4px;white-space:nowrap;}
+  .vid-badge{display:inline-block;font-size:10px;font-weight:700;color:var(--brand);background:#FFF4EC;border:1px solid #F0CDB8;padding:1px 6px;border-radius:999px;margin-bottom:4px;white-space:nowrap;}
   .item.nolink{opacity:.68;cursor:default;}
   .soon{font-size:11px;font-weight:700;color:var(--text-sub);background:#F3E9D9;padding:4px 8px;border-radius:8px;flex-shrink:0;}
   .notice{margin:10px 18px 8px;padding:10px 14px;background:#F6EBDC;border:1px solid #E7D3BC;border-radius:14px;font-size:11.5px;color:#8A5A3C;line-height:1.5;text-align:center;}
@@ -370,10 +371,29 @@ function matchesSearch(entry, rawQuery){
   return haystack.indexOf(q) !== -1;
 }
 
+/* 12-17 H(사용자 '일반상품 그 아이디어 제품 릴스나 유튜브 통해서 하면 팔리지 않을까?') — 인스타·유튜브·네이버(클립)에서 온 사람에게
+   그 채널 영상(최근 14일)에 나온 상품을 목록 맨 앞으로 · 최신 VIDEO_TAG_MAX 개만 작은 '영상 속 상품' 표 · 목록은 안 줄임
+   원천 = deals.json video_items(kakao_auto/hub_deals.py · 허브 번호·날짜만) · ?pick= 강조·🔥 특가 칸은 그대로 위 · 그 밖 유입은 옛 순서
+   판정 = ledger/conversion_test_1217.json H(12-31 · 01-03) */
+let VIDEO_ITEMS = [];
+const VIDEO_SOURCES = { instagram: 1, youtube: 1, naver: 1 };
+const VIDEO_TAG_MAX = 6;
+function videoRank(){
+  const rank = {};
+  if (!VIDEO_SOURCES[SOURCE] || !Array.isArray(VIDEO_ITEMS)) return rank;
+  const dayOf = v => (v && v.ch && typeof v.ch === "object") ? String(v.ch[SOURCE] || "") : String((v && v.at) || "");
+  VIDEO_ITEMS.filter(v => v && typeof v.no === "number" && dayOf(v))
+    .map((v, i) => ({ no: v.no, d: dayOf(v), i: i }))
+    .sort((a, b) => b.d.localeCompare(a.d) || a.i - b.i)
+    .forEach((v, k) => { if (!(v.no in rank)) rank[v.no] = k; });
+  return rank;
+}
+
 function renderList(){
+  const VR = videoRank();
   const all = (DATA.products||[]).map((p, idx) => {
     const no = (typeof p.no === "number" && p.no > 0) ? p.no : (idx + 1);
-    return { p: p, no: no, picked: isPickedItem(p, no) };
+    return { p: p, no: no, picked: isPickedItem(p, no), vr: (no in VR) ? VR[no] : -1 };
   });
   const hasSearch = searchQuery.trim().length > 0;
   const filtered = all.filter(x => {
@@ -381,7 +401,8 @@ function renderList(){
     return storeOk && matchesSearch(x, searchQuery);
   });
   filtered.sort((a, b) => (b.picked ? 1 : 0) - (a.picked ? 1 : 0)
-    || (PICK_LIST.length && a.picked && b.picked ? PICK_LIST.indexOf(a.no) - PICK_LIST.indexOf(b.no) : 0));
+    || (PICK_LIST.length && a.picked && b.picked ? PICK_LIST.indexOf(a.no) - PICK_LIST.indexOf(b.no) : 0)
+    || ((a.vr > -1 ? 0 : 1) - (b.vr > -1 ? 0 : 1)) || (a.vr > -1 && b.vr > -1 ? a.vr - b.vr : 0));
   if (countBarEl) {
     countBarEl.textContent = (!hasSearch && active === "전체")
       ? ("총 " + all.length + "개 상품")
@@ -393,7 +414,7 @@ function renderList(){
     return;
   }
   filtered.forEach((entry)=>{
-    const p = entry.p, no = entry.no, picked = entry.picked;
+    const p = entry.p, no = entry.no, picked = entry.picked, vidTag = !picked && entry.vr > -1 && entry.vr < VIDEO_TAG_MAX;
     const s = STORES[p.store] || FALLBACK;
     // 12-13 유입별 링크 — 쿠팡 실적이 채널 아이디(instaitem·shortsitem·kakaoitem·threadsitem·clipitem)로 갈라져 '어디서 와서 샀나'가 보임 · 없으면 옛 link(jjhubitem)
     const SRC_SUB = { instagram:"instaitem", youtube:"shortsitem", kakao:"kakaoitem", kakaojoin:"kakaoitem", threads:"threadsitem", naver:"clipitem" };
@@ -415,6 +436,7 @@ function renderList(){
       thumb+
       '<span class="info">'+
         (picked ? '<span class="pick-badge">' + (PICK_LIST.length ? '👆 영상 속 상품' : '👆 방금 보신 추천 상품') + '</span>' : '')+
+        (vidTag ? '<span class="vid-badge">🎬 영상 속 상품</span>' : '')+
         '<span class="meta">'+
           '<span class="store" style="background:'+s.bg+';color:'+s.text+'">'+E(p.store)+'</span>'+
           '<span class="cat">'+E(p.cat)+'</span>'+
@@ -424,7 +446,7 @@ function renderList(){
         '<span class="price">'+E(p.price)+'</span>'+
       '</span>'+
       (hasLink ? '<span class="go">›</span>' : '<span class="soon">준비 중</span>');
-    if (hasLink) a.addEventListener("click", function(){ track("product_click", { store: p.store, name: p.name, cat: p.cat, position: no, picked: picked }); });
+    if (hasLink) a.addEventListener("click", function(){ track("product_click", { store: p.store, name: p.name, cat: p.cat, position: no, picked: picked, video: entry.vr > -1 }); });
     listEl.appendChild(a);
   });
 }
@@ -440,7 +462,9 @@ function fillKakaoPrev(){
   const th = KAKAO_PREV.filter(okImg).slice(0, 3).map(x => '<img src="' + E(x.img) + '" alt="" width="28" height="28" loading="lazy">').join("");
   const first = KAKAO_PREV[0];
   const more = KAKAO_PREV.length > 1 ? ' 외 ' + (KAKAO_PREV.length - 1) + '개' : '';
-  el.innerHTML = (th ? '<span class="kp-th">' + th + '</span>' : '') + '<span class="kp-tx">오늘 보낸 특가 · <b>' + E(short(first.name)) + '</b>' + more + '</span>';
+  const d0 = new Date(), today = d0.getFullYear() + "-" + String(d0.getMonth() + 1).padStart(2, "0") + "-" + String(d0.getDate()).padStart(2, "0");
+  const when = String(first.shared_at || "").slice(0, 10) === today ? "오늘 보낸 특가" : "최근 보낸 특가";  // 12-17 어제 보낸 딜에 '오늘' 안 붙게
+  el.innerHTML = (th ? '<span class="kp-th">' + th + '</span>' : '') + '<span class="kp-tx">' + when + ' · <b>' + E(short(first.name)) + '</b>' + more + '</span>';
   el.hidden = false;
 }
 
@@ -537,7 +561,11 @@ function renderDealStrip(dk, dt){
   if (location.hash === "#deals" || location.hash === "#today") el.scrollIntoView({ block: "start" });
 }
 const _getJson = u => fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);
-Promise.all([_getJson("deals.json"), _getJson("toss_hub.json")]).then(([dk, dt]) => renderDealStrip(dk, dt)).catch(() => {});
+Promise.all([_getJson("deals.json"), _getJson("toss_hub.json")]).then(([dk, dt]) => {
+  VIDEO_ITEMS = (dk && Array.isArray(dk.video_items)) ? dk.video_items : [];
+  try { renderDealStrip(dk, dt); } catch(e){}
+  if (VIDEO_ITEMS.length && VIDEO_SOURCES[SOURCE] && DATA && DATA.products) renderList();  // 상품 목록이 먼저 그려졌으면 영상 속 상품 순서로 다시
+}).catch(() => {});
 
 fetch("products.json", {cache:"no-store"})
   .then(r=>{ if(!r.ok) throw new Error("not found"); return r.json(); })
