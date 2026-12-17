@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T15:26+09:00",
+ "updated_at": "2026-12-17T18:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -38,32 +38,11 @@
    "orig_price": "18,100원",
    "discount_pct": "33",
    "benefit": "",
-   "verified_at": "2026-12-17T12:15+09:00",
-   "price_until": "2026-12-20T12:15+09:00",
-   "expires_at": "2026-12-20T12:15+09:00",
+   "verified_at": "2026-12-17T18:19+09:00",
+   "price_until": "2026-12-20T12:16+09:00",
+   "expires_at": "2026-12-20T12:16+09:00",
    "shared_at": "2026-12-17T12:16+09:00",
    "link": "https://link.coupang.com/a/jxVKuyzXci"
-  },
-  {
-   "id": "cpg_8683065815",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "나랑드사이다 제로 245ml(10캔) + 나랑드사이다 제로 파인애플 245ml(10캔) + 나랑드사이다 제로 그린애플 245ml(10캔), 30",
-   "icon": "🔥",
-   "img": "img/d/8683065815.jpg",
-   "price": "5,000원",
-   "orig_price": "8,950원",
-   "discount_pct": "93",
-   "benefit": "",
-   "verified_at": "2026-12-15T18:40+09:00",
-   "price_until": "2026-12-18T18:40+09:00",
-   "expires_at": "2026-12-18T18:40+09:00",
-   "shared_at": "2026-12-15T18:41+09:00",
-   "link": "https://link.coupang.com/a/jxVKEfsvYq"
   },
   {
    "id": "rss_817a3ec519",
@@ -127,6 +106,27 @@
    "expires_at": "2026-12-18T08:40+09:00",
    "shared_at": "2026-12-15T08:40+09:00",
    "link": "https://naver.me/GEdOwpU9"
+  },
+  {
+   "id": "rss_6863f81322",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "농심 신라면, 120g, 5개입, 2봉 + 안성탕면, 125g, 5개입, 1봉 + 너구리, 120g, 5개입, 1봉",
+   "icon": "🔥",
+   "img": "img/d/t1069403087.jpg",
+   "price": "",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "",
+   "price_until": "",
+   "expires_at": "2026-12-17T20:10+09:00",
+   "shared_at": "2026-12-14T21:25+09:00",
+   "link": "https://toss.shopping/_m/bVl6pYGg"
   }
  ],
  "video_items": [
