@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T23:25+09:00",
+ "updated_at": "2026-12-18T08:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -34,57 +34,15 @@
    "name": "토레타 이온음료, 900ml, 12개",
    "icon": "🔥",
    "img": "img/d/8157283424.jpg",
-   "price": "12,070원",
+   "price": "13,770원",
    "orig_price": "18,100원",
-   "discount_pct": "33",
+   "discount_pct": "23",
    "benefit": "",
-   "verified_at": "2026-12-17T18:19+09:00",
+   "verified_at": "2026-12-18T08:17+09:00",
    "price_until": "2026-12-20T12:16+09:00",
    "expires_at": "2026-12-20T12:16+09:00",
    "shared_at": "2026-12-17T12:16+09:00",
    "link": "https://link.coupang.com/a/jxVKuyzXci"
-  },
-  {
-   "id": "rss_817a3ec519",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "스파클 생수, 무라벨, 500ml, 80개",
-   "icon": "🔥",
-   "img": "img/d/t56322313.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-18T08:13+09:00",
-   "shared_at": "2026-12-15T08:41+09:00",
-   "link": "https://toss.shopping/_m/hb0c3dX2"
-  },
-  {
-   "id": "rss_e0962d2863",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 1.25L, 12개",
-   "icon": "🔥",
-   "img": "img/d/t1990349171.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
-   "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-18T08:13+09:00",
-   "shared_at": "2026-12-15T08:41+09:00",
-   "link": "https://toss.shopping/_m/jcbElKcy"
   },
   {
    "id": "rss_aa1872c9bb",
@@ -127,6 +85,48 @@
    "expires_at": "2026-12-20T18:40+09:00",
    "shared_at": "2026-12-17T18:40+09:00",
    "link": "https://naver.me/5WUJKPLw"
+  },
+  {
+   "id": "cpg_7677080490",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "포스트 콘푸라이트 시리얼, 1.1kg, 1개",
+   "icon": "🔥",
+   "img": "img/d/7677080490.jpg",
+   "price": "6,060원",
+   "orig_price": "7,130원",
+   "discount_pct": "15",
+   "benefit": "",
+   "verified_at": "2026-12-17T18:40+09:00",
+   "price_until": "2026-12-20T18:40+09:00",
+   "expires_at": "2026-12-20T18:40+09:00",
+   "shared_at": "2026-12-17T18:40+09:00",
+   "link": "https://link.coupang.com/a/jyfZ0gYri8"
+  },
+  {
+   "id": "cpg_7839277281",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "포스트 오곡 코코볼 시리얼, 1kg, 1개",
+   "icon": "🔥",
+   "img": "img/d/7839277281.jpg",
+   "price": "6,640원",
+   "orig_price": "",
+   "discount_pct": "",
+   "benefit": "",
+   "verified_at": "2026-12-17T17:08+09:00",
+   "price_until": "2026-12-20T17:08+09:00",
+   "expires_at": "2026-12-20T17:08+09:00",
+   "shared_at": "2026-12-17T17:08+09:00",
+   "link": "https://link.coupang.com/a/jyfXRCidmS"
   }
  ],
  "video_items": [
