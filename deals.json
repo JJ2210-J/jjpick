@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T18:25+09:00",
+ "updated_at": "2026-12-17T20:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://naver.me/GEdOwpU9"
   },
   {
-   "id": "rss_6863f81322",
+   "id": "rss_230979e535",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
+   "store": "네이버",
    "cat": "먹거리·생필품",
-   "name": "농심 신라면, 120g, 5개입, 2봉 + 안성탕면, 125g, 5개입, 1봉 + 너구리, 120g, 5개입, 1봉",
+   "name": "전북 남원 수제 찹쌀 한입 통 김부각 40g 2팩+2팩",
    "icon": "🔥",
-   "img": "img/d/t1069403087.jpg",
-   "price": "",
-   "orig_price": "",
-   "discount_pct": "",
+   "img": "img/d/n9316175136.jpg",
+   "price": "10,900원",
+   "orig_price": "26,000원",
+   "discount_pct": "58",
    "benefit": "",
-   "verified_at": "",
-   "price_until": "",
-   "expires_at": "2026-12-17T20:10+09:00",
-   "shared_at": "2026-12-14T21:25+09:00",
-   "link": "https://toss.shopping/_m/bVl6pYGg"
+   "verified_at": "2026-12-17T18:40+09:00",
+   "price_until": "2026-12-20T18:40+09:00",
+   "expires_at": "2026-12-20T18:40+09:00",
+   "shared_at": "2026-12-17T18:40+09:00",
+   "link": "https://naver.me/5WUJKPLw"
   }
  ],
  "video_items": [
