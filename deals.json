@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-18T08:54+09:00",
+ "updated_at": "2026-12-18T10:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "tsc_1551322053",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "크리스탈 생수, 무라벨, 500ml, 40개",
+   "icon": "🔥",
+   "img": "",
+   "price": "6,750원",
+   "orig_price": "",
+   "discount_pct": "66",
+   "benefit": "",
+   "verified_at": "2026-12-18T10:12+09:00",
+   "price_until": "2026-12-19T00:00+09:00",
+   "expires_at": "2026-12-19T00:00+09:00",
+   "shared_at": "2026-12-18T10:25+09:00",
+   "link": "https://toss.shopping/_m/bdpw3eQB"
+  },
   {
    "id": "cpg_9235174023",
    "kind": "deal",
@@ -87,46 +108,25 @@
    "link": "https://link.coupang.com/a/jxVKuyzXci"
   },
   {
-   "id": "cpg_7992079901",
+   "id": "cpg_8997954886",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "데니그리스 유기농 사과 식초, 1L, 1개",
+   "name": "연세두유 무가당 국산약콩 99%, 190ml, 16개",
    "icon": "🔥",
    "img": "",
-   "price": "6,440원",
-   "orig_price": "22,000원",
-   "discount_pct": "70",
+   "price": "10,650원",
+   "orig_price": "17,900원",
+   "discount_pct": "40",
    "benefit": "",
-   "verified_at": "2026-12-18T08:40+09:00",
+   "verified_at": "2026-12-18T10:25+09:00",
    "price_until": "2026-12-19T07:00+09:00",
    "expires_at": "2026-12-19T07:00+09:00",
-   "shared_at": "2026-12-18T08:42+09:00",
-   "link": "https://link.coupang.com/a/jzlDvRsTiC"
-  },
-  {
-   "id": "rss_230979e535",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "먹거리·생필품",
-   "name": "전북 남원 수제 찹쌀 한입 통 김부각 40g 2팩+2팩",
-   "icon": "🔥",
-   "img": "img/d/n9316175136.jpg",
-   "price": "10,900원",
-   "orig_price": "26,000원",
-   "discount_pct": "58",
-   "benefit": "",
-   "verified_at": "2026-12-17T18:40+09:00",
-   "price_until": "2026-12-20T18:40+09:00",
-   "expires_at": "2026-12-20T18:40+09:00",
-   "shared_at": "2026-12-17T18:40+09:00",
-   "link": "https://naver.me/5WUJKPLw"
+   "shared_at": "2026-12-18T10:26+09:00",
+   "link": "https://link.coupang.com/a/jziQ1ZgVAy"
   }
  ],
  "video_items": [
