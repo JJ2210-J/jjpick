@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:16+09:00",
+ "updated_at": "2026-12-18T15:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://link.coupang.com/a/jxVKuyzXci"
   },
   {
-   "id": "tsc_929278007",
+   "id": "cpg_8245824385",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
+   "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "널담 고단백 저당 포카치아, 토마토 바질치즈, 90g, 8개",
+   "name": "조지아 크래프트 아메리카노, 470ml, 24개",
    "icon": "🔥",
-   "img": "img/d/t1053204515.jpg",
-   "price": "10,630원",
-   "orig_price": "",
-   "discount_pct": "63",
+   "img": "",
+   "price": "17,480원",
+   "orig_price": "46,000원",
+   "discount_pct": "62",
    "benefit": "",
-   "verified_at": "2026-12-18T10:12+09:00",
-   "price_until": "2026-12-19T00:00+09:00",
-   "expires_at": "2026-12-19T00:00+09:00",
-   "shared_at": "2026-12-18T12:15+09:00",
-   "link": "https://toss.shopping/_m/HpdHIZIb"
+   "verified_at": "2026-12-18T15:25+09:00",
+   "price_until": "2026-12-19T07:00+09:00",
+   "expires_at": "2026-12-19T07:00+09:00",
+   "shared_at": "2026-12-18T15:25+09:00",
+   "link": "https://link.coupang.com/a/jzybPieaNo"
   }
  ],
  "video_items": [
