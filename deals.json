@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:54+09:00",
+ "updated_at": "2026-12-18T17:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://link.coupang.com/a/jxVKuyzXci"
   },
   {
-   "id": "cpg_8245824385",
+   "id": "rss_d0a1569480",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "쿠팡",
+   "store": "네이버",
    "cat": "먹거리·생필품",
-   "name": "조지아 크래프트 아메리카노, 470ml, 24개",
+   "name": "[삼초마을] 맥반석 구운계란 훈제란 구운란 중란 대란 30구 60구",
    "icon": "🔥",
-   "img": "",
-   "price": "17,480원",
-   "orig_price": "46,000원",
-   "discount_pct": "62",
+   "img": "img/d/n12765021431.jpg",
+   "price": "8,400원",
+   "orig_price": "28,000원",
+   "discount_pct": "70",
    "benefit": "",
-   "verified_at": "2026-12-18T15:25+09:00",
-   "price_until": "2026-12-19T07:00+09:00",
-   "expires_at": "2026-12-19T07:00+09:00",
-   "shared_at": "2026-12-18T15:25+09:00",
-   "link": "https://link.coupang.com/a/jzPDvNGOlM"
+   "verified_at": "2026-12-18T17:07+09:00",
+   "price_until": "2026-12-21T17:07+09:00",
+   "expires_at": "2026-12-21T17:07+09:00",
+   "shared_at": "2026-12-18T17:07+09:00",
+   "link": "https://naver.me/xxoLePRz"
   }
  ],
  "video_items": [
