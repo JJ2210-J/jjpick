@@ -78,6 +78,7 @@
   .name{font-size:15px;font-weight:700;margin:2px 0 3px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
   .desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;color:var(--text-sub);line-height:1.4;margin-top:2px;word-break:keep-all;}
   .price{display:block;font-size:14.5px;font-weight:800;color:var(--brand);margin-top:5px;white-space:nowrap;}
+  .price-cta{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--brand);background:#FFF4EC;border:1px solid #F0CDB8;padding:3px 9px;border-radius:999px;margin-top:6px;white-space:nowrap;}
   .go{flex-shrink:0;color:#CDBBA3;font-size:22px;font-weight:700;}
   .item.picked{border:2px solid var(--brand);background:#FFFDF9;box-shadow:0 8px 22px rgba(201,110,84,.18);position:relative;}
   .pick-badge{display:inline-block;font-size:10.5px;font-weight:800;color:#fff;background:var(--brand);padding:2px 7px;border-radius:999px;margin-bottom:4px;white-space:nowrap;}
@@ -428,7 +429,7 @@ function renderList(){
         '</span>'+
         '<span class="name">'+E(p.name)+'</span>'+
         '<span class="desc">'+E(p.desc)+'</span>'+
-        '<span class="price">'+E(p.price)+'</span>'+
+        '<span class="price-cta">'+E(p.store||"판매처")+' 실시간 가격·쿠폰 보기 ›</span>'+
       '</span>'+
       (hasLink ? '<span class="go">›</span>' : '<span class="soon">준비 중</span>');
     if (hasLink) a.addEventListener("click", function(){ track("product_click", { store: p.store, name: p.name, cat: p.cat, position: no, picked: picked, video: entry.vr > -1 }); });
