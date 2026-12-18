@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:58:59+09:00",
+ "generated_at": "2026-12-19T07:10:56+09:00",
  "today": [
   {
    "id": "13017669",
@@ -9,11 +9,11 @@
    "orig": "",
    "pct": 64,
    "rating": 4.8,
-   "reviews": 20192,
+   "reviews": 20197,
    "low30": true,
    "img": "img/t/13017669.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -24,11 +24,11 @@
    "orig": "",
    "pct": 57,
    "rating": 4.5,
-   "reviews": 6406,
+   "reviews": 6416,
    "low30": false,
    "img": "img/t/39181651.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -39,11 +39,11 @@
    "orig": "",
    "pct": 48,
    "rating": 4.6,
-   "reviews": 6998,
+   "reviews": 7000,
    "low30": false,
    "img": "img/t/12632865.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -58,22 +58,7 @@
    "low30": false,
    "img": "img/t/2185764457.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
-   "expires_at": "2026-12-20T00:00:00+09:00"
-  },
-  {
-   "id": "366071583",
-   "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 1개 + 올리브그린 1L 1개 + 뚜껑, 2개",
-   "link": "https://toss.shopping/_m/NMRFIky",
-   "price": "5,590원",
-   "orig": "",
-   "pct": 70,
-   "rating": 4.5,
-   "reviews": 12357,
-   "low30": false,
-   "img": "img/t/366071583.jpg",
-   "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -88,7 +73,7 @@
    "low30": false,
    "img": "img/t/1052241537.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -103,7 +88,7 @@
    "low30": false,
    "img": "img/t/2287417559.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -118,22 +103,7 @@
    "low30": false,
    "img": "img/t/580040705.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
-   "expires_at": "2026-12-20T00:00:00+09:00"
-  },
-  {
-   "id": "853771151",
-   "name": "봄내푸드 춘천닭갈비, 500g, 2개",
-   "link": "https://toss.shopping/_m/1ASDXdNb",
-   "price": "8,970원",
-   "orig": "",
-   "pct": 59,
-   "rating": 4.6,
-   "reviews": 3023,
-   "low30": false,
-   "img": "img/t/853771151.jpg",
-   "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -148,7 +118,7 @@
    "low30": false,
    "img": "img/t/106722835.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
@@ -159,28 +129,89 @@
    "orig": "",
    "pct": 94,
    "rating": 4.7,
-   "reviews": 1711,
+   "reviews": 1714,
    "low30": false,
    "img": "img/t/147965883.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   },
   {
-   "id": "2657056719",
-   "name": "한우 우족탕, 1kg, 3개",
-   "link": "https://toss.shopping/_m/LoAS0XJg",
-   "price": "15,420원",
+   "id": "366071583",
+   "name": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 1개 + 올리브그린 1L 1개 + 뚜껑, 2개",
+   "link": "https://toss.shopping/_m/NMRFIky",
+   "price": "5,590원",
    "orig": "",
-   "pct": 44,
-   "rating": 4.6,
-   "reviews": 465,
+   "pct": 70,
+   "rating": 4.5,
+   "reviews": 12361,
    "low30": false,
-   "img": "img/t/2657056719.jpg",
+   "img": "img/t/366071583.jpg",
    "verified_at": "2026-12-19T00:49:00+09:00",
-   "price_until": "2026-12-19T08:58:59+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
+   "expires_at": "2026-12-20T00:00:00+09:00"
+  },
+  {
+   "id": "166431743",
+   "name": "익스트림 슬림쉐이크, 더블초코, 45g, 7포, 1세트",
+   "link": "https://toss.shopping/_m/5Z7TCUGv",
+   "price": "11,590원",
+   "orig": "",
+   "pct": 66,
+   "rating": 4.9,
+   "reviews": 1608,
+   "low30": false,
+   "img": "img/t/166431743.jpg",
+   "verified_at": "2026-12-19T00:49:00+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
+   "expires_at": "2026-12-20T00:00:00+09:00"
+  },
+  {
+   "id": "128455599",
+   "name": "피죤 무때ZERO 욕실용, 500ml, 4개",
+   "link": "https://toss.shopping/_m/VGcBcVTw",
+   "price": "9,950원",
+   "orig": "",
+   "pct": 61,
+   "rating": 4.6,
+   "reviews": 2658,
+   "low30": false,
+   "img": "img/t/128455599.jpg",
+   "verified_at": "2026-12-19T00:49:00+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
    "expires_at": "2026-12-20T00:00:00+09:00"
   }
  ],
- "best": []
+ "best": [
+  {
+   "id": "853771151",
+   "name": "봄내푸드 춘천닭갈비, 500g, 2개",
+   "link": "https://toss.shopping/_m/1ASDXdNb",
+   "price": "8,970원",
+   "orig": "",
+   "pct": 59,
+   "rating": 4.6,
+   "reviews": 3023,
+   "low30": false,
+   "img": "img/t/853771151.jpg",
+   "verified_at": "2026-12-19T00:49:00+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
+   "expires_at": "2026-12-19T15:10:56+09:00"
+  },
+  {
+   "id": "12833195",
+   "name": "에브리워터 무라벨, 2L, 24개",
+   "link": "https://toss.shopping/_m/TVFDko9y",
+   "price": "10,030원",
+   "orig": "",
+   "pct": 58,
+   "rating": 4.7,
+   "reviews": 6223,
+   "low30": false,
+   "img": "img/t/12833195.jpg",
+   "verified_at": "2026-12-19T00:49:00+09:00",
+   "price_until": "2026-12-19T15:10:56+09:00",
+   "expires_at": "2026-12-19T15:10:56+09:00"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:54+09:00",
+ "updated_at": "2026-12-19T07:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -22,27 +22,6 @@
    "expires_at": "2026-12-21T21:25+09:00",
    "shared_at": "2026-12-18T21:25+09:00",
    "link": "https://link.coupang.com/a/jAfmwUPYCy"
-  },
-  {
-   "id": "cpg_9235174023",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "다우니 호텔 컬렉션 화이트티 초고농축 섬유유연제 본품, 1.05L, 3개",
-   "icon": "🔥",
-   "img": "img/d/9235174023.jpg",
-   "price": "16,490원",
-   "orig_price": "21,700원",
-   "discount_pct": "24",
-   "benefit": "",
-   "verified_at": "2026-12-18T18:17+09:00",
-   "price_until": "2026-12-19T07:00+09:00",
-   "expires_at": "2026-12-19T07:00+09:00",
-   "shared_at": "2026-12-18T08:41+09:00",
-   "link": "https://link.coupang.com/a/jzlDdP28WW"
   },
   {
    "id": "rss_4af21fd498",
@@ -127,6 +106,27 @@
    "expires_at": "2026-12-21T17:07+09:00",
    "shared_at": "2026-12-18T17:07+09:00",
    "link": "https://naver.me/xxoLePRz"
+  },
+  {
+   "id": "cpg_9430255073",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "레이즈 더블 크런치 엑스트라 핫페퍼 감자칩, 60g, 6개",
+   "icon": "🔥",
+   "img": "img/d/9430255073.jpg",
+   "price": "7,440원",
+   "orig_price": "12,000원",
+   "discount_pct": "38",
+   "benefit": "",
+   "verified_at": "2026-12-18T12:15+09:00",
+   "price_until": "2026-12-21T12:15+09:00",
+   "expires_at": "2026-12-21T12:15+09:00",
+   "shared_at": "2026-12-18T12:15+09:00",
+   "link": "https://link.coupang.com/a/jzykbJnDQ4"
   }
  ],
  "video_items": [
