@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:54+09:00",
+ "updated_at": "2026-12-19T00:24+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -22,48 +22,6 @@
    "expires_at": "2026-12-21T21:25+09:00",
    "shared_at": "2026-12-18T21:25+09:00",
    "link": "https://link.coupang.com/a/jAfmwUPYCy"
-  },
-  {
-   "id": "tsc_2438492443",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "에이스 퍼플리 액체 세탁세제, 일반 드럼 겸용, 플로럴향, 2.5L, 4개",
-   "icon": "🔥",
-   "img": "img/d/t2450606985.jpg",
-   "price": "7,700원",
-   "orig_price": "",
-   "discount_pct": "44",
-   "benefit": "",
-   "verified_at": "2026-12-18T10:12+09:00",
-   "price_until": "2026-12-19T00:00+09:00",
-   "expires_at": "2026-12-19T00:00+09:00",
-   "shared_at": "2026-12-18T18:40+09:00",
-   "link": "https://toss.shopping/_m/RQ747h3D"
-  },
-  {
-   "id": "tsc_1551322053",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "크리스탈 생수, 무라벨, 500ml, 40개",
-   "icon": "🔥",
-   "img": "img/d/t56460753.jpg",
-   "price": "6,750원",
-   "orig_price": "",
-   "discount_pct": "66",
-   "benefit": "",
-   "verified_at": "2026-12-18T10:12+09:00",
-   "price_until": "2026-12-19T00:00+09:00",
-   "expires_at": "2026-12-19T00:00+09:00",
-   "shared_at": "2026-12-18T10:25+09:00",
-   "link": "https://toss.shopping/_m/LGmuF7Vw"
   },
   {
    "id": "cpg_9235174023",
@@ -127,6 +85,48 @@
    "expires_at": "2026-12-20T15:25+09:00",
    "shared_at": "2026-12-17T15:26+09:00",
    "link": "https://naver.me/xjY1BdMc"
+  },
+  {
+   "id": "cpg_8157283424",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "토레타 이온음료, 900ml, 12개",
+   "icon": "🔥",
+   "img": "img/d/8157283424.jpg",
+   "price": "13,770원",
+   "orig_price": "18,100원",
+   "discount_pct": "23",
+   "benefit": "",
+   "verified_at": "2026-12-18T18:17+09:00",
+   "price_until": "2026-12-20T12:16+09:00",
+   "expires_at": "2026-12-20T12:16+09:00",
+   "shared_at": "2026-12-17T12:16+09:00",
+   "link": "https://link.coupang.com/a/jxVKuyzXci"
+  },
+  {
+   "id": "rss_d0a1569480",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "먹거리·생필품",
+   "name": "[삼초마을] 맥반석 구운계란 훈제란 구운란 중란 대란 30구 60구",
+   "icon": "🔥",
+   "img": "img/d/n12765021431.jpg",
+   "price": "8,400원",
+   "orig_price": "28,000원",
+   "discount_pct": "70",
+   "benefit": "",
+   "verified_at": "2026-12-18T17:07+09:00",
+   "price_until": "2026-12-21T17:07+09:00",
+   "expires_at": "2026-12-21T17:07+09:00",
+   "shared_at": "2026-12-18T17:07+09:00",
+   "link": "https://naver.me/xxoLePRz"
   }
  ],
  "video_items": [
