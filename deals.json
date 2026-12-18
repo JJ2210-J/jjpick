@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-18T20:54+09:00",
+ "updated_at": "2026-12-18T21:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9192493405",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "쫄병스낵 안성탕면맛, 77g, 6개",
+   "icon": "🔥",
+   "img": "img/d/9192493405.jpg",
+   "price": "4,000원",
+   "orig_price": "4,500원",
+   "discount_pct": "11",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-18T21:25+09:00",
+   "price_until": "2026-12-21T21:25+09:00",
+   "expires_at": "2026-12-21T21:25+09:00",
+   "shared_at": "2026-12-18T21:25+09:00",
+   "link": "https://link.coupang.com/a/jz7MsBahsy"
+  },
   {
    "id": "tsc_2438492443",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2026-12-20T15:25+09:00",
    "shared_at": "2026-12-17T15:26+09:00",
    "link": "https://naver.me/xjY1BdMc"
-  },
-  {
-   "id": "cpg_8157283424",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "토레타 이온음료, 900ml, 12개",
-   "icon": "🔥",
-   "img": "img/d/8157283424.jpg",
-   "price": "13,770원",
-   "orig_price": "18,100원",
-   "discount_pct": "23",
-   "benefit": "",
-   "verified_at": "2026-12-18T18:17+09:00",
-   "price_until": "2026-12-20T12:16+09:00",
-   "expires_at": "2026-12-20T12:16+09:00",
-   "shared_at": "2026-12-17T12:16+09:00",
-   "link": "https://link.coupang.com/a/jxVKuyzXci"
   }
  ],
  "video_items": [
