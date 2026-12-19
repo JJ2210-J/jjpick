@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:10+09:00",
+ "updated_at": "2026-12-19T10:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://link.coupang.com/a/jxVKuyzXci"
   },
   {
-   "id": "cpg_5722403141",
+   "id": "cpg_9334546684",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "청우식품 초코파이찰떡 10p, 215g, 3개",
+   "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
    "icon": "🔥",
-   "img": "img/d/5722403141.jpg",
-   "price": "7,440원",
-   "orig_price": "",
-   "discount_pct": "",
+   "img": "",
+   "price": "11,360원",
+   "orig_price": "25,900원",
+   "discount_pct": "56",
    "benefit": "",
-   "verified_at": "2026-12-19T10:00+09:00",
-   "price_until": "2026-12-22T10:00+09:00",
-   "expires_at": "2026-12-22T10:00+09:00",
-   "shared_at": "2026-12-19T10:00+09:00",
-   "link": "https://link.coupang.com/a/jA5YUt4uPs"
+   "verified_at": "2026-12-19T10:25+09:00",
+   "price_until": "2026-12-20T07:00+09:00",
+   "expires_at": "2026-12-20T07:00+09:00",
+   "shared_at": "2026-12-19T10:26+09:00",
+   "link": "https://link.coupang.com/a/jAXMPzyx5M"
   }
  ],
  "video_items": [
