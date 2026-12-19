@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JJ Pick · 식비·살림 아끼는 노트</title>
-<meta name="description" content="식비·생활비 줄여주는 장보기 메모장. 매일 쓰는 주방·가전·리빙 아이템을 쿠팡·네이버·토스·오늘의집에서 골라 모아둡니다.">
+<meta name="description" content="식비·생활비 줄여주는 살림 노트. 가격 확인한 오늘 특가와 매일 쓰는 주방·가전·리빙 아이템을 쿠팡·네이버·토스에서 골라 모아둡니다.">
 <meta property="og:title" content="JJ Pick · 식비·살림 아끼는 노트">
 <meta property="og:description" content="식비·살림 아끼는 노트 — 매일 쓰는 가성비 아이템 모음">
 <link rel="icon" type="image/png" href="img/jjpick_brand_a_64.png">
@@ -297,6 +297,7 @@ function renderProfile(){
   if (safeUrl(pf.insta))   links.push({ key:"insta",   label:"📸 인스타그램",         url:safeUrl(pf.insta),   cls:"soc-btn" });
   if (safeUrl(pf.youtube)) links.push({ key:"youtube", label:"▶️ 유튜브",             url:safeUrl(pf.youtube), cls:"soc-btn" });
   if (safeUrl(pf.threads)) links.push({ key:"threads", label:"🧵 쓰레드",             url:safeUrl(pf.threads), cls:"soc-btn" });
+  if (safeUrl(pf.blog))    links.push({ key:"blog",    label:"📝 블로그",             url:safeUrl(pf.blog),    cls:"soc-btn" });
   if (kakaoUrl)            links.push({ key:"kakao",   label:"💬 카톡방",             url:kakaoUrl,          cls:"soc-btn kakao-cta" });
   function bindTrackLinks(container){
     if (!container || container.dataset.trackBound) return;

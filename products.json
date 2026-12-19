@@ -3,13 +3,14 @@
     "avatar": "JJ",
     "name": "JJ Pick",
     "handle": "@jjpick.official",
-    "bio": "식비·살림 아끼는 노트\n매일 쓰는 주방·가전·리빙 아이템만 골라 모아둡니다",
+    "bio": "식비·생활비 아끼는 살림 노트\n가격 확인한 오늘 특가와 매일 쓰는 주방·리빙템만 모아둡니다",
     "kakao": "https://open.kakao.com/o/gw4pG7Zi",
     "insta": "https://www.instagram.com/jjpick.official/",
     "youtube": "https://www.youtube.com/@jjpick.official",
-    "threads": "https://www.threads.com/@jjpick.official"
+    "threads": "https://www.threads.com/@jjpick.official",
+    "blog": "https://blog.naver.com/jjpick_note"
   },
-  "disclosure": "본 페이지는 쿠팡 파트너스·오늘의집 큐레이터·토스쇼핑 쉐어링크 등 제휴 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.\n네이버 상품: 이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.\n표시 가격은 확인 시점 각 판매처 화면 기준(쿠팡은 와우 회원 기준)이며, 실시간으로 바뀔 수 있어요.",
+  "disclosure": "본 페이지는 쿠팡 파트너스·토스쇼핑 쉐어링크 등 제휴 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.\n네이버 상품: 이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.\n오늘 특가 표시 가격은 확인 시점 각 판매처 화면 기준(쿠팡은 와우 회원 기준)이며, 실시간으로 바뀔 수 있어요.",
   "products": [
     {
       "id": "p007",
