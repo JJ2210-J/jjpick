@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-19T18:13+09:00",
+ "updated_at": "2026-12-19T21:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "tsc_13017669",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "베베앙 시그니처 물티슈 캡형, 100매, 10팩",
+   "icon": "🔥",
+   "img": "img/d/t83588153.jpg",
+   "price": "7,900원",
+   "orig_price": "",
+   "discount_pct": "64",
+   "benefit": "",
+   "verified_at": "2026-12-19T00:49+09:00",
+   "price_until": "2026-12-20T00:00+09:00",
+   "expires_at": "2026-12-20T00:00+09:00",
+   "shared_at": "2026-12-19T21:25+09:00",
+   "link": "https://toss.shopping/_m/fAJzLz6o"
+  },
   {
    "id": "rss_306ae3801d",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2026-12-21T08:40+09:00",
    "shared_at": "2026-12-18T08:40+09:00",
    "link": "https://naver.me/FgEhPdiO"
-  },
-  {
-   "id": "rss_6a9fbac31b",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "먹거리·생필품",
-   "name": "월치 니치퍼퓸캡슐세제 유니버셜 38개입+파워풀 38개입+ 캡슐세제 2개입+바디워시 60ml 증정",
-   "icon": "🔥",
-   "img": "img/d/n10839881038.jpg",
-   "price": "30,900원",
-   "orig_price": "41,800원",
-   "discount_pct": "26",
-   "benefit": "",
-   "verified_at": "2026-12-17T15:25+09:00",
-   "price_until": "2026-12-20T15:25+09:00",
-   "expires_at": "2026-12-20T15:25+09:00",
-   "shared_at": "2026-12-17T15:26+09:00",
-   "link": "https://naver.me/xjY1BdMc"
   }
  ],
  "video_items": [
