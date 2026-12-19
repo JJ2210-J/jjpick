@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:54+09:00",
+ "updated_at": "2026-12-19T12:16+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://link.coupang.com/a/jxVKuyzXci"
   },
   {
-   "id": "cpg_9334546684",
+   "id": "rss_860eac0cc5",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "쿠팡",
+   "store": "네이버",
    "cat": "먹거리·생필품",
-   "name": "센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
+   "name": "고기중독 돼지갈비 맛 양념구이 왕십리 칼집 돼지 왕구이 1kg 캠핑 밀키트",
    "icon": "🔥",
-   "img": "",
-   "price": "11,360원",
-   "orig_price": "25,900원",
-   "discount_pct": "56",
+   "img": "img/d/n13257211658.jpg",
+   "price": "10,900원",
+   "orig_price": "28,900원",
+   "discount_pct": "62",
    "benefit": "",
-   "verified_at": "2026-12-19T10:25+09:00",
-   "price_until": "2026-12-20T07:00+09:00",
-   "expires_at": "2026-12-20T07:00+09:00",
-   "shared_at": "2026-12-19T10:26+09:00",
-   "link": "https://link.coupang.com/a/jA86Adv2fQ"
+   "verified_at": "2026-12-19T12:15+09:00",
+   "price_until": "2026-12-22T12:15+09:00",
+   "expires_at": "2026-12-22T12:15+09:00",
+   "shared_at": "2026-12-19T12:16+09:00",
+   "link": "https://naver.me/FHOjWvGs"
   }
  ],
  "video_items": [
