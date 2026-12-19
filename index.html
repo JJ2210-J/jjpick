@@ -491,10 +491,27 @@ function renderDealStrip(dk, dt){
     .sort((a, b) => String(b.shared_at || "").localeCompare(String(a.shared_at || ""))).slice(0, 3);
   fillKakaoPrev();
   const tossOk = x => live(x) && /^https:\/\/toss\.shopping\//.test(safeUrl(x.link));
+  const STAPLE_RE = /생수|콜라|사이다|제로|우유|두유|탄산수|커피|카누|맥심|화장지|휴지|물티슈|키친타월|각티슈|세제|유연제|락스|청소포|샴푸|바디워시|치약|칫솔|핸드워시|면도|생리대|라면|햇반|즉석밥|쌀|계란|유정란|스팸|참치|만두|닭가슴살|김치|식용유|올리브유|견과|병아리콩|프로틴|유산균|비타민|건전지|핫팩|기저귀|분유|배변패드|고양이/;
+  const NON_STAPLE_RE = /(용기|그릇|냄비|선반|거치대|보관함|케이스|트레이|바구니|커버|받침)/;
+  const dealLive = ((dk && dk.deals) || []).filter(live);
+  const tossTodayLive = ((dt && dt.today) || []).filter(tossOk);
+  const tossBestLive = ((dt && dt.best) || []).filter(tossOk);
+  const stapleSeen = new Set();
+  const stapleItems = [];
+  dealLive.concat(tossTodayLive, tossBestLive).forEach(x => {
+    const nm = String(x.name || "");
+    const lk = safeUrl(x.link);
+    const nkey = nm.toLowerCase().replace(/[^0-9a-z가-힣]/g, "").slice(0, 16);
+    if (!nm || !STAPLE_RE.test(nm) || NON_STAPLE_RE.test(nm) || stapleSeen.has(lk) || (nkey && stapleSeen.has(nkey))) return;
+    if (lk) stapleSeen.add(lk);
+    if (nkey) stapleSeen.add(nkey);
+    stapleItems.push(x);
+  });
   const TABS = [
-    { key: "deal", label: "카톡·쓰레드 특가", items: ((dk && dk.deals) || []).filter(live) },
-    { key: "today", label: "토스 하루특가", items: ((dt && dt.today) || []).filter(tossOk) },
-    { key: "best", label: "토스 베스트", items: ((dt && dt.best) || []).filter(tossOk) },
+    { key: "deal", label: "카톡·쓰레드 특가", items: dealLive },
+    { key: "staple", label: "📦 매달 쟁여템", items: stapleItems },
+    { key: "today", label: "토스 하루특가", items: tossTodayLive },
+    { key: "best", label: "토스 베스트", items: tossBestLive },
   ].filter(t => t.items.length);
   if (!TABS.length) { el.hidden = true; el.innerHTML = ""; fillDealsKakao(); return; }
   // 사진 있는 카드 먼저(같은 줄 안 순서는 그대로) — 빈 🔥 칸이 앞에 몰려 보이지 않게
@@ -508,12 +525,13 @@ function renderDealStrip(dk, dt){
   }
   const stampOf = v => { v = String(v || ""); return v.length >= 13 ? (v.slice(5,7) + "/" + v.slice(8,10) + " " + v.slice(11,13) + "시 확인") : ""; };
   const card = (x, i, key) => {
-    const store = key === "deal" ? (x.store || "쿠팡") : "토스";
+    const isDealShape = key === "deal" || (key === "staple" && (x.discount_pct != null || /^img\/d\//.test(x.img || "") || (x.store && x.store !== "토스")));
+    const store = isDealShape ? (x.store || "쿠팡") : (x.store || "토스");
     const s = STORES[store] || FALLBACK;
     const pu = Date.parse(x.price_until || "");
     const showPrice = x.price && !isNaN(pu) && pu > now;
-    const pct = key === "deal" ? x.discount_pct : x.pct;
-    const imgOk = x.img && (key === "deal" ? /^img\/d\/[A-Za-z0-9_]+\.jpg$/ : /^img\/t\/[0-9]+\.jpg$/).test(x.img);
+    const pct = x.discount_pct != null ? x.discount_pct : x.pct;
+    const imgOk = x.img && /^img\/[dt]\/[A-Za-z0-9_]+\.jpg$/.test(x.img);
     const sub = showPrice
       ? [x.rating ? "★" + x.rating : "", x.benefit || "", stampOf(x.verified_at)].filter(Boolean).map(E).join(" · ")
       : "";
@@ -527,7 +545,9 @@ function renderDealStrip(dk, dt){
       '<span class="dname">' + E(x.name) + '</span>' +
       (sub ? '<span class="dsub">' + sub + '</span>' : '') + '</a>';
   };
-  let cur = (location.hash === "#today" && TABS.some(t => t.key === "today")) ? "today" : TABS[0].key;
+  let cur = (location.hash === "#today" && TABS.some(t => t.key === "today")) ? "today"
+    : (location.hash === "#staple" && TABS.some(t => t.key === "staple")) ? "staple"
+    : TABS[0].key;
   const draw = () => {
     const tab = TABS.find(t => t.key === cur) || TABS[0];
     el.innerHTML = '<span id="today"></span><div class="deals-h"><span class="deals-t">🔥 오늘 특가</span><span class="deals-s">옆으로 넘겨 보기 · 가격은 확인 시각 기준</span></div>' +
@@ -545,7 +565,7 @@ function renderDealStrip(dk, dt){
   draw();
   el.hidden = false;
   fillDealsKakao();
-  if (location.hash === "#deals" || location.hash === "#today") el.scrollIntoView({ block: "start" });
+  if (location.hash === "#deals" || location.hash === "#today" || location.hash === "#staple") el.scrollIntoView({ block: "start" });
 }
 const _getJson = u => fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);
 Promise.all([_getJson("deals.json"), _getJson("toss_hub.json")]).then(([dk, dt]) => {
