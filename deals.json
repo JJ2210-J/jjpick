@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-19T09:24+09:00",
+ "updated_at": "2026-12-19T10:02+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9797751978",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "리퀴드 4챔버 실내건조 캡슐 세탁 세제",
+   "icon": "🔥",
+   "img": "img/d/9797751978.jpg",
+   "price": "7,970원",
+   "orig_price": "8,140원",
+   "discount_pct": "2",
+   "benefit": "",
+   "verified_at": "2026-12-19T10:00+09:00",
+   "price_until": "2026-12-22T10:00+09:00",
+   "expires_at": "2026-12-22T10:00+09:00",
+   "shared_at": "2026-12-19T10:01+09:00",
+   "link": "https://link.coupang.com/a/jAR6Nqn1sy"
+  },
   {
    "id": "cpg_9192493405",
    "kind": "deal",
@@ -87,46 +108,25 @@
    "link": "https://link.coupang.com/a/jxVKuyzXci"
   },
   {
-   "id": "cpg_1083072363",
+   "id": "cpg_5722403141",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "뿌셔뿌셔 불고기맛, 90g, 24개",
-   "icon": "🔥",
-   "img": "",
-   "price": "14,060원",
-   "orig_price": "14,210원",
-   "discount_pct": "1",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2026-12-19T09:07+09:00",
-   "price_until": "2026-12-22T09:07+09:00",
-   "expires_at": "2026-12-22T09:07+09:00",
-   "shared_at": "2026-12-19T09:07+09:00",
-   "link": "https://link.coupang.com/a/jA2FSU7AIu"
-  },
-  {
-   "id": "rss_d0a1569480",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
    "cat": "먹거리·생필품",
-   "name": "[삼초마을] 맥반석 구운계란 훈제란 구운란 중란 대란 30구 60구",
+   "name": "청우식품 초코파이찰떡 10p, 215g, 3개",
    "icon": "🔥",
-   "img": "img/d/n12765021431.jpg",
-   "price": "8,400원",
-   "orig_price": "28,000원",
-   "discount_pct": "70",
+   "img": "img/d/5722403141.jpg",
+   "price": "7,440원",
+   "orig_price": "",
+   "discount_pct": "",
    "benefit": "",
-   "verified_at": "2026-12-18T17:07+09:00",
-   "price_until": "2026-12-21T17:07+09:00",
-   "expires_at": "2026-12-21T17:07+09:00",
-   "shared_at": "2026-12-18T17:07+09:00",
-   "link": "https://naver.me/xxoLePRz"
+   "verified_at": "2026-12-19T10:00+09:00",
+   "price_until": "2026-12-22T10:00+09:00",
+   "expires_at": "2026-12-22T10:00+09:00",
+   "shared_at": "2026-12-19T10:00+09:00",
+   "link": "https://link.coupang.com/a/jz7Kl9lCii"
   }
  ],
  "video_items": [
