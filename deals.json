@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:16+09:00",
+ "updated_at": "2026-12-19T13:09+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -38,7 +38,7 @@
    "orig_price": "",
    "discount_pct": "",
    "benefit": "",
-   "verified_at": "2026-12-19T08:18+09:00",
+   "verified_at": "2026-12-19T13:06+09:00",
    "price_until": "2026-12-21T21:25+09:00",
    "expires_at": "2026-12-21T21:25+09:00",
    "shared_at": "2026-12-18T21:25+09:00",
@@ -87,27 +87,6 @@
    "link": "https://naver.me/xjY1BdMc"
   },
   {
-   "id": "cpg_8157283424",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "토레타 이온음료, 900ml, 12개",
-   "icon": "🔥",
-   "img": "img/d/8157283424.jpg",
-   "price": "13,770원",
-   "orig_price": "18,100원",
-   "discount_pct": "23",
-   "benefit": "",
-   "verified_at": "2026-12-19T08:18+09:00",
-   "price_until": "2026-12-20T12:16+09:00",
-   "expires_at": "2026-12-20T12:16+09:00",
-   "shared_at": "2026-12-17T12:16+09:00",
-   "link": "https://link.coupang.com/a/jxVKuyzXci"
-  },
-  {
    "id": "rss_860eac0cc5",
    "kind": "deal",
    "via": [
@@ -127,6 +106,27 @@
    "expires_at": "2026-12-22T12:15+09:00",
    "shared_at": "2026-12-19T12:16+09:00",
    "link": "https://naver.me/FHOjWvGs"
+  },
+  {
+   "id": "cpg_8285468696",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "쿤달 허니 앤드 마카다미아 네이처 샴푸 클린솝향, 500ml, 2개",
+   "icon": "🔥",
+   "img": "img/d/8285468696.jpg",
+   "price": "10,250원",
+   "orig_price": "27,800원",
+   "discount_pct": "63",
+   "benefit": "",
+   "verified_at": "2026-12-19T12:15+09:00",
+   "price_until": "2026-12-22T12:15+09:00",
+   "expires_at": "2026-12-22T12:15+09:00",
+   "shared_at": "2026-12-19T12:16+09:00",
+   "link": "https://link.coupang.com/a/jBcmRC2Opo"
   }
  ],
  "video_items": [
