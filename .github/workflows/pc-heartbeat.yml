@@ -1,0 +1,65 @@
+# PC 꺼짐 알림
+# 30분마다 밖에서 운영실 주소를 두드려 봄 → 답이 없으면 이 작업이 실패 → GitHub 가 실패 메일을 보냄.
+# 주소는 저장소 비밀 OPS_HEALTH_URL (공개 안 됨). 숫자·장부는 안 읽음(응답 코드만 봄).
+# 알림 소음 줄이기: 꺼짐이 처음 잡힐 때 1번 + 계속 꺼져 있으면 6시간마다 1번만 실패로 냄.
+name: pc-heartbeat
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: pc-heartbeat
+  cancel-in-progress: false
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: restore last state
+        uses: actions/cache/restore@v4
+        with:
+          path: hb_state
+          key: hb-state-${{ github.run_id }}
+          restore-keys: hb-state-
+      - name: ping
+        id: ping
+        env:
+          URL: ${{ secrets.OPS_HEALTH_URL }}
+        run: |
+          set +e
+          now=$(date +%s)
+          prev=$(cat hb_state 2>/dev/null || echo "up 0 0")
+          read pstate pdown palert <<< "$prev"
+          up=0
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 25 "$URL")
+            echo "try $i -> $code"
+            if [ "$code" -ge 200 ] && [ "$code" -lt 500 ]; then up=1; break; fi
+            sleep 60
+          done
+          if [ "$up" = 1 ]; then
+            if [ "$pstate" = down ]; then echo "::notice::PC 다시 켜짐 (꺼진 시각 $(date -d @$pdown '+%m-%d %H:%M' 2>/dev/null) UTC)"; fi
+            echo "up 0 0" > hb_state; echo "fail=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "$pstate" != down ]; then
+            echo "down $now $now" > hb_state; echo "fail=1" >> "$GITHUB_OUTPUT"
+          elif [ $((now - palert)) -ge 21600 ]; then
+            echo "down $pdown $now" > hb_state; echo "fail=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "down $pdown $palert" > hb_state; echo "fail=0" >> "$GITHUB_OUTPUT"
+            echo "::warning::아직 꺼져 있음 (알림은 6시간마다)"
+          fi
+          exit 0
+      - name: save state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: hb_state
+          key: hb-state-${{ github.run_id }}
+      - name: alert
+        if: steps.ping.outputs.fail == '1'
+        run: |
+          echo "::error::JJ픽 PC(운영실) 응답 없음 — PC 꺼짐·재부팅 뒤 로그인 안 됨·인터넷 끊김 중 하나. 켜져 있으면 운영실 열기 확인."
+          exit 1
