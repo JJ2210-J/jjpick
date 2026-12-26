@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:13+09:00",
+ "updated_at": "2026-12-27T07:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -22,48 +22,6 @@
    "expires_at": "2026-12-29T15:25+09:00",
    "shared_at": "2026-12-26T15:25+09:00",
    "link": "https://naver.me/5GcCSMp0"
-  },
-  {
-   "id": "cpg_7727988637",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "9,900원",
-   "orig_price": "31,400원",
-   "discount_pct": "68",
-   "benefit": "",
-   "verified_at": "2026-12-26T18:17+09:00",
-   "price_until": "2026-12-27T07:00+09:00",
-   "expires_at": "2026-12-27T07:00+09:00",
-   "shared_at": "2026-12-26T12:16+09:00",
-   "link": "https://link.coupang.com/a/jMRjEhoL3A"
-  },
-  {
-   "id": "cpg_7870430619",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형, 73g, 72매, 10개",
-   "icon": "🔥",
-   "img": "",
-   "price": "18,900원",
-   "orig_price": "34,900원",
-   "discount_pct": "45",
-   "benefit": "",
-   "verified_at": "2026-12-26T18:17+09:00",
-   "price_until": "2026-12-27T07:00+09:00",
-   "expires_at": "2026-12-27T07:00+09:00",
-   "shared_at": "2026-12-26T12:16+09:00",
-   "link": "https://link.coupang.com/a/jMRjEkTNUi"
   },
   {
    "id": "bc_5944598287",
@@ -127,6 +85,48 @@
    "expires_at": "2026-12-27T08:41+09:00",
    "shared_at": "2026-12-24T08:41+09:00",
    "link": "https://link.coupang.com/a/jJicfnDZka"
+  },
+  {
+   "id": "cpg_7153659381",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "가루비 피자 포테토칩 감자칩 60g 12개세트 일본 Calbee 피자맛, 12개",
+   "icon": "🔥",
+   "img": "img/d/7153659381.jpg",
+   "price": "13,450원",
+   "orig_price": "26,380원",
+   "discount_pct": "49",
+   "benefit": "",
+   "verified_at": "2026-12-26T08:18+09:00",
+   "price_until": "2026-12-28T21:26+09:00",
+   "expires_at": "2026-12-28T21:26+09:00",
+   "shared_at": "2026-12-25T21:26+09:00",
+   "link": "https://link.coupang.com/a/jMwuVbH0uW"
+  },
+  {
+   "id": "cpg_9825065148",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "[타임초특가] 초고당도 제주 타이벡 감귤, 1박스, 5kg",
+   "icon": "🔥",
+   "img": "img/d/9825065148.jpg",
+   "price": "9,900원",
+   "orig_price": "31,800원",
+   "discount_pct": "68",
+   "benefit": "",
+   "verified_at": "2026-12-24T21:25+09:00",
+   "price_until": "2026-12-27T21:25+09:00",
+   "expires_at": "2026-12-27T21:25+09:00",
+   "shared_at": "2026-12-24T21:25+09:00",
+   "link": "https://link.coupang.com/a/jKnwrnc8M8"
   }
  ],
  "video_items": [
