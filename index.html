@@ -105,6 +105,10 @@
   .drow::-webkit-scrollbar{display:none;}
   .dcard{flex:0 0 124px;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:3px;padding:7px;background:var(--card);border:1px solid #EBD9C6;border-radius:14px;text-decoration:none;color:inherit;}
   .dcard:active{transform:scale(.98);}
+  .dcard.more{justify-content:center;align-items:center;gap:8px;text-align:center;background:#FFE3A6;border-color:#F0CD7E;}
+  .dcard.more img{width:56px;height:56px;border-radius:16px;}
+  .dcard.more b{font-size:13.5px;font-weight:900;line-height:1.35;color:#2B211B;}
+  .dcard.more em{font-style:normal;font-size:12px;font-weight:800;color:#A43B1B;}
   .dimg{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#F6EBDC;font-size:28px;}
   .dimg img{width:100%;height:100%;object-fit:cover;}
   .dmeta{display:flex;gap:4px;flex-wrap:wrap;min-height:17px;}
@@ -537,14 +541,17 @@ function renderDealStrip(dk, dt){
   let cur = (location.hash === "#today" && TABS.some(t => t.key === "today")) ? "today"
     : (location.hash === "#staple" && TABS.some(t => t.key === "staple")) ? "staple"
     : TABS[0].key;
+  const MORE = '<a class="dcard more" href="https://gaedang.pages.dev/" target="_blank" rel="noopener"><img src="https://gaedang.pages.dev/static/icon-180.png" alt="개당" width="56" height="56" loading="lazy"><b>휴지·세제·라면<br>오늘 싼 값 모음</b><em>19가지 보기 ›</em></a>';
   const draw = () => {
     const tab = TABS.find(t => t.key === cur) || TABS[0];
     el.innerHTML = '<span id="today"></span><div class="deals-h"><span class="deals-t">🔥 오늘 특가</span><span class="deals-s">옆으로 넘겨 보기 · 가격은 확인 시각 기준</span></div>' +
       (TABS.length > 1 ? '<div class="dtabs" role="tablist">' + TABS.map(t =>
         '<button class="dtab" type="button" role="tab" data-tab="' + t.key + '" aria-selected="' + (t.key === tab.key) + '">' + E(t.label) + ' ' + t.items.length + '</button>').join("") + '</div>' : '') +
-      '<div class="drow" role="list">' + tab.items.map((x, i) => card(x, i, tab.key)).join("") + '</div>';
+      '<div class="drow" role="list">' + tab.items.map((x, i) => card(x, i, tab.key)).join("") + (tab.key === "staple" ? MORE : "") + '</div>';
     el.querySelectorAll(".dtab").forEach(b => b.addEventListener("click", function(){ cur = b.getAttribute("data-tab"); draw(); }));
-    el.querySelectorAll("a.dcard").forEach(a => a.addEventListener("click", function(){
+    const more = el.querySelector("a.dcard.more");
+    if (more) more.addEventListener("click", () => track("product_click", { store: "개당", name: "gaedang", cat: "staple", position: "more" }));
+    el.querySelectorAll("a.dcard[data-i]").forEach(a => a.addEventListener("click", function(){
       const x = tab.items[Number(a.getAttribute("data-i"))] || {};
       const n = Number(a.getAttribute("data-i")) + 1;
       if (tab.key === "deal") track("product_click", { store: x.store, name: "deal:" + (x.name || ""), cat: x.cat, position: "deal" + n });
