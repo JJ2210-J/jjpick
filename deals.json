@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T15:26+09:00",
+ "updated_at": "2026-12-27T18:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -66,27 +66,6 @@
    "link": "https://toss.shopping/_m/XgMKj6L8"
   },
   {
-   "id": "cpg_9536213705",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "믈레코비타 3.5% 멸균우유, 1L, 12개",
-   "icon": "🔥",
-   "img": "img/d/9536213705.jpg",
-   "price": "6,540원",
-   "orig_price": "18,250원",
-   "discount_pct": "42",
-   "benefit": "",
-   "verified_at": "2026-12-27T09:08+09:00",
-   "price_until": "2026-12-30T09:08+09:00",
-   "expires_at": "2026-12-30T09:08+09:00",
-   "shared_at": "2026-12-27T09:08+09:00",
-   "link": "https://link.coupang.com/a/jOj2sxHIfA"
-  },
-  {
    "id": "bc_2540719141",
    "kind": "deal",
    "via": [
@@ -127,9 +106,39 @@
    "expires_at": "2026-12-29T10:25+09:00",
    "shared_at": "2026-12-26T10:26+09:00",
    "link": "https://naver.me/xgXn2DTx"
+  },
+  {
+   "id": "tsc_165557055",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "생활특가",
+   "name": "변기세정제 라이트, 50g, 20개",
+   "icon": "🔥",
+   "img": "img/d/t177718115.jpg",
+   "price": "5,050원",
+   "orig_price": "",
+   "discount_pct": "63",
+   "benefit": "",
+   "verified_at": "2026-12-27T00:26+09:00",
+   "price_until": "2026-12-28T00:00+09:00",
+   "expires_at": "2026-12-28T00:00+09:00",
+   "shared_at": "2026-12-27T15:25+09:00",
+   "link": "https://toss.shopping/_m/7LcM4eVn"
   }
  ],
  "video_items": [
+  {
+   "id": "p045",
+   "no": 40,
+   "at": "2026-12-27",
+   "ch": {
+    "instagram": "2026-12-27",
+    "naver": "2026-12-27"
+   }
+  },
   {
    "id": "p039",
    "no": 34,
