@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-27T09:26+09:00",
+ "updated_at": "2026-12-27T10:00+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "tsc_1152545605",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "웅진식품 더 빅토리아 탄산음료 망고스틴+패션후르츠, 500ml, 40개",
+   "icon": "🔥",
+   "img": "img/d/t1163297665.jpg",
+   "price": "16,100원",
+   "orig_price": "",
+   "discount_pct": "40",
+   "benefit": "",
+   "verified_at": "2026-12-27T00:26+09:00",
+   "price_until": "2026-12-28T00:00+09:00",
+   "expires_at": "2026-12-28T00:00+09:00",
+   "shared_at": "2026-12-27T10:00+09:00",
+   "link": "https://toss.shopping/_m/r6odhHe5"
+  },
   {
    "id": "cpg_9536213705",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2026-12-28T21:26+09:00",
    "shared_at": "2026-12-25T21:26+09:00",
    "link": "https://link.coupang.com/a/jMwuVbH0uW"
-  },
-  {
-   "id": "cpg_9825065148",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "[타임초특가] 초고당도 제주 타이벡 감귤, 1박스, 5kg",
-   "icon": "🔥",
-   "img": "img/d/9825065148.jpg",
-   "price": "9,900원",
-   "orig_price": "31,800원",
-   "discount_pct": "68",
-   "benefit": "",
-   "verified_at": "2026-12-24T21:25+09:00",
-   "price_until": "2026-12-27T21:25+09:00",
-   "expires_at": "2026-12-27T21:25+09:00",
-   "shared_at": "2026-12-24T21:25+09:00",
-   "link": "https://link.coupang.com/a/jKnwrnc8M8"
   }
  ],
  "video_items": [
