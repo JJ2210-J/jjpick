@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:25+09:00",
+ "updated_at": "2026-12-27T10:27+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://naver.me/Fc6dW5rM"
   },
   {
-   "id": "cpg_9009228594",
+   "id": "tsc_639052915",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "쿠팡",
+   "store": "토스",
    "cat": "먹거리·생필품",
-   "name": "헤드앤숄더 클리니컬 스트렝스 쿨링 이치 릴리프 샴푸 400ml + wipex 퓨어 소프트 코튼 타올 6매입, 2세트",
+   "name": "돌쇠네 얼갈이 배추김치, 3kg, 1박스",
    "icon": "🔥",
-   "img": "img/d/9009228594.jpg",
-   "price": "33,910원",
-   "orig_price": "50,180원",
-   "discount_pct": "32",
+   "img": "img/d/t649773403.jpg",
+   "price": "14,910원",
+   "orig_price": "",
+   "discount_pct": "51",
    "benefit": "",
-   "verified_at": "2026-12-27T10:25+09:00",
-   "price_until": "2026-12-30T10:25+09:00",
-   "expires_at": "2026-12-30T10:25+09:00",
-   "shared_at": "2026-12-27T10:25+09:00",
-   "link": "https://link.coupang.com/a/jOoi6hJ8Lc"
+   "verified_at": "2026-12-27T00:26+09:00",
+   "price_until": "2026-12-28T00:00+09:00",
+   "expires_at": "2026-12-28T00:00+09:00",
+   "shared_at": "2026-12-27T10:27+09:00",
+   "link": "https://toss.shopping/_m/b4HubP7"
   }
  ],
  "video_items": [
