@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-27T12:16+09:00",
+ "updated_at": "2026-12-27T15:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_12736579429",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "에이센트 건조기시트 섬유유연제 40매 드라이시트 향기좋은 의류관리기 아로마시트",
+   "icon": "🔥",
+   "img": "img/d/n12736579429.jpg",
+   "price": "12,900원",
+   "orig_price": "42,600원",
+   "discount_pct": "69",
+   "benefit": "",
+   "verified_at": "2026-12-27T15:25+09:00",
+   "price_until": "2026-12-30T15:25+09:00",
+   "expires_at": "2026-12-30T15:25+09:00",
+   "shared_at": "2026-12-27T15:25+09:00",
+   "link": "https://naver.me/FSvkrZQI"
+  },
   {
    "id": "tsc_1078924497",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2026-12-29T10:25+09:00",
    "shared_at": "2026-12-26T10:26+09:00",
    "link": "https://naver.me/xgXn2DTx"
-  },
-  {
-   "id": "bc_2093207186",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "",
-   "name": "1+1 살림백서 섬유유연제 천연 유래95% 2L 한라봉향 대용량 드럼 일반 겸용",
-   "icon": "🔥",
-   "img": "img/d/n2093207186.jpg",
-   "price": "15,900원",
-   "orig_price": "39,000원",
-   "discount_pct": "59",
-   "benefit": "",
-   "verified_at": "2026-12-25T08:40+09:00",
-   "price_until": "2026-12-28T08:40+09:00",
-   "expires_at": "2026-12-28T08:40+09:00",
-   "shared_at": "2026-12-25T08:42+09:00",
-   "link": "https://naver.me/Fc6dW5rM"
   }
  ],
  "video_items": [
