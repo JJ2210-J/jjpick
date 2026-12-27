@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-27T18:25+09:00",
+ "updated_at": "2026-12-27T18:40+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_683913238",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "브라운 물티슈 신생아 캡형 도톰한 두꺼운 프리미엄 브라운 70매 10팩 아기물티슈",
+   "icon": "🔥",
+   "img": "img/d/n683913238.jpg",
+   "price": "23,900원",
+   "orig_price": "48,000원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-27T18:40+09:00",
+   "price_until": "2026-12-30T18:40+09:00",
+   "expires_at": "2026-12-30T18:40+09:00",
+   "shared_at": "2026-12-27T18:40+09:00",
+   "link": "https://naver.me/5yh1NWpg"
+  },
   {
    "id": "bc_12736579429",
    "kind": "deal",
@@ -87,46 +108,25 @@
    "link": "https://naver.me/5GcCSMp0"
   },
   {
-   "id": "bc_5944598287",
+   "id": "cpg_8194744735",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "네이버",
-   "cat": "",
-   "name": "칸토 고농축 프리미엄 섬유유연제 1.3L 오래가는 향기 냄새 좋은 실내건조 섬유린스 우디 향 몽베베",
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "천하장사 오리지날 간식 소시지, 990g, 2개",
    "icon": "🔥",
-   "img": "img/d/n5944598287.jpg",
-   "price": "18,900원",
-   "orig_price": "46,000원",
-   "discount_pct": "58",
+   "img": "img/d/8194744735.jpg",
+   "price": "14,770원",
+   "orig_price": "19,960원",
+   "discount_pct": "26",
    "benefit": "",
-   "verified_at": "2026-12-26T10:25+09:00",
-   "price_until": "2026-12-29T10:25+09:00",
-   "expires_at": "2026-12-29T10:25+09:00",
-   "shared_at": "2026-12-26T10:26+09:00",
-   "link": "https://naver.me/xgXn2DTx"
-  },
-  {
-   "id": "tsc_165557055",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "변기세정제 라이트, 50g, 20개",
-   "icon": "🔥",
-   "img": "img/d/t177718115.jpg",
-   "price": "5,050원",
-   "orig_price": "",
-   "discount_pct": "63",
-   "benefit": "",
-   "verified_at": "2026-12-27T00:26+09:00",
-   "price_until": "2026-12-28T00:00+09:00",
-   "expires_at": "2026-12-28T00:00+09:00",
-   "shared_at": "2026-12-27T15:25+09:00",
-   "link": "https://toss.shopping/_m/7pKRFyiz"
+   "verified_at": "2026-12-27T18:40+09:00",
+   "price_until": "2026-12-30T18:40+09:00",
+   "expires_at": "2026-12-30T18:40+09:00",
+   "shared_at": "2026-12-27T18:40+09:00",
+   "link": "https://link.coupang.com/a/jOV9fHsnYq"
   }
  ],
  "video_items": [
