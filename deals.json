@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-29T08:25+09:00",
+ "updated_at": "2026-12-29T08:42+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9877256828",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "생활특가",
+   "name": "국내산100% 전라도 동치미, 1개, 5kg",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,900원",
+   "orig_price": "19,900원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-29T08:19+09:00",
+   "price_until": "2027-01-01T08:19+09:00",
+   "expires_at": "2027-01-01T08:19+09:00",
+   "shared_at": "2026-12-29T08:41+09:00",
+   "link": "https://link.coupang.com/a/jRy6HSu7cy"
+  },
+  {
+   "id": "cpg_4689613861",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "다우니 드라이시트 120매 시트 섬유유연제, 120개입, 300g, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "13,980원",
+   "orig_price": "29,900원",
+   "discount_pct": "53",
+   "benefit": "",
+   "verified_at": "2026-12-29T08:19+09:00",
+   "price_until": "2027-01-01T08:19+09:00",
+   "expires_at": "2027-01-01T08:19+09:00",
+   "shared_at": "2026-12-29T08:40+09:00",
+   "link": "https://link.coupang.com/a/jRy6oqc33I"
+  },
   {
    "id": "bc_2683729298",
    "kind": "deal",
@@ -66,67 +108,25 @@
    "link": "https://naver.me/FSvkrZQI"
   },
   {
-   "id": "cpg_8896258009",
+   "id": "tsc_2280888689",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "쿠팡",
+   "store": "토스",
    "cat": "먹거리·생필품",
-   "name": "도브 딥 모이스처 포밍 바디워시 은은한 꽃향, 540g, 2개",
+   "name": "국대 프리미엄 어묵탕, 230g, 5팩",
    "icon": "🔥",
-   "img": "img/d/8896258009.jpg",
-   "price": "12,940원",
-   "orig_price": "29,800원",
-   "discount_pct": "56",
+   "img": "img/d/t2292965915.jpg",
+   "price": "10,910원",
+   "orig_price": "",
+   "discount_pct": "63",
    "benefit": "",
-   "verified_at": "2026-12-29T08:19+09:00",
-   "price_until": "2026-12-31T12:16+09:00",
-   "expires_at": "2026-12-31T12:16+09:00",
-   "shared_at": "2026-12-28T12:16+09:00",
-   "link": "https://link.coupang.com/a/jQa77VBdZI"
-  },
-  {
-   "id": "cpg_8194744735",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "천하장사 오리지날 간식 소시지, 990g, 2개",
-   "icon": "🔥",
-   "img": "img/d/8194744735.jpg",
-   "price": "14,770원",
-   "orig_price": "19,960원",
-   "discount_pct": "26",
-   "benefit": "",
-   "verified_at": "2026-12-29T08:19+09:00",
-   "price_until": "2026-12-30T18:40+09:00",
-   "expires_at": "2026-12-30T18:40+09:00",
-   "shared_at": "2026-12-27T18:40+09:00",
-   "link": "https://link.coupang.com/a/jOXGmzczvg"
-  },
-  {
-   "id": "cpg_9009228594",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "헤드앤숄더 클리니컬 스트렝스 쿨링 이치 릴리프 샴푸 400ml + wipex 퓨어 소프트 코튼 타올 6매입, 2세트",
-   "icon": "🔥",
-   "img": "img/d/9009228594.jpg",
-   "price": "33,910원",
-   "orig_price": "50,180원",
-   "discount_pct": "32",
-   "benefit": "",
-   "verified_at": "2026-12-29T08:19+09:00",
-   "price_until": "2026-12-30T10:25+09:00",
-   "expires_at": "2026-12-30T10:25+09:00",
-   "shared_at": "2026-12-27T10:25+09:00",
-   "link": "https://link.coupang.com/a/jOoi6hJ8Lc"
+   "verified_at": "2026-12-29T01:03+09:00",
+   "price_until": "2026-12-30T00:00+09:00",
+   "expires_at": "2026-12-30T00:00+09:00",
+   "shared_at": "2026-12-29T08:42+09:00",
+   "link": "https://toss.shopping/_m/V5tcxaRB"
   }
  ],
  "video_items": [
