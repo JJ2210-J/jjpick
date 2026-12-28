@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-28T08:41+09:00",
+ "updated_at": "2026-12-28T10:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_2683729298",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "브라운 생분해 물티슈 카키 캡 10팩 도톰한 두꺼운 신생아 아기물티슈",
+   "icon": "🔥",
+   "img": "img/d/n2683729298.jpg",
+   "price": "27,900원",
+   "orig_price": "55,900원",
+   "discount_pct": "50",
+   "benefit": "",
+   "verified_at": "2026-12-28T10:25+09:00",
+   "price_until": "2026-12-31T10:25+09:00",
+   "expires_at": "2026-12-31T10:25+09:00",
+   "shared_at": "2026-12-28T10:25+09:00",
+   "link": "https://naver.me/FpwqfPAT"
+  },
   {
    "id": "bc_683913238",
    "kind": "deal",
@@ -43,27 +64,6 @@
    "expires_at": "2026-12-30T15:25+09:00",
    "shared_at": "2026-12-27T15:25+09:00",
    "link": "https://naver.me/FSvkrZQI"
-  },
-  {
-   "id": "bc_2540719141",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "",
-   "name": "한예지 천연펄프 3겹 볼륨앤소프트 두루마리 휴지 화장지 20m, 30롤, 2팩",
-   "icon": "🔥",
-   "img": "img/d/n2540719141.jpg",
-   "price": "22,400원",
-   "orig_price": "39,900원",
-   "discount_pct": "43",
-   "benefit": "",
-   "verified_at": "2026-12-26T15:25+09:00",
-   "price_until": "2026-12-29T15:25+09:00",
-   "expires_at": "2026-12-29T15:25+09:00",
-   "shared_at": "2026-12-26T15:25+09:00",
-   "link": "https://naver.me/5GcCSMp0"
   },
   {
    "id": "tsc_155872577",
