@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-28T17:24+09:00",
+ "updated_at": "2026-12-28T18:42+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9414755667",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "퍼실 딥클린 초미세세탁 파워젤 드럼용 액체세제 리필, 1개, 1.8L",
+   "icon": "🔥",
+   "img": "",
+   "price": "6,740원",
+   "orig_price": "21,200원",
+   "discount_pct": "68",
+   "benefit": "",
+   "verified_at": "2026-12-28T18:40+09:00",
+   "price_until": "2026-12-29T07:00+09:00",
+   "expires_at": "2026-12-29T07:00+09:00",
+   "shared_at": "2026-12-28T18:42+09:00",
+   "link": "https://link.coupang.com/a/jQAQg0zRaC"
+  },
+  {
+   "id": "cpg_8166599379",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "피죤 건조기용 오리지널 드라이시트 섬유유연제 옐로미모사 본품, 120개입, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "7,900원",
+   "orig_price": "21,000원",
+   "discount_pct": "62",
+   "benefit": "",
+   "verified_at": "2026-12-28T18:40+09:00",
+   "price_until": "2026-12-29T07:00+09:00",
+   "expires_at": "2026-12-29T07:00+09:00",
+   "shared_at": "2026-12-28T18:41+09:00",
+   "link": "https://link.coupang.com/a/jQASVpEcp2"
+  },
   {
    "id": "bc_2683729298",
    "kind": "deal",
@@ -66,67 +108,25 @@
    "link": "https://naver.me/FSvkrZQI"
   },
   {
-   "id": "cpg_8896258009",
+   "id": "cpg_6925255684",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "도브 딥 모이스처 포밍 바디워시 은은한 꽃향, 540g, 2개",
+   "name": "조지아 라떼 커피, 470ml, 24개",
    "icon": "🔥",
-   "img": "img/d/8896258009.jpg",
-   "price": "12,940원",
-   "orig_price": "29,800원",
+   "img": "",
+   "price": "19,910원",
+   "orig_price": "46,000원",
    "discount_pct": "56",
-   "benefit": "",
-   "verified_at": "2026-12-28T15:09+09:00",
-   "price_until": "2026-12-31T12:16+09:00",
-   "expires_at": "2026-12-31T12:16+09:00",
-   "shared_at": "2026-12-28T12:16+09:00",
-   "link": "https://link.coupang.com/a/jQa77VBdZI"
-  },
-  {
-   "id": "tsc_155872577",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "청년참기름, 350ml, 1개",
-   "icon": "🔥",
-   "img": "img/d/t10180065.jpg",
-   "price": "8,910원",
-   "orig_price": "",
-   "discount_pct": "50",
-   "benefit": "",
-   "verified_at": "2026-12-28T00:15+09:00",
-   "price_until": "2026-12-29T00:00+09:00",
-   "expires_at": "2026-12-29T00:00+09:00",
-   "shared_at": "2026-12-28T08:41+09:00",
-   "link": "https://toss.shopping/_m/5dRSFg2x"
-  },
-  {
-   "id": "cpg_8194744735",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "천하장사 오리지날 간식 소시지, 990g, 2개",
-   "icon": "🔥",
-   "img": "img/d/8194744735.jpg",
-   "price": "14,770원",
-   "orig_price": "19,960원",
-   "discount_pct": "26",
-   "benefit": "",
-   "verified_at": "2026-12-28T15:09+09:00",
-   "price_until": "2026-12-30T18:40+09:00",
-   "expires_at": "2026-12-30T18:40+09:00",
-   "shared_at": "2026-12-27T18:40+09:00",
-   "link": "https://link.coupang.com/a/jOXGmzczvg"
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-28T18:40+09:00",
+   "price_until": "2026-12-29T07:00+09:00",
+   "expires_at": "2026-12-29T07:00+09:00",
+   "shared_at": "2026-12-28T18:42+09:00",
+   "link": "https://link.coupang.com/a/jQAYaITdpA"
   }
  ],
  "video_items": [
