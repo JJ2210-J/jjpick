@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T08:42+09:00",
+ "updated_at": "2026-12-29T10:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -17,9 +17,9 @@
    "orig_price": "19,900원",
    "discount_pct": "50",
    "benefit": "",
-   "verified_at": "2026-12-29T08:19+09:00",
-   "price_until": "2027-01-01T08:19+09:00",
-   "expires_at": "2027-01-01T08:19+09:00",
+   "verified_at": "2026-12-29T10:08+09:00",
+   "price_until": "2027-01-01T08:41+09:00",
+   "expires_at": "2027-01-01T08:41+09:00",
    "shared_at": "2026-12-29T08:41+09:00",
    "link": "https://link.coupang.com/a/jRAHKUweaa"
   },
@@ -38,9 +38,9 @@
    "orig_price": "29,900원",
    "discount_pct": "53",
    "benefit": "",
-   "verified_at": "2026-12-29T08:19+09:00",
-   "price_until": "2027-01-01T08:19+09:00",
-   "expires_at": "2027-01-01T08:19+09:00",
+   "verified_at": "2026-12-29T10:08+09:00",
+   "price_until": "2027-01-01T08:40+09:00",
+   "expires_at": "2027-01-01T08:40+09:00",
    "shared_at": "2026-12-29T08:40+09:00",
    "link": "https://link.coupang.com/a/jRAHK3NPMW"
   },
@@ -108,25 +108,25 @@
    "link": "https://naver.me/FSvkrZQI"
   },
   {
-   "id": "tsc_2280888689",
+   "id": "cpg_8206552094",
    "kind": "deal",
    "via": [
     "카톡"
    ],
-   "store": "토스",
+   "store": "쿠팡",
    "cat": "먹거리·생필품",
-   "name": "국대 프리미엄 어묵탕, 230g, 5팩",
+   "name": "암바사 제로 by 환타, 345ml, 24개",
    "icon": "🔥",
-   "img": "img/d/t2292965915.jpg",
-   "price": "10,910원",
-   "orig_price": "",
-   "discount_pct": "63",
+   "img": "img/d/8206552094.jpg",
+   "price": "13,050원",
+   "orig_price": "20,900원",
+   "discount_pct": "37",
    "benefit": "",
-   "verified_at": "2026-12-29T01:03+09:00",
-   "price_until": "2026-12-30T00:00+09:00",
-   "expires_at": "2026-12-30T00:00+09:00",
-   "shared_at": "2026-12-29T08:42+09:00",
-   "link": "https://toss.shopping/_m/pYWlNkYm"
+   "verified_at": "2026-12-29T10:25+09:00",
+   "price_until": "2027-01-01T10:25+09:00",
+   "expires_at": "2027-01-01T10:25+09:00",
+   "shared_at": "2026-12-29T10:25+09:00",
+   "link": "https://link.coupang.com/a/jRGHF9H6ia"
   }
  ],
  "video_items": [
@@ -153,6 +153,7 @@
    "no": 34,
    "at": "2026-12-26",
    "ch": {
+    "youtube": "2026-12-26",
     "naver": "2026-12-21",
     "instagram": "2026-12-26"
    }
