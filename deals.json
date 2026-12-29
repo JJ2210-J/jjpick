@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-29T10:27+09:00",
+ "updated_at": "2026-12-29T12:16+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_59120556",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "순샘 베이킹소다 피톤치드향 주방세제 리필, 1.4L, 3개",
+   "icon": "🔥",
+   "img": "",
+   "price": "6,280원",
+   "orig_price": "20,700원",
+   "discount_pct": "69",
+   "benefit": "",
+   "verified_at": "2026-12-29T12:15+09:00",
+   "price_until": "2026-12-30T07:00+09:00",
+   "expires_at": "2026-12-30T07:00+09:00",
+   "shared_at": "2026-12-29T12:16+09:00",
+   "link": "https://link.coupang.com/a/jROcgsvPYi"
+  },
+  {
+   "id": "cpg_6836981123",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "동원 웨이크업 뷰티 생수 무라벨, 500ml, 60개",
+   "icon": "🔥",
+   "img": "img/d/6836981123.jpg",
+   "price": "12,420원",
+   "orig_price": "19,440원",
+   "discount_pct": "36",
+   "benefit": "",
+   "verified_at": "2026-12-29T12:15+09:00",
+   "price_until": "2027-01-01T12:15+09:00",
+   "expires_at": "2027-01-01T12:15+09:00",
+   "shared_at": "2026-12-29T12:15+09:00",
+   "link": "https://link.coupang.com/a/jRNF9BJNUi"
+  },
   {
    "id": "cpg_9877256828",
    "kind": "deal",
@@ -85,48 +127,6 @@
    "expires_at": "2026-12-30T18:40+09:00",
    "shared_at": "2026-12-27T18:40+09:00",
    "link": "https://naver.me/5yh1NWpg"
-  },
-  {
-   "id": "bc_12736579429",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "",
-   "name": "에이센트 건조기시트 섬유유연제 40매 드라이시트 향기좋은 의류관리기 아로마시트",
-   "icon": "🔥",
-   "img": "img/d/n12736579429.jpg",
-   "price": "12,900원",
-   "orig_price": "42,600원",
-   "discount_pct": "69",
-   "benefit": "",
-   "verified_at": "2026-12-27T15:25+09:00",
-   "price_until": "2026-12-30T15:25+09:00",
-   "expires_at": "2026-12-30T15:25+09:00",
-   "shared_at": "2026-12-27T15:25+09:00",
-   "link": "https://naver.me/FSvkrZQI"
-  },
-  {
-   "id": "tsc_106834445",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "생활특가",
-   "name": "셰프초이스 육즙가득 도톰도톰 떡갈비, 750g, 1개",
-   "icon": "🔥",
-   "img": "img/d/t117792749.jpg",
-   "price": "9,230원",
-   "orig_price": "",
-   "discount_pct": "38",
-   "benefit": "",
-   "verified_at": "2026-12-29T01:03+09:00",
-   "price_until": "2026-12-30T00:00+09:00",
-   "expires_at": "2026-12-30T00:00+09:00",
-   "shared_at": "2026-12-29T10:27+09:00",
-   "link": "https://toss.shopping/_m/Rd8vA57y"
   }
  ],
  "video_items": [
