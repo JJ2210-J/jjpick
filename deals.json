@@ -1,7 +1,70 @@
 {
- "updated_at": "2026-12-30T08:18+09:00",
+ "updated_at": "2026-12-30T08:42+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "tsc_121687325",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "토스",
+   "cat": "먹거리·생필품",
+   "name": "리벤스 오리지널 플러스 대용량 엠보싱 캡형 물티슈, 100매, 10팩",
+   "icon": "🔥",
+   "img": "img/d/t93865493.jpg",
+   "price": "8,970원",
+   "orig_price": "",
+   "discount_pct": "43",
+   "benefit": "",
+   "verified_at": "2026-12-30T01:18+09:00",
+   "price_until": "2026-12-31T00:00+09:00",
+   "expires_at": "2026-12-31T00:00+09:00",
+   "shared_at": "2026-12-30T08:42+09:00",
+   "link": "https://toss.shopping/_m/PE6Tpitb"
+  },
+  {
+   "id": "cpg_8527004006",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "피지 모락셀라 냄새제거 빨래쉰내 실내건조 세탁세제 본품 허브향, 2.1L, 1개",
+   "icon": "🔥",
+   "img": "img/d/8527004006.jpg",
+   "price": "14,900원",
+   "orig_price": "30,900원",
+   "discount_pct": "51",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-30T08:40+09:00",
+   "price_until": "2027-01-02T08:40+09:00",
+   "expires_at": "2027-01-02T08:40+09:00",
+   "shared_at": "2026-12-30T08:41+09:00",
+   "link": "https://link.coupang.com/a/jS8cHYUYLY"
+  },
+  {
+   "id": "cpg_9150772617",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "스너글 섬유유연제 햇빛건조향 허거블 선샤인 본품, 4L, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "12,900원",
+   "orig_price": "24,900원",
+   "discount_pct": "48",
+   "benefit": "",
+   "verified_at": "2026-12-30T08:40+09:00",
+   "price_until": "2026-12-31T07:00+09:00",
+   "expires_at": "2026-12-31T07:00+09:00",
+   "shared_at": "2026-12-30T08:41+09:00",
+   "link": "https://link.coupang.com/a/jTdJpD2ZWu"
+  },
   {
    "id": "bc_355418723",
    "kind": "deal",
@@ -64,69 +127,6 @@
    "expires_at": "2027-01-01T12:15+09:00",
    "shared_at": "2026-12-29T12:15+09:00",
    "link": "https://link.coupang.com/a/jRP0Y4RbRQ"
-  },
-  {
-   "id": "cpg_9877256828",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "국내산100% 전라도 동치미, 1개, 5kg",
-   "icon": "🔥",
-   "img": "",
-   "price": "9,900원",
-   "orig_price": "19,900원",
-   "discount_pct": "50",
-   "benefit": "",
-   "verified_at": "2026-12-30T08:18+09:00",
-   "price_until": "2027-01-01T08:41+09:00",
-   "expires_at": "2027-01-01T08:41+09:00",
-   "shared_at": "2026-12-29T08:41+09:00",
-   "link": "https://link.coupang.com/a/jRAHKUweaa"
-  },
-  {
-   "id": "cpg_4689613861",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "다우니 드라이시트 120매 시트 섬유유연제, 120개입, 300g, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "13,980원",
-   "orig_price": "29,900원",
-   "discount_pct": "53",
-   "benefit": "",
-   "verified_at": "2026-12-30T08:18+09:00",
-   "price_until": "2027-01-01T08:40+09:00",
-   "expires_at": "2027-01-01T08:40+09:00",
-   "shared_at": "2026-12-29T08:40+09:00",
-   "link": "https://link.coupang.com/a/jRAHK3NPMW"
-  },
-  {
-   "id": "bc_2683729298",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "",
-   "name": "브라운 생분해 물티슈 카키 캡 10팩 도톰한 두꺼운 신생아 아기물티슈",
-   "icon": "🔥",
-   "img": "img/d/n2683729298.jpg",
-   "price": "27,900원",
-   "orig_price": "55,900원",
-   "discount_pct": "50",
-   "benefit": "",
-   "verified_at": "2026-12-28T10:25+09:00",
-   "price_until": "2026-12-31T10:25+09:00",
-   "expires_at": "2026-12-31T10:25+09:00",
-   "shared_at": "2026-12-28T10:25+09:00",
-   "link": "https://naver.me/FpwqfPAT"
   }
  ],
  "video_items": [
