@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:06:07+09:00",
+ "generated_at": "2026-12-29T18:14:00+09:00",
  "today": [
   {
    "id": "2732660149",
@@ -9,11 +9,11 @@
    "orig": "",
    "pct": 61,
    "rating": 4.7,
-   "reviews": 968,
+   "reviews": 974,
    "low30": false,
    "img": "img/t/2732660149.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -24,11 +24,11 @@
    "orig": "",
    "pct": 37,
    "rating": 4.6,
-   "reviews": 5932,
+   "reviews": 5933,
    "low30": true,
    "img": "img/t/470716021.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -39,11 +39,11 @@
    "orig": "",
    "pct": 61,
    "rating": 4.6,
-   "reviews": 398,
+   "reviews": 400,
    "low30": true,
    "img": "img/t/2731365367.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -54,11 +54,11 @@
    "orig": "",
    "pct": 35,
    "rating": 4.8,
-   "reviews": 1189,
+   "reviews": 1192,
    "low30": false,
    "img": "img/t/2551897259.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -69,11 +69,11 @@
    "orig": "",
    "pct": 54,
    "rating": 4.8,
-   "reviews": 3254,
+   "reviews": 3256,
    "low30": false,
    "img": "img/t/78459743.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -84,11 +84,11 @@
    "orig": "",
    "pct": 62,
    "rating": 4.6,
-   "reviews": 4482,
+   "reviews": 4483,
    "low30": false,
    "img": "img/t/2651839795.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -99,11 +99,11 @@
    "orig": "",
    "pct": 39,
    "rating": 4.7,
-   "reviews": 657,
+   "reviews": 658,
    "low30": false,
    "img": "img/t/271978187.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -114,11 +114,26 @@
    "orig": "",
    "pct": 38,
    "rating": 4.8,
-   "reviews": 8028,
+   "reviews": 8030,
    "low30": true,
    "img": "img/t/106834445.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
+   "expires_at": "2026-12-30T00:00:00+09:00"
+  },
+  {
+   "id": "2280888689",
+   "name": "국대 프리미엄 어묵탕, 230g, 5팩",
+   "link": "https://toss.shopping/_m/pYWlNkYm",
+   "price": "10,910원",
+   "orig": "",
+   "pct": 63,
+   "rating": 4.6,
+   "reviews": 1632,
+   "low30": true,
+   "img": "img/t/2280888689.jpg",
+   "verified_at": "2026-12-29T01:03:58+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -133,7 +148,7 @@
    "low30": true,
    "img": "img/t/25607269.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -148,7 +163,7 @@
    "low30": false,
    "img": "img/t/101958163.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   },
   {
@@ -159,44 +174,13 @@
    "orig": "",
    "pct": 54,
    "rating": 4.5,
-   "reviews": 557,
+   "reviews": 562,
    "low30": false,
    "img": "img/t/39182659.jpg",
    "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
-   "expires_at": "2026-12-30T00:00:00+09:00"
-  },
-  {
-   "id": "667982455",
-   "name": "오브쿡스 리파인 스텐 304 양면도마, 실버, 365x260x20mm, 1개",
-   "link": "https://toss.shopping/_m/3UCAqFat",
-   "price": "12,340원",
-   "orig": "",
-   "pct": 72,
-   "rating": 4.6,
-   "reviews": 995,
-   "low30": false,
-   "img": "img/t/667982455.jpg",
-   "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
+   "price_until": "2026-12-29T23:59:59+09:00",
    "expires_at": "2026-12-30T00:00:00+09:00"
   }
  ],
- "best": [
-  {
-   "id": "2280888689",
-   "name": "국대 프리미엄 어묵탕, 230g, 5팩",
-   "link": "https://toss.shopping/_m/pYWlNkYm",
-   "price": "10,910원",
-   "orig": "",
-   "pct": 63,
-   "rating": 4.6,
-   "reviews": 1632,
-   "low30": true,
-   "img": "img/t/2280888689.jpg",
-   "verified_at": "2026-12-29T01:03:58+09:00",
-   "price_until": "2026-12-29T23:06:07+09:00",
-   "expires_at": "2026-12-29T23:06:07+09:00"
-  }
- ]
+ "best": []
 }
