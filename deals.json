@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T21:25+09:00",
+ "updated_at": "2026-12-31T00:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -66,48 +66,6 @@
    "link": "https://link.coupang.com/a/jTIGWUi8su"
   },
   {
-   "id": "tsc_1465292913",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "연세우유 소화가 잘되는 우유 고칼슘, 180ml, 32팩",
-   "icon": "🔥",
-   "img": "img/d/t1476069509.jpg",
-   "price": "17,400원",
-   "orig_price": "",
-   "discount_pct": "56",
-   "benefit": "",
-   "verified_at": "2026-12-30T01:18+09:00",
-   "price_until": "2026-12-31T00:00+09:00",
-   "expires_at": "2026-12-31T00:00+09:00",
-   "shared_at": "2026-12-30T15:26+09:00",
-   "link": "https://toss.shopping/_m/PMQjsVl"
-  },
-  {
-   "id": "tsc_121687325",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "토스",
-   "cat": "먹거리·생필품",
-   "name": "리벤스 오리지널 플러스 대용량 엠보싱 캡형 물티슈, 100매, 10팩",
-   "icon": "🔥",
-   "img": "img/d/t93865493.jpg",
-   "price": "8,970원",
-   "orig_price": "",
-   "discount_pct": "43",
-   "benefit": "",
-   "verified_at": "2026-12-30T01:18+09:00",
-   "price_until": "2026-12-31T00:00+09:00",
-   "expires_at": "2026-12-31T00:00+09:00",
-   "shared_at": "2026-12-30T08:42+09:00",
-   "link": "https://toss.shopping/_m/RzRNU9c5"
-  },
-  {
    "id": "cpg_8527004006",
    "kind": "deal",
    "via": [
@@ -127,6 +85,48 @@
    "expires_at": "2027-01-02T08:41+09:00",
    "shared_at": "2026-12-30T08:41+09:00",
    "link": "https://link.coupang.com/a/jTfDb6fEES"
+  },
+  {
+   "id": "cpg_9150772617",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "스너글 섬유유연제 햇빛건조향 허거블 선샤인 본품, 4L, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "12,900원",
+   "orig_price": "24,900원",
+   "discount_pct": "48",
+   "benefit": "",
+   "verified_at": "2026-12-30T20:59+09:00",
+   "price_until": "2026-12-31T07:00+09:00",
+   "expires_at": "2026-12-31T07:00+09:00",
+   "shared_at": "2026-12-30T08:41+09:00",
+   "link": "https://link.coupang.com/a/jTfDb9jIEm"
+  },
+  {
+   "id": "bc_355418723",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "한예지 천연펄프 프리미어 순수 4겹 화장지 25m, 30롤, 1팩",
+   "icon": "🔥",
+   "img": "img/d/n355418723.jpg",
+   "price": "15,900원",
+   "orig_price": "32,900원",
+   "discount_pct": "51",
+   "benefit": "",
+   "verified_at": "2026-12-29T18:40+09:00",
+   "price_until": "2027-01-01T18:40+09:00",
+   "expires_at": "2027-01-01T18:40+09:00",
+   "shared_at": "2026-12-29T18:40+09:00",
+   "link": "https://naver.me/FbVDjpqv"
   }
  ],
  "video_items": [
