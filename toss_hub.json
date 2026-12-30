@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:44:20+09:00",
+ "generated_at": "2026-12-31T07:11:01+09:00",
  "today": [
   {
    "id": "2551894295",
@@ -13,7 +13,7 @@
    "low30": false,
    "img": "img/t/2551894295.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -28,7 +28,7 @@
    "low30": false,
    "img": "img/t/146650681.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -43,7 +43,7 @@
    "low30": false,
    "img": "img/t/2716253371.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -54,11 +54,11 @@
    "orig": "",
    "pct": 60,
    "rating": 4.5,
-   "reviews": 5229,
+   "reviews": 5232,
    "low30": false,
    "img": "img/t/1121784277.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -73,52 +73,7 @@
    "low30": false,
    "img": "img/t/8943453.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
-   "expires_at": "2027-01-01T00:00:00+09:00"
-  },
-  {
-   "id": "86243407",
-   "name": "애슐리 통새우 볶음밥, 280g, 6개입, 1개",
-   "link": "https://toss.shopping/_m/lioTZV6u",
-   "price": "14,000원",
-   "orig": "",
-   "pct": 36,
-   "rating": 4.7,
-   "reviews": 6463,
-   "low30": false,
-   "img": "img/t/86243407.jpg",
-   "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
-   "expires_at": "2027-01-01T00:00:00+09:00"
-  },
-  {
-   "id": "324912303",
-   "name": "샤오커오라 비타민C 종합사탕, 500g, 1개",
-   "link": "https://toss.shopping/_m/x2Zl0nmv",
-   "price": "11,860원",
-   "orig": "",
-   "pct": 32,
-   "rating": 4.8,
-   "reviews": 1376,
-   "low30": false,
-   "img": "img/t/324912303.jpg",
-   "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
-   "expires_at": "2027-01-01T00:00:00+09:00"
-  },
-  {
-   "id": "146650297",
-   "name": "국내산 행복한 도라지배즙, 80ml, 100포",
-   "link": "https://toss.shopping/_m/5Jh486Nx",
-   "price": "22,710원",
-   "orig": "",
-   "pct": 34,
-   "rating": 4.6,
-   "reviews": 2811,
-   "low30": false,
-   "img": "img/t/146650297.jpg",
-   "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -133,7 +88,52 @@
    "low30": true,
    "img": "img/t/2652568957.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
+   "expires_at": "2027-01-01T00:00:00+09:00"
+  },
+  {
+   "id": "86243407",
+   "name": "애슐리 통새우 볶음밥, 280g, 6개입, 1개",
+   "link": "https://toss.shopping/_m/lioTZV6u",
+   "price": "14,000원",
+   "orig": "",
+   "pct": 36,
+   "rating": 4.7,
+   "reviews": 6464,
+   "low30": false,
+   "img": "img/t/86243407.jpg",
+   "verified_at": "2026-12-31T02:40:11+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
+   "expires_at": "2027-01-01T00:00:00+09:00"
+  },
+  {
+   "id": "324912303",
+   "name": "샤오커오라 비타민C 종합사탕, 500g, 1개",
+   "link": "https://toss.shopping/_m/x2Zl0nmv",
+   "price": "11,860원",
+   "orig": "",
+   "pct": 32,
+   "rating": 4.8,
+   "reviews": 1376,
+   "low30": false,
+   "img": "img/t/324912303.jpg",
+   "verified_at": "2026-12-31T02:40:11+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
+   "expires_at": "2027-01-01T00:00:00+09:00"
+  },
+  {
+   "id": "146650297",
+   "name": "국내산 행복한 도라지배즙, 80ml, 100포",
+   "link": "https://toss.shopping/_m/5Jh486Nx",
+   "price": "22,710원",
+   "orig": "",
+   "pct": 34,
+   "rating": 4.6,
+   "reviews": 2811,
+   "low30": false,
+   "img": "img/t/146650297.jpg",
+   "verified_at": "2026-12-31T02:40:11+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -148,7 +148,7 @@
    "low30": false,
    "img": "img/t/2309397491.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -163,7 +163,7 @@
    "low30": false,
    "img": "img/t/1514960829.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   },
   {
@@ -174,13 +174,44 @@
    "orig": "",
    "pct": 87,
    "rating": 4.6,
-   "reviews": 1577,
+   "reviews": 1578,
    "low30": true,
    "img": "img/t/2637785483.jpg",
    "verified_at": "2026-12-31T02:40:11+09:00",
-   "price_until": "2026-12-31T10:44:20+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
    "expires_at": "2027-01-01T00:00:00+09:00"
   }
  ],
- "best": []
+ "best": [
+  {
+   "id": "141220659",
+   "name": "오뚜기밥 가뿐한끼현미밥, 150g, 30개",
+   "link": "https://toss.shopping/_m/XQixxIMc",
+   "price": "19,900원",
+   "orig": "",
+   "pct": 48,
+   "rating": 4.8,
+   "reviews": 429,
+   "low30": true,
+   "img": "img/t/141220659.jpg",
+   "verified_at": "2026-12-31T02:40:11+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
+   "expires_at": "2026-12-31T15:11:01+09:00"
+  },
+  {
+   "id": "2829964509",
+   "name": "광천김 백제 콩가루 김자반, 40g, 10봉",
+   "link": "https://toss.shopping/_m/9VU8lAhf",
+   "price": "9,900원",
+   "orig": "",
+   "pct": 37,
+   "rating": 4.7,
+   "reviews": 387,
+   "low30": true,
+   "img": "img/t/2829964509.jpg",
+   "verified_at": "2026-12-31T02:40:11+09:00",
+   "price_until": "2026-12-31T15:11:01+09:00",
+   "expires_at": "2026-12-31T15:11:01+09:00"
+  }
+ ]
 }
