@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-30T18:42+09:00",
+ "updated_at": "2026-12-30T21:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_3256273",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "햇반 현미밥, 130g, 12개",
+   "icon": "🔥",
+   "img": "",
+   "price": "9,880원",
+   "orig_price": "27,560원",
+   "discount_pct": "64",
+   "benefit": "",
+   "verified_at": "2026-12-30T21:25+09:00",
+   "price_until": "2026-12-31T07:00+09:00",
+   "expires_at": "2026-12-31T07:00+09:00",
+   "shared_at": "2026-12-30T21:25+09:00",
+   "link": "https://link.coupang.com/a/jT8bvi3a4i"
+  },
   {
    "id": "cpg_7271386589",
    "kind": "deal",
@@ -17,7 +38,7 @@
    "orig_price": "17,900원",
    "discount_pct": "38",
    "benefit": "",
-   "verified_at": "2026-12-30T18:40+09:00",
+   "verified_at": "2026-12-30T21:00+09:00",
    "price_until": "2026-12-31T07:00+09:00",
    "expires_at": "2026-12-31T07:00+09:00",
    "shared_at": "2026-12-30T18:42+09:00",
@@ -106,27 +127,6 @@
    "expires_at": "2027-01-02T08:41+09:00",
    "shared_at": "2026-12-30T08:41+09:00",
    "link": "https://link.coupang.com/a/jTfDb6fEES"
-  },
-  {
-   "id": "cpg_9150772617",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "스너글 섬유유연제 햇빛건조향 허거블 선샤인 본품, 4L, 1개",
-   "icon": "🔥",
-   "img": "",
-   "price": "12,900원",
-   "orig_price": "24,900원",
-   "discount_pct": "48",
-   "benefit": "",
-   "verified_at": "2026-12-30T15:09+09:00",
-   "price_until": "2026-12-31T07:00+09:00",
-   "expires_at": "2026-12-31T07:00+09:00",
-   "shared_at": "2026-12-30T08:41+09:00",
-   "link": "https://link.coupang.com/a/jTfDb9jIEm"
   }
  ],
  "video_items": [
