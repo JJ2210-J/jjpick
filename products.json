@@ -1240,6 +1240,32 @@
       "img": "img/p078.jpg",
       "link": "https://link.coupang.com/a/jU9rKpJkWG",
       "coupang_id": "9461500642"
+    },
+    {
+      "id": "p079",
+      "no": 74,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "루니스 접이식 발난로 파티션 (3면, 그레이)",
+      "desc": "책상 밑에 세우는 접이식 발난로 · 무릎담요 포함 · 220V (판매 페이지 표기)",
+      "price": "35,700원 (12/31 확인)",
+      "icon": "🦶",
+      "img": "img/p079.jpg",
+      "link": "https://link.coupang.com/a/jVEeaceqtM",
+      "coupang_id": "9274350368"
+    },
+    {
+      "id": "p080",
+      "no": 75,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "코멧 여행용 필터 샤워기 + 리필 2개",
+      "desc": "숙소 샤워기를 돌려 빼고 끼우는 여행용 샤워기 · 높이 13cm · 방수 파우치 포함 (판매 페이지 표기)",
+      "price": "15,770원 (12/31 확인)",
+      "icon": "🚿",
+      "img": "img/p080.jpg",
+      "link": "https://link.coupang.com/a/jVEeaiaJmm",
+      "coupang_id": "7660439830"
     }
   ]
 }
