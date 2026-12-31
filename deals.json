@@ -1,7 +1,28 @@
 {
- "updated_at": "2027-01-01T08:25+09:00",
+ "updated_at": "2027-01-01T08:42+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_8116022509",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "스너글 고농축 섬유유연제 핑크스파클 플러스 본품, 4L, 1개",
+   "icon": "🔥",
+   "img": "img/d/8116022509.jpg",
+   "price": "16,620원",
+   "orig_price": "31,500원",
+   "discount_pct": "47",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2027-01-01T08:40+09:00",
+   "price_until": "2027-01-04T08:40+09:00",
+   "expires_at": "2027-01-04T08:40+09:00",
+   "shared_at": "2027-01-01T08:40+09:00",
+   "link": "https://link.coupang.com/a/jU7wFqca1A"
+  },
   {
    "id": "rss_40bbcab3cb",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2027-01-02T08:41+09:00",
    "shared_at": "2026-12-30T08:41+09:00",
    "link": "https://link.coupang.com/a/jTfDb6fEES"
-  },
-  {
-   "id": "bc_355418723",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "",
-   "name": "한예지 천연펄프 프리미어 순수 4겹 화장지 25m, 30롤, 1팩",
-   "icon": "🔥",
-   "img": "img/d/n355418723.jpg",
-   "price": "15,900원",
-   "orig_price": "32,900원",
-   "discount_pct": "51",
-   "benefit": "",
-   "verified_at": "2026-12-29T18:40+09:00",
-   "price_until": "2027-01-01T18:40+09:00",
-   "expires_at": "2027-01-01T18:40+09:00",
-   "shared_at": "2026-12-29T18:40+09:00",
-   "link": "https://naver.me/FbVDjpqv"
   }
  ],
  "video_items": [
