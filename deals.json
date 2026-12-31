@@ -1,7 +1,28 @@
 {
- "updated_at": "2026-12-31T08:42+09:00",
+ "updated_at": "2026-12-31T10:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9531565144",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "피지 모락셀라 실내건조 섬유유연제 상쾌한 허브향, 2개, 2L",
+   "icon": "🔥",
+   "img": "img/d/9531565144.jpg",
+   "price": "18,420원",
+   "orig_price": "41,860원",
+   "discount_pct": "55",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2026-12-31T10:25+09:00",
+   "price_until": "2027-01-03T10:25+09:00",
+   "expires_at": "2027-01-03T10:25+09:00",
+   "shared_at": "2026-12-31T10:26+09:00",
+   "link": "https://link.coupang.com/a/jU0rNyMuqG"
+  },
   {
    "id": "rss_ac864bb7b5",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2027-01-01T15:25+09:00",
    "shared_at": "2026-12-29T15:26+09:00",
    "link": "https://naver.me/GqfnRuUs"
-  },
-  {
-   "id": "cpg_6836981123",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "동원 웨이크업 뷰티 생수 무라벨, 500ml, 60개",
-   "icon": "🔥",
-   "img": "img/d/6836981123.jpg",
-   "price": "12,420원",
-   "orig_price": "19,440원",
-   "discount_pct": "36",
-   "benefit": "",
-   "verified_at": "2026-12-31T08:18+09:00",
-   "price_until": "2027-01-01T12:15+09:00",
-   "expires_at": "2027-01-01T12:15+09:00",
-   "shared_at": "2026-12-29T12:15+09:00",
-   "link": "https://link.coupang.com/a/jRP0Y4RbRQ"
   }
  ],
  "video_items": [
