@@ -1292,6 +1292,45 @@
       "img": "img/p082.jpg",
       "link": "https://link.coupang.com/a/jVLfMKUoqy",
       "coupang_id": "7898193373"
+    },
+    {
+      "id": "p083",
+      "no": 78,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "신지모루 맥세이프 360 접이식 진공 흡착 차량용 거치대 (블랙)",
+      "desc": "둥근 다이얼 받침으로 진공 흡착해 붙이는 접이식 차량용 폰 거치대 · 맥세이프 (판매 페이지 표기)",
+      "price": "12,890원 (1/1 확인)",
+      "icon": "📱",
+      "img": "img/p083.jpg",
+      "link": "https://link.coupang.com/a/jV4zD1vSPA",
+      "coupang_id": "9179593205"
+    },
+    {
+      "id": "p084",
+      "no": 79,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "방수 미끄럼 방지 서랍 선반 매트, 체크무늬",
+      "desc": "서랍·선반 바닥에 까는 체크무늬 매트 1개 · 방수·미끄럼 방지 (판매 페이지 표기)",
+      "price": "8,910원 (1/1 확인)",
+      "icon": "🧺",
+      "img": "img/p084.jpg",
+      "link": "https://link.coupang.com/a/jV4AxUdIu4",
+      "coupang_id": "9645425571"
+    },
+    {
+      "id": "p085",
+      "no": 80,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "도파밍 자석 빨래바구니 틈새 접이식 선반 (딥그린)",
+      "desc": "세탁기 옆에 자석으로 붙이는 접이식 빨래바구니 선반 (판매 페이지 표기)",
+      "price": "23,900원 (1/1 확인)",
+      "icon": "🧦",
+      "img": "img/p085.jpg",
+      "link": "https://link.coupang.com/a/jV4CwbLs8i",
+      "coupang_id": "9496340996"
     }
   ]
 }
