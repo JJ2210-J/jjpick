@@ -1,7 +1,49 @@
 {
- "updated_at": "2027-01-01T09:31+09:00",
+ "updated_at": "2027-01-01T10:26+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_9056312912",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "아이러브베베 시그니앙 오로즈 아기물티슈 캡형 20팩 77매 75g 고평량 도톰한 엠보",
+   "icon": "🔥",
+   "img": "img/d/n9056312912.jpg",
+   "price": "30,900원",
+   "orig_price": "52,900원",
+   "discount_pct": "41",
+   "benefit": "",
+   "verified_at": "2027-01-01T10:25+09:00",
+   "price_until": "2027-01-04T10:25+09:00",
+   "expires_at": "2027-01-04T10:25+09:00",
+   "shared_at": "2027-01-01T10:26+09:00",
+   "link": "https://naver.me/Fc6hkp4H"
+  },
+  {
+   "id": "cpg_9412210192",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
+   "icon": "🔥",
+   "img": "",
+   "price": "12,240원",
+   "orig_price": "31,900원",
+   "discount_pct": "61",
+   "benefit": "",
+   "verified_at": "2027-01-01T10:25+09:00",
+   "price_until": "2027-01-02T07:00+09:00",
+   "expires_at": "2027-01-02T07:00+09:00",
+   "shared_at": "2027-01-01T10:25+09:00",
+   "link": "https://link.coupang.com/a/jWFdqrHPau"
+  },
   {
    "id": "cpg_8116022509",
    "kind": "deal",
@@ -85,48 +127,6 @@
    "expires_at": "2027-01-03T08:40+09:00",
    "shared_at": "2026-12-31T08:40+09:00",
    "link": "https://naver.me/FetmjEnQ"
-  },
-  {
-   "id": "cpg_19272063",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "한예지 천연펄프 3겹 볼륨 앤 소프트 롤 화장지, 20m, 30롤, 3개",
-   "icon": "🔥",
-   "img": "",
-   "price": "24,790원",
-   "orig_price": "35,900원",
-   "discount_pct": "30",
-   "benefit": "",
-   "verified_at": "2027-01-01T08:19+09:00",
-   "price_until": "2027-01-02T15:27+09:00",
-   "expires_at": "2027-01-02T15:27+09:00",
-   "shared_at": "2026-12-30T15:27+09:00",
-   "link": "https://link.coupang.com/a/jTIGWUi8su"
-  },
-  {
-   "id": "cpg_8527004006",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "피지 모락셀라 냄새제거 빨래쉰내 실내건조 세탁세제 본품 허브향, 2.1L, 1개",
-   "icon": "🔥",
-   "img": "img/d/8527004006.jpg",
-   "price": "15,900원",
-   "orig_price": "30,900원",
-   "discount_pct": "48",
-   "benefit": "",
-   "verified_at": "2027-01-01T08:19+09:00",
-   "price_until": "2027-01-02T08:41+09:00",
-   "expires_at": "2027-01-02T08:41+09:00",
-   "shared_at": "2026-12-30T08:41+09:00",
-   "link": "https://link.coupang.com/a/jTfDb6fEES"
   }
  ],
  "video_items": [
