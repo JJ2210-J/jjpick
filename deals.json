@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T12:15+09:00",
+ "updated_at": "2027-01-01T15:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -59,32 +59,11 @@
    "orig_price": "31,900원",
    "discount_pct": "61",
    "benefit": "",
-   "verified_at": "2027-01-01T11:50+09:00",
+   "verified_at": "2027-01-01T15:09+09:00",
    "price_until": "2027-01-02T07:00+09:00",
    "expires_at": "2027-01-02T07:00+09:00",
    "shared_at": "2027-01-01T10:25+09:00",
    "link": "https://link.coupang.com/a/jWGSjQOFMq"
-  },
-  {
-   "id": "cpg_8116022509",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "스너글 고농축 섬유유연제 핑크스파클 플러스 본품, 4L, 1개",
-   "icon": "🔥",
-   "img": "img/d/8116022509.jpg",
-   "price": "16,620원",
-   "orig_price": "31,500원",
-   "discount_pct": "47",
-   "benefit": "쿠폰 받으면 이 가격",
-   "verified_at": "2027-01-01T08:40+09:00",
-   "price_until": "2027-01-04T08:40+09:00",
-   "expires_at": "2027-01-04T08:40+09:00",
-   "shared_at": "2027-01-01T08:40+09:00",
-   "link": "https://link.coupang.com/a/jWzpLU4gHQ"
   },
   {
    "id": "rss_40bbcab3cb",
@@ -122,11 +101,32 @@
    "orig_price": "40,500원",
    "discount_pct": "48",
    "benefit": "",
-   "verified_at": "2027-01-01T08:19+09:00",
+   "verified_at": "2027-01-01T15:11+09:00",
    "price_until": "2027-01-03T12:16+09:00",
    "expires_at": "2027-01-03T12:16+09:00",
    "shared_at": "2026-12-31T12:16+09:00",
    "link": "https://link.coupang.com/a/jU9SgAnzcO"
+  },
+  {
+   "id": "cpg_19272063",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "한예지 천연펄프 3겹 볼륨 앤 소프트 롤 화장지, 20m, 30롤, 3개",
+   "icon": "🔥",
+   "img": "",
+   "price": "24,790원",
+   "orig_price": "35,900원",
+   "discount_pct": "30",
+   "benefit": "",
+   "verified_at": "2027-01-01T08:19+09:00",
+   "price_until": "2027-01-02T15:27+09:00",
+   "expires_at": "2027-01-02T15:27+09:00",
+   "shared_at": "2026-12-30T15:27+09:00",
+   "link": "https://link.coupang.com/a/jTIGWUi8su"
   }
  ],
  "video_items": [
