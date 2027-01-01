@@ -1331,6 +1331,45 @@
       "img": "img/p085.jpg",
       "link": "https://link.coupang.com/a/jV4CwbLs8i",
       "coupang_id": "9496340996"
+    },
+    {
+      "id": "p086",
+      "no": 81,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "예그리나 접이식 물기제거 스펀지 밀대걸레 + 리필패드 3장",
+      "desc": "레버 당겨 물 짜는 접이식 스펀지 밀대, 리필패드 3장",
+      "price": "9,800원",
+      "icon": "🧽",
+      "img": "img/p086.jpg",
+      "link": "https://link.coupang.com/a/jWMsR9Y7ps",
+      "coupang_id": "9554140324"
+    },
+    {
+      "id": "p087",
+      "no": 82,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "라온 무타공 자바라 홀딩도어 주름문 한겹",
+      "desc": "벽 안 뚫고 다는 접이식 주름문, 한 겹",
+      "price": "64,900원",
+      "icon": "🚪",
+      "img": "img/p087.jpg",
+      "link": "https://link.coupang.com/a/jWMsV7exNc",
+      "coupang_id": "8712654792"
+    },
+    {
+      "id": "p088",
+      "no": 83,
+      "store": "쿠팡",
+      "cat": "리빙",
+      "name": "생활톡 35mm 실리콘 문틈 테이프 5m 3개",
+      "desc": "문 아래 틈에 붙이는 반투명 실리콘 테이프 35mm×5m",
+      "price": "6,900원",
+      "icon": "🚪",
+      "img": "img/p088.jpg",
+      "link": "https://link.coupang.com/a/jWMsZrsuaq",
+      "coupang_id": "8461715969"
     }
   ]
 }
