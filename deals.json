@@ -1,7 +1,28 @@
 {
- "updated_at": "2027-01-02T15:25+09:00",
+ "updated_at": "2027-01-02T15:27+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "cpg_9024252016",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "쿠팡",
+   "cat": "먹거리·생필품",
+   "name": "잘풀리는집 맥스 클린 화장지, 30m, 30롤, 1개",
+   "icon": "🔥",
+   "img": "",
+   "price": "12,830원",
+   "orig_price": "22,900원",
+   "discount_pct": "43",
+   "benefit": "",
+   "verified_at": "2027-01-02T15:25+09:00",
+   "price_until": "2027-01-03T07:00+09:00",
+   "expires_at": "2027-01-03T07:00+09:00",
+   "shared_at": "2027-01-02T15:25+09:00",
+   "link": "https://link.coupang.com/a/jYFSUMOhae"
+  },
   {
    "id": "bc_10129572711",
    "kind": "deal",
@@ -106,27 +127,6 @@
    "expires_at": "2027-01-04T10:25+09:00",
    "shared_at": "2027-01-01T10:26+09:00",
    "link": "https://naver.me/Fc6hkp4H"
-  },
-  {
-   "id": "cpg_7177794336",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "쿠팡",
-   "cat": "먹거리·생필품",
-   "name": "브라운 러브 빌리프 골드 아이보리 아기물티슈 캡형, 80g, 70매, 10개",
-   "icon": "🔥",
-   "img": "",
-   "price": "20,900원",
-   "orig_price": "40,500원",
-   "discount_pct": "48",
-   "benefit": "",
-   "verified_at": "2027-01-02T13:08+09:00",
-   "price_until": "2027-01-03T12:16+09:00",
-   "expires_at": "2027-01-03T12:16+09:00",
-   "shared_at": "2026-12-31T12:16+09:00",
-   "link": "https://link.coupang.com/a/jU9SgAnzcO"
   }
  ],
  "video_items": [
