@@ -1,7 +1,28 @@
 {
- "updated_at": "2027-01-02T18:25+09:00",
+ "updated_at": "2027-01-02T21:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
+  {
+   "id": "bc_12733685756",
+   "kind": "deal",
+   "via": [
+    "카톡"
+   ],
+   "store": "네이버",
+   "cat": "",
+   "name": "1+1 살림백서 구연산 담은 주방세제 4L 대용량 레몬향 맨손 설거지 리필 과일세척",
+   "icon": "🔥",
+   "img": "img/d/n12733685756.jpg",
+   "price": "17,900원",
+   "orig_price": "31,000원",
+   "discount_pct": "42",
+   "benefit": "",
+   "verified_at": "2027-01-02T21:25+09:00",
+   "price_until": "2027-01-05T21:25+09:00",
+   "expires_at": "2027-01-05T21:25+09:00",
+   "shared_at": "2027-01-02T21:25+09:00",
+   "link": "https://naver.me/FFq13Gue"
+  },
   {
    "id": "cpg_9024252016",
    "kind": "deal",
@@ -59,7 +80,7 @@
    "orig_price": "24,900원",
    "discount_pct": "48",
    "benefit": "",
-   "verified_at": "2027-01-02T18:16+09:00",
+   "verified_at": "2027-01-02T20:56+09:00",
    "price_until": "2027-01-03T07:00+09:00",
    "expires_at": "2027-01-03T07:00+09:00",
    "shared_at": "2027-01-02T10:01+09:00",
@@ -80,7 +101,7 @@
    "orig_price": "14,900원",
    "discount_pct": "24",
    "benefit": "",
-   "verified_at": "2027-01-02T15:10+09:00",
+   "verified_at": "2027-01-02T20:58+09:00",
    "price_until": "2027-01-05T10:00+09:00",
    "expires_at": "2027-01-05T10:00+09:00",
    "shared_at": "2027-01-02T10:00+09:00",
@@ -106,27 +127,6 @@
    "expires_at": "2027-01-04T12:15+09:00",
    "shared_at": "2027-01-01T12:15+09:00",
    "link": "https://naver.me/5l2hD74L"
-  },
-  {
-   "id": "bc_9056312912",
-   "kind": "deal",
-   "via": [
-    "카톡"
-   ],
-   "store": "네이버",
-   "cat": "",
-   "name": "아이러브베베 시그니앙 오로즈 아기물티슈 캡형 20팩 77매 75g 고평량 도톰한 엠보",
-   "icon": "🔥",
-   "img": "img/d/n9056312912.jpg",
-   "price": "30,900원",
-   "orig_price": "52,900원",
-   "discount_pct": "41",
-   "benefit": "",
-   "verified_at": "2027-01-01T10:25+09:00",
-   "price_until": "2027-01-04T10:25+09:00",
-   "expires_at": "2027-01-04T10:25+09:00",
-   "shared_at": "2027-01-01T10:26+09:00",
-   "link": "https://naver.me/Fc6hkp4H"
   }
  ],
  "video_items": [
