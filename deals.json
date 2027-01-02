@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T08:55+09:00",
+ "updated_at": "2027-01-02T09:25+09:00",
  "note": "카톡방·쓰레드에서 최근 3일 안에 나눈 상품. 가격은 확인 시각 기준이며 바뀔 수 있어요.",
  "deals": [
   {
@@ -108,25 +108,25 @@
    "link": "https://link.coupang.com/a/jTIGWUi8su"
   },
   {
-   "id": "cpg_9837625966",
+   "id": "cpg_116651697",
    "kind": "deal",
    "via": [
     "카톡"
    ],
    "store": "쿠팡",
-   "cat": "생활특가",
-   "name": "꼬깔콘 트러플베이컨맛, 67g, 4개",
+   "cat": "먹거리·생필품",
+   "name": "온더바디 코튼풋 발을씻자 풋샴푸 레몬민트향",
    "icon": "🔥",
-   "img": "img/d/9837625966.jpg",
-   "price": "3,500원",
-   "orig_price": "5,000원",
-   "discount_pct": "30",
-   "benefit": "",
-   "verified_at": "2027-01-01T19:07+09:00",
-   "price_until": "2027-01-04T19:07+09:00",
-   "expires_at": "2027-01-04T19:07+09:00",
-   "shared_at": "2027-01-01T19:07+09:00",
-   "link": "https://link.coupang.com/a/jYfeHXNYqG"
+   "img": "img/d/116651697.jpg",
+   "price": "12,660원",
+   "orig_price": "35,700원",
+   "discount_pct": "64",
+   "benefit": "쿠폰 받으면 이 가격",
+   "verified_at": "2027-01-02T09:08+09:00",
+   "price_until": "2027-01-05T09:08+09:00",
+   "expires_at": "2027-01-05T09:08+09:00",
+   "shared_at": "2027-01-02T09:08+09:00",
+   "link": "https://link.coupang.com/a/jYczfIwIwu"
   }
  ],
  "video_items": [
